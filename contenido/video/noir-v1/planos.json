@@ -1,0 +1,619 @@
+{
+ "nota": "Noir & Oro. cam = [cx, cy, alto] en píxeles de la fuente (inicio y final). vel = curva [fracción, velocidad]. color = curva [fracción, mezcla de color 0=noir 1=color]. Pulsos a 86,13 ppm.",
+ "fps": 30,
+ "ancho": 1080,
+ "alto": 1920,
+ "bpm": 86.133,
+ "musica_entrada_s": 6.413,
+ "fuentes": {
+  "a": "drive4/a.mp4",
+  "b": "drive4/b.mp4",
+  "c": "drive4/c.mp4",
+  "j": "drive3/original.mp4"
+ },
+ "planos": [
+  {
+   "id": "naranja",
+   "fuente": "j",
+   "src": 42.0,
+   "pulsos": 2,
+   "vel": [
+    [
+     0,
+     0.5
+    ],
+    [
+     1,
+     0.5
+    ]
+   ],
+   "cam": [
+    [
+     1400,
+     2340,
+     1920
+    ],
+    [
+     1390,
+     2300,
+     1720
+    ]
+   ],
+   "nota": "GANCHO: la capa naranja cae sobre la roja (solo la bebida en color)"
+  },
+  {
+   "id": "cabeza",
+   "fuente": "c",
+   "src": 8.65,
+   "pulsos": 1,
+   "vel": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "cam": [
+    [
+     360,
+     600,
+     1060
+    ],
+    [
+     360,
+     640,
+     1260
+    ]
+   ],
+   "curva": "golpe",
+   "estab": true,
+   "nota": "ENTRA EL BAJO: coctelera sobre la cabeza"
+  },
+  {
+   "id": "botellas",
+   "fuente": "a",
+   "src": 0.15,
+   "pulsos": 1,
+   "vel": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "cam": [
+    [
+     1080,
+     2000,
+     3400
+    ],
+    [
+     1130,
+     2040,
+     3050
+    ]
+   ],
+   "nota": "Botellas"
+  },
+  {
+   "id": "jugo",
+   "fuente": "b",
+   "src": 18.0,
+   "pulsos": 1,
+   "vel": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "cam": [
+    [
+     360,
+     700,
+     1150
+    ],
+    [
+     360,
+     720,
+     1060
+    ]
+   ],
+   "estab": true,
+   "pre": "hqdn3d=4:3:8:6,eq=gamma=1.32:brightness=0.02",
+   "nota": "Jugo a la coctelera"
+  },
+  {
+   "id": "medidores",
+   "fuente": "a",
+   "src": 7.7,
+   "pulsos": 1,
+   "vel": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "cam": [
+    [
+     1080,
+     2300,
+     3000
+    ],
+    [
+     1080,
+     2350,
+     2700
+    ]
+   ],
+   "nota": "Medidores"
+  },
+  {
+   "id": "doble",
+   "fuente": "c",
+   "src": 30.45,
+   "pulsos": 1,
+   "vel": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "cam": [
+    [
+     360,
+     560,
+     1120
+    ],
+    [
+     370,
+     580,
+     1040
+    ]
+   ],
+   "estab": true,
+   "nota": "Vierte"
+  },
+  {
+   "id": "pecho",
+   "fuente": "c",
+   "src": 31.6,
+   "pulsos": 1,
+   "vel": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "cam": [
+    [
+     340,
+     560,
+     1100
+    ],
+    [
+     350,
+     560,
+     1020
+    ]
+   ],
+   "estab": true,
+   "nota": "Vertido al pecho"
+  },
+  {
+   "id": "t_chorro",
+   "fuente": "j",
+   "src": 25.1,
+   "pulsos": 3,
+   "vel": [
+    [
+     0,
+     0.45
+    ],
+    [
+     1,
+     0.45
+    ]
+   ],
+   "cam": [
+    [
+     972,
+     1536,
+     1920
+    ],
+    [
+     940,
+     1560,
+     1760
+    ]
+   ],
+   "panel_y": 860,
+   "nota": "TRÍPTICO 1: chorro alto en 4K"
+  },
+  {
+   "id": "t_prepara",
+   "fuente": "c",
+   "src": 0.05,
+   "pulsos": 3,
+   "vel": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "cam": [
+    [
+     360,
+     560,
+     1100
+    ],
+    [
+     380,
+     560,
+     1040
+    ]
+   ],
+   "estab": true,
+   "paralelo": true,
+   "panel_y": 1080,
+   "nota": "TRÍPTICO 2: prepara"
+  },
+  {
+   "id": "t_jugo",
+   "fuente": "b",
+   "src": 19.0,
+   "pulsos": 3,
+   "vel": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "cam": [
+    [
+     360,
+     720,
+     1100
+    ],
+    [
+     360,
+     730,
+     1040
+    ]
+   ],
+   "estab": true,
+   "paralelo": true,
+   "pre": "hqdn3d=4:3:8:6,eq=gamma=1.32:brightness=0.02",
+   "panel_y": 900,
+   "nota": "TRÍPTICO 3: jugo"
+  },
+  {
+   "id": "lanza",
+   "fuente": "b",
+   "src": 8.7,
+   "pulsos": 2,
+   "vel": [
+    [
+     0,
+     1
+    ],
+    [
+     0.4,
+     1
+    ],
+    [
+     0.6,
+     0.55
+    ],
+    [
+     1,
+     0.55
+    ]
+   ],
+   "cam": [
+    [
+     360,
+     560,
+     1240
+    ],
+    [
+     360,
+     560,
+     1240
+    ]
+   ],
+   "pre": "hqdn3d=4:3:8:6,eq=gamma=1.32:brightness=0.02",
+   "nota": "Lanza la botella"
+  },
+  {
+   "id": "arriba",
+   "fuente": "j",
+   "src": 48.75,
+   "pulsos": 2,
+   "vel": [
+    [
+     0,
+     1
+    ],
+    [
+     0.3,
+     1
+    ],
+    [
+     0.45,
+     0.3
+    ],
+    [
+     1,
+     0.3
+    ]
+   ],
+   "cam": [
+    [
+     810,
+     1450,
+     2880
+    ],
+    [
+     860,
+     1320,
+     2420
+    ]
+   ],
+   "nota": "Coctelera congelada en lo alto"
+  },
+  {
+   "id": "agitado",
+   "fuente": "j",
+   "src": 23.0,
+   "pulsos": 1,
+   "vel": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "cam": [
+    [
+     810,
+     1440,
+     2880
+    ],
+    [
+     830,
+     1440,
+     2760
+    ]
+   ],
+   "nota": "Agitado"
+  },
+  {
+   "id": "brazo",
+   "fuente": "j",
+   "src": 26.95,
+   "pulsos": 1,
+   "vel": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "cam": [
+    [
+     810,
+     1640,
+     2880
+    ],
+    [
+     830,
+     1640,
+     2760
+    ]
+   ],
+   "nota": "Gesto de flair"
+  },
+  {
+   "id": "alto",
+   "fuente": "c",
+   "src": 35.6,
+   "pulsos": 6,
+   "vel": [
+    [
+     0,
+     1
+    ],
+    [
+     0.12,
+     1
+    ],
+    [
+     0.24,
+     0.35
+    ],
+    [
+     1,
+     0.35
+    ]
+   ],
+   "cam": [
+    [
+     360,
+     640,
+     1280
+    ],
+    [
+     380,
+     600,
+     1100
+    ]
+   ],
+   "estab": true,
+   "nota": "HÉROE: vertido alto, el chorro dorado"
+  },
+  {
+   "id": "entrega",
+   "fuente": "c",
+   "src": 46.7,
+   "pulsos": 2,
+   "vel": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0.8
+    ]
+   ],
+   "cam": [
+    [
+     360,
+     640,
+     1280
+    ],
+    [
+     360,
+     660,
+     1160
+    ]
+   ],
+   "estab": true,
+   "color": [
+    [
+     0,
+     0
+    ],
+    [
+     0.2,
+     0
+    ],
+    [
+     0.85,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "nota": "VUELVE EL COLOR: lo entrega"
+  },
+  {
+   "id": "risa",
+   "fuente": "j",
+   "src": 56.2,
+   "pulsos": 3,
+   "vel": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "cam": [
+    [
+     1078,
+     1652,
+     2304
+    ],
+    [
+     1060,
+     1580,
+     2040
+    ]
+   ],
+   "color": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "nota": "Se ríe a cámara"
+  },
+  {
+   "id": "nube",
+   "fuente": "j",
+   "src": 74.4,
+   "pulsos": 2,
+   "vel": [
+    [
+     0,
+     0.35
+    ],
+    [
+     1,
+     0.35
+    ]
+   ],
+   "cam": [
+    [
+     1250,
+     2380,
+     2700
+    ],
+    [
+     1220,
+     2330,
+     2480
+    ]
+   ],
+   "estab": true,
+   "color": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "nota": "El humo llega a la mesa"
+  }
+ ],
+ "fin_pulsos": 4
+}

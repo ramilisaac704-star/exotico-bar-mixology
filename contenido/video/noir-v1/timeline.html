@@ -1,0 +1,93 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@1,400;1,500&family=Outfit:wght@300&display=swap" rel="stylesheet">
+<style>
+:root{--oro:#d9ad52;--oro2:#f3d78c;--oro3:#9c6f1f;--crema:#f6ecd8}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;background:transparent;overflow:hidden;color:var(--crema)}
+.capa{position:absolute;inset:0;opacity:0}
+/* Marca fija arriba (bajo los 250 px de la interfaz) */
+#marca{top:262px;bottom:auto;text-align:center;font-family:'Cinzel',serif;color:var(--oro2);line-height:1;text-shadow:0 1px 10px rgba(0,0,0,.65)}
+#marca b{display:block;font-weight:400;font-size:28px;letter-spacing:.36em;padding-left:.36em}
+#marca span{display:block;font-size:11px;letter-spacing:.6em;margin-top:9px;padding-left:.6em}
+/* Palabras de golpe: tercio inferior, por encima de los 340 px de la interfaz */
+.palabra{position:absolute;left:0;right:0;top:1330px;text-align:center}
+.halo{position:absolute;left:-60px;right:-60px;top:1230px;height:380px;background:radial-gradient(50% 50% at 50% 50%,rgba(5,4,3,.6),rgba(5,4,3,.3) 55%,rgba(5,4,3,0) 100%)}
+.w{display:inline-block;font-family:'Cinzel',serif;font-weight:600;font-size:132px;line-height:1.15;letter-spacing:.1em;padding:.12em 0 0 .1em}
+.w span{display:inline-block;background:linear-gradient(100deg,var(--oro3) 0%,var(--oro) 30%,#fff1c4 50%,var(--oro) 70%,var(--oro3) 100%);
+  background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 10px rgba(0,0,0,.6))}
+.linea{position:absolute;left:50%;top:1512px;height:2px;width:0;background:linear-gradient(90deg,transparent,var(--oro),transparent);transform:translateX(-50%)}
+/* Tarjeta final */
+#fin{background:#050403}
+#fin .marco{position:absolute;left:56px;right:56px;top:210px;bottom:210px;border:1px solid rgba(217,173,82,.0)}
+#fin .esq{position:absolute;width:70px;height:70px;border-color:var(--oro);border-style:solid;opacity:.85}
+#fin .tl{left:56px;top:210px;border-width:2px 0 0 2px}#fin .tr{right:56px;top:210px;border-width:2px 2px 0 0}
+#fin .bl{left:56px;bottom:210px;border-width:0 0 2px 2px}#fin .br{right:56px;bottom:210px;border-width:0 2px 2px 0}
+#nombre{position:absolute;left:0;right:0;top:700px;text-align:center;font-family:'Cinzel',serif;font-weight:500;font-size:128px;letter-spacing:.2em;padding:.25em 0 0 .2em;line-height:1}
+#nombre span{display:inline-block;background:linear-gradient(100deg,var(--oro3) 0%,var(--oro) 30%,#fff1c4 50%,var(--oro) 70%,var(--oro3) 100%);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+#sub{position:absolute;left:0;right:0;top:900px;text-align:center;font-family:'Cinzel',serif;font-size:28px;letter-spacing:.6em;padding-left:.6em;color:var(--oro2)}
+#regla{position:absolute;left:50%;top:975px;height:1px;width:0;background:linear-gradient(90deg,transparent,var(--oro),transparent);transform:translateX(-50%)}
+#lema{position:absolute;left:0;right:0;top:1010px;text-align:center;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;font-size:72px}
+#lema em{font-weight:500;color:var(--oro2)}
+#cta{position:absolute;left:0;right:0;top:1180px;text-align:center;font-family:'Outfit',sans-serif;font-weight:300;font-size:30px;letter-spacing:.16em;padding-left:.16em}
+#tel{position:absolute;left:0;right:0;top:1228px;text-align:center;font-family:'Cinzel',serif;font-weight:500;font-size:74px;letter-spacing:.08em;color:var(--oro2)}
+#ig{position:absolute;left:0;right:0;top:1340px;text-align:center;font-family:'Outfit',sans-serif;font-weight:300;font-size:28px;letter-spacing:.1em;opacity:.8}
+</style></head><body>
+<div class="capa" id="marca"><b>EXÓTICO</b><span>BAR &amp; MIXOLOGY</span></div>
+<div class="capa" id="p1"><div class="halo"></div><div class="palabra"><div class="w">PRECISIÓN.</div></div><div class="linea"></div></div>
+<div class="capa" id="p2"><div class="halo"></div><div class="palabra"><div class="w">TÉCNICA.</div></div><div class="linea"></div></div>
+<div class="capa" id="p3"><div class="halo"></div><div class="palabra"><div class="w">SHOW.</div></div><div class="linea"></div></div>
+<div class="capa" id="p4"><div class="halo"></div><div class="palabra"><div class="w">EXPERIENCIA.</div></div><div class="linea"></div></div>
+<div class="capa" id="fin">
+  <div class="esq tl"></div><div class="esq tr"></div><div class="esq bl"></div><div class="esq br"></div>
+  <div id="nombre"></div><div id="sub">BAR &amp; MIXOLOGY</div><div id="regla"></div>
+  <div id="lema">Creo <em>experiencias.</em></div>
+  <div id="cta">RESERVA TU FECHA POR WHATSAPP</div><div id="tel">829-320-9581</div><div id="ig">@exotico_mixology</div>
+</div>
+<script>
+// T = tiempos inyectados desde montar.py: {marca:[a], p1:[a,z], ..., fin:[a]}
+let T = {marca:[1.4], p1:[2.1,5.5], p2:[5.6,7.6], p3:[7.7,11.8], p4:[16.3,19.4], fin:[20.9]};
+let SOLO_FIN = false;
+const $ = id => document.getElementById(id);
+const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const eo = x => 1 - Math.pow(1 - cl(x), 3);
+const seg = (t, a, b) => eo((t - a) / (b - a));
+// Cada palabra se parte en letras para animarlas por separado
+for (const id of ['p1','p2','p3','p4']) {
+  const w = $(id).querySelector('.w'); const txt = w.textContent; w.textContent = '';
+  for (const ch of txt) { const s = document.createElement('span'); s.textContent = ch; w.appendChild(s); }
+}
+{ const n = $('nombre'); for (const ch of 'EXÓTICO') { const s = document.createElement('span'); s.textContent = ch; n.appendChild(s); } }
+function palabra(id, t, a, z) {
+  const c = $(id); const vis = t >= a && t <= z;
+  c.style.opacity = vis ? 1 - seg(t, z - 0.18, z) : 0;
+  if (!vis) return;
+  const letras = c.querySelectorAll('.w span'); const n = letras.length;
+  letras.forEach((s, i) => {
+    const k = seg(t, a + i * 0.025, a + i * 0.025 + 0.22);         // golpe: entra en ~7 fotogramas
+    s.style.opacity = k;
+    s.style.transform = `translateY(${(1 - k) * 46}px) scale(${1.25 - 0.25 * k})`;
+    s.style.backgroundPosition = (100 - cl((t - a) / 1.4) * 100) + '% 0';
+  });
+  c.querySelector('.linea').style.width = (520 * seg(t, a + 0.12, a + 0.5)) + 'px';
+  c.querySelector('.w').style.letterSpacing = (0.1 + 0.03 * cl((t - a) / (z - a))) + 'em';   // deriva lenta
+}
+function render(t) {
+  const fa = T.fin[0];
+  $('marca').style.opacity = SOLO_FIN ? 0 : seg(t, T.marca[0], T.marca[0] + 0.4) * (t < fa ? 1 : 0);
+  for (const id of ['p1','p2','p3','p4']) { if (SOLO_FIN) { $(id).style.opacity = 0; continue; } palabra(id, t, T[id][0], T[id][1]); }
+  const f = $('fin'); const u = t - fa;
+  f.style.opacity = u >= 0 ? 1 : 0;
+  if (u < 0) return;
+  document.querySelectorAll('#fin .esq').forEach((e, i) => { const k = seg(u, 0.05 + i * 0.04, 0.45 + i * 0.04); e.style.opacity = 0.85 * k; e.style.transform = `scale(${1.3 - 0.3 * k})`; });
+  $('nombre').querySelectorAll('span').forEach((s, i) => {
+    const k = seg(u, 0.1 + i * 0.06, 0.45 + i * 0.06);
+    s.style.opacity = k; s.style.filter = `blur(${(1 - k) * 10}px)`; s.style.transform = `translateY(${(1 - k) * 20}px)`;
+    s.style.backgroundPosition = (100 - cl((u - 0.3) / 1.8) * 100) + '% 0';
+  });
+  $('sub').style.opacity = seg(u, 0.55, 0.95);
+  $('regla').style.width = (600 * seg(u, 0.6, 1.1)) + 'px';
+  $('lema').style.opacity = seg(u, 0.75, 1.2); $('lema').style.transform = `translateY(${(1 - seg(u, 0.75, 1.2)) * 14}px)`;
+  for (const [id, a] of [['cta', 1.0], ['tel', 1.1], ['ig', 1.25]]) { const k = seg(u, a, a + 0.4); $(id).style.opacity = k; $(id).style.transform = `translateY(${(1 - k) * 12}px)`; }
+}
+render(0);
+</script></body></html>
