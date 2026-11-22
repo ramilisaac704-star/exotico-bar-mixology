@@ -10,9 +10,10 @@ html,body{width:1080px;height:1920px;background:transparent;overflow:hidden;colo
 #marca b{display:block;font-weight:400;font-size:28px;letter-spacing:.36em;padding-left:.36em}
 #marca span{display:block;font-size:11px;letter-spacing:.6em;margin-top:9px;padding-left:.6em}
 /* Palabras de golpe: tercio inferior, por encima de los 340 px de la interfaz */
-.palabra{position:absolute;left:0;right:0;top:1330px;text-align:center}
+.palabra{position:absolute;left:0;right:0;top:1290px;text-align:center}
 .halo{position:absolute;left:-60px;right:-60px;top:1230px;height:380px;background:radial-gradient(50% 50% at 50% 50%,rgba(5,4,3,.6),rgba(5,4,3,.3) 55%,rgba(5,4,3,0) 100%)}
-.w{display:inline-block;font-family:'Cinzel',serif;font-weight:600;font-size:132px;line-height:1.15;letter-spacing:.1em;padding:.12em 0 0 .1em}
+.w{display:inline-block;white-space:nowrap;font-family:'Cinzel',serif;font-weight:600;font-size:132px;line-height:1.3;letter-spacing:.1em;padding:.28em 0 0 .1em}
+.w.larga{font-size:104px;letter-spacing:.06em}
 .w span{display:inline-block;background:linear-gradient(100deg,var(--oro3) 0%,var(--oro) 30%,#fff1c4 50%,var(--oro) 70%,var(--oro3) 100%);
   background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 10px rgba(0,0,0,.6))}
 .linea{position:absolute;left:50%;top:1512px;height:2px;width:0;background:linear-gradient(90deg,transparent,var(--oro),transparent);transform:translateX(-50%)}
@@ -22,7 +23,8 @@ html,body{width:1080px;height:1920px;background:transparent;overflow:hidden;colo
 #fin .esq{position:absolute;width:70px;height:70px;border-color:var(--oro);border-style:solid;opacity:.85}
 #fin .tl{left:56px;top:210px;border-width:2px 0 0 2px}#fin .tr{right:56px;top:210px;border-width:2px 2px 0 0}
 #fin .bl{left:56px;bottom:210px;border-width:0 0 2px 2px}#fin .br{right:56px;bottom:210px;border-width:0 2px 2px 0}
-#nombre{position:absolute;left:0;right:0;top:700px;text-align:center;font-family:'Cinzel',serif;font-weight:500;font-size:128px;letter-spacing:.2em;padding:.25em 0 0 .2em;line-height:1}
+#nombre{position:absolute;left:0;right:0;top:640px;text-align:center;font-family:'Cinzel',serif;font-weight:500;font-size:128px;letter-spacing:.2em;padding:.25em 0 0 .2em;line-height:1.4}
+#nombre span{padding-top:.3em}
 #nombre span{display:inline-block;background:linear-gradient(100deg,var(--oro3) 0%,var(--oro) 30%,#fff1c4 50%,var(--oro) 70%,var(--oro3) 100%);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
 #sub{position:absolute;left:0;right:0;top:900px;text-align:center;font-family:'Cinzel',serif;font-size:28px;letter-spacing:.6em;padding-left:.6em;color:var(--oro2)}
 #regla{position:absolute;left:50%;top:975px;height:1px;width:0;background:linear-gradient(90deg,transparent,var(--oro),transparent);transform:translateX(-50%)}
@@ -36,7 +38,7 @@ html,body{width:1080px;height:1920px;background:transparent;overflow:hidden;colo
 <div class="capa" id="p1"><div class="halo"></div><div class="palabra"><div class="w">PRECISIÓN.</div></div><div class="linea"></div></div>
 <div class="capa" id="p2"><div class="halo"></div><div class="palabra"><div class="w">TÉCNICA.</div></div><div class="linea"></div></div>
 <div class="capa" id="p3"><div class="halo"></div><div class="palabra"><div class="w">SHOW.</div></div><div class="linea"></div></div>
-<div class="capa" id="p4"><div class="halo"></div><div class="palabra"><div class="w">EXPERIENCIA.</div></div><div class="linea"></div></div>
+<div class="capa" id="p4"><div class="halo"></div><div class="palabra"><div class="w larga">EXPERIENCIA.</div></div><div class="linea"></div></div>
 <div class="capa" id="fin">
   <div class="esq tl"></div><div class="esq tr"></div><div class="esq bl"></div><div class="esq br"></div>
   <div id="nombre"></div><div id="sub">BAR &amp; MIXOLOGY</div><div id="regla"></div>
@@ -69,7 +71,8 @@ function palabra(id, t, a, z) {
     s.style.backgroundPosition = (100 - cl((t - a) / 1.4) * 100) + '% 0';
   });
   c.querySelector('.linea').style.width = (520 * seg(t, a + 0.12, a + 0.5)) + 'px';
-  c.querySelector('.w').style.letterSpacing = (0.1 + 0.03 * cl((t - a) / (z - a))) + 'em';   // deriva lenta
+  const w0 = c.querySelector('.w').classList.contains('larga') ? 0.06 : 0.1;
+  c.querySelector('.w').style.letterSpacing = (w0 + 0.025 * cl((t - a) / (z - a))) + 'em';   // deriva lenta
 }
 function render(t) {
   const fa = T.fin[0];
