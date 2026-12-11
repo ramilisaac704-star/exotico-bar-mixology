@@ -1,0 +1,488 @@
+[
+ {
+  "texto": "¿El mojito?",
+  "entra": 0.0,
+  "sale": 1.03,
+  "corte": false
+ },
+ {
+  "texto": "¿Estás preparándolo bien",
+  "entra": 1.03,
+  "sale": 2.29,
+  "corte": true
+ },
+ {
+  "texto": "o llevas años haciéndolo mal?",
+  "entra": 2.29,
+  "sale": 4.85,
+  "corte": true
+ },
+ {
+  "texto": "¿Cuántos mojitos",
+  "entra": 4.85,
+  "sale": 5.63,
+  "corte": true
+ },
+ {
+  "texto": "te has tomado en tu vida?",
+  "entra": 5.63,
+  "sale": 7.17,
+  "corte": true
+ },
+ {
+  "texto": "¿100?",
+  "entra": 7.17,
+  "sale": 7.71,
+  "corte": true
+ },
+ {
+  "texto": "¿1.000?",
+  "entra": 7.71,
+  "sale": 8.53,
+  "corte": true
+ },
+ {
+  "texto": "¿Pero sabes realmente cómo",
+  "entra": 8.53,
+  "sale": 10.39,
+  "corte": true
+ },
+ {
+  "texto": "se prepara uno correctamente?",
+  "entra": 10.39,
+  "sale": 12.37,
+  "corte": true
+ },
+ {
+  "texto": "Hoy vamos a descubrir",
+  "entra": 12.37,
+  "sale": 13.33,
+  "corte": true
+ },
+ {
+  "texto": "algunos secretos",
+  "entra": 13.33,
+  "sale": 14.33,
+  "corte": true
+ },
+ {
+  "texto": "de uno de los cócteles",
+  "entra": 14.33,
+  "sale": 15.33,
+  "corte": true
+ },
+ {
+  "texto": "más famosos del mundo",
+  "entra": 15.33,
+  "sale": 17.24,
+  "corte": true
+ },
+ {
+  "texto": "El mojito nació en Cuba",
+  "entra": 19.05,
+  "sale": 20.33,
+  "corte": false
+ },
+ {
+  "texto": "y evolucionó a partir",
+  "entra": 20.33,
+  "sale": 21.53,
+  "corte": true
+ },
+ {
+  "texto": "de antiguas bebidas",
+  "entra": 21.53,
+  "sale": 22.71,
+  "corte": true
+ },
+ {
+  "texto": "de aguardiente de caña",
+  "entra": 22.71,
+  "sale": 24.29,
+  "corte": true
+ },
+ {
+  "texto": "cítricos, azúcar y hierbas",
+  "entra": 24.29,
+  "sale": 26.13,
+  "corte": true
+ },
+ {
+  "texto": "Con el tiempo, el ron cubano",
+  "entra": 26.13,
+  "sale": 28.05,
+  "corte": true
+ },
+ {
+  "texto": "se convirtió en su protagonista",
+  "entra": 28.05,
+  "sale": 30.08,
+  "corte": true
+ },
+ {
+  "texto": "Hay que machacarla",
+  "entra": 32.07,
+  "sale": 33.01,
+  "corte": false
+ },
+ {
+  "texto": "o darle una palmada",
+  "entra": 33.01,
+  "sale": 34.63,
+  "corte": true
+ },
+ {
+  "texto": "La hierbabuena contiene",
+  "entra": 34.63,
+  "sale": 35.65,
+  "corte": true
+ },
+ {
+  "texto": "aceites aromáticos",
+  "entra": 35.65,
+  "sale": 36.79,
+  "corte": true
+ },
+ {
+  "texto": "que aportan frescura",
+  "entra": 36.79,
+  "sale": 38.23,
+  "corte": true
+ },
+ {
+  "texto": "Presionarla suavemente",
+  "entra": 38.23,
+  "sale": 39.61,
+  "corte": true
+ },
+ {
+  "texto": "ayuda a liberarlos",
+  "entra": 39.61,
+  "sale": 40.89,
+  "corte": true
+ },
+ {
+  "texto": "pero triturarla demasiado",
+  "entra": 40.89,
+  "sale": 42.09,
+  "corte": true
+ },
+ {
+  "texto": "puede producir",
+  "entra": 42.09,
+  "sale": 43.07,
+  "corte": true
+ },
+ {
+  "texto": "sabores amargos y vegetales",
+  "entra": 43.07,
+  "sale": 45.11,
+  "corte": true
+ },
+ {
+  "texto": "La palmada, por otro lado",
+  "entra": 45.11,
+  "sale": 46.73,
+  "corte": true
+ },
+ {
+  "texto": "potencia su aroma, especialmente",
+  "entra": 46.73,
+  "sale": 48.29,
+  "corte": true
+ },
+ {
+  "texto": "cuando la utilizamos",
+  "entra": 48.29,
+  "sale": 49.59,
+  "corte": true
+ },
+ {
+  "texto": "como decoración",
+  "entra": 49.59,
+  "sale": 50.76,
+  "corte": true
+ },
+ {
+  "texto": "Lo ideal es utilizar",
+  "entra": 52.43,
+  "sale": 53.45,
+  "corte": false
+ },
+ {
+  "texto": "zumo fresco",
+  "entra": 53.45,
+  "sale": 54.39,
+  "corte": true
+ },
+ {
+  "texto": "Si machacas demasiado",
+  "entra": 54.39,
+  "sale": 55.59,
+  "corte": true
+ },
+ {
+  "texto": "la cáscara",
+  "entra": 55.59,
+  "sale": 56.53,
+  "corte": true
+ },
+ {
+  "texto": "puedes liberar",
+  "entra": 56.53,
+  "sale": 57.11,
+  "corte": true
+ },
+ {
+  "texto": "compuestos amargos",
+  "entra": 57.11,
+  "sale": 58.47,
+  "corte": true
+ },
+ {
+  "texto": "Y recuerda",
+  "entra": 58.47,
+  "sale": 59.29,
+  "corte": true
+ },
+ {
+  "texto": "el secreto no es",
+  "entra": 59.29,
+  "sale": 60.35,
+  "corte": true
+ },
+ {
+  "texto": "agregar más lima",
+  "entra": 60.35,
+  "sale": 61.53,
+  "corte": true
+ },
+ {
+  "texto": "sino equilibrar la acidez",
+  "entra": 61.53,
+  "sale": 62.73,
+  "corte": true
+ },
+ {
+  "texto": "con el azúcar y el ron",
+  "entra": 62.73,
+  "sale": 64.44,
+  "corte": true
+ },
+ {
+  "texto": "El mojito clásico utiliza",
+  "entra": 66.63,
+  "sale": 68.07,
+  "corte": false
+ },
+ {
+  "texto": "ron blanco para mantener",
+  "entra": 68.07,
+  "sale": 69.41,
+  "corte": true
+ },
+ {
+  "texto": "el protagonismo de la lima",
+  "entra": 69.41,
+  "sale": 70.95,
+  "corte": true
+ },
+ {
+  "texto": "y la hierbabuena",
+  "entra": 70.95,
+  "sale": 72.05,
+  "corte": true
+ },
+ {
+  "texto": "El ron añejo también funciona",
+  "entra": 72.05,
+  "sale": 73.99,
+  "corte": true
+ },
+ {
+  "texto": "pero transforma",
+  "entra": 73.99,
+  "sale": 74.67,
+  "corte": true
+ },
+ {
+  "texto": "su perfil de sabor",
+  "entra": 74.67,
+  "sale": 75.91,
+  "corte": true
+ },
+ {
+  "texto": "En cuanto al hielo",
+  "entra": 75.91,
+  "sale": 77.03,
+  "corte": true
+ },
+ {
+  "texto": "puedes utilizar cubos",
+  "entra": 77.03,
+  "sale": 78.25,
+  "corte": true
+ },
+ {
+  "texto": "o hielo triturado",
+  "entra": 78.25,
+  "sale": 79.51,
+  "corte": true
+ },
+ {
+  "texto": "El triturado enfría más rápido",
+  "entra": 79.51,
+  "sale": 81.49,
+  "corte": true
+ },
+ {
+  "texto": "pero se derrite antes",
+  "entra": 81.49,
+  "sale": 82.59,
+  "corte": true
+ },
+ {
+  "texto": "y diluye más la bebida",
+  "entra": 82.59,
+  "sale": 84.52,
+  "corte": true
+ },
+ {
+  "texto": "El mojito normalmente se prepara",
+  "entra": 86.45,
+  "sale": 88.31,
+  "corte": false
+ },
+ {
+  "texto": "directamente en el vaso",
+  "entra": 88.31,
+  "sale": 89.81,
+  "corte": true
+ },
+ {
+  "texto": "El agua con gas",
+  "entra": 89.81,
+  "sale": 90.53,
+  "corte": true
+ },
+ {
+  "texto": "se incorpora al final",
+  "entra": 90.53,
+  "sale": 91.55,
+  "corte": true
+ },
+ {
+  "texto": "y se mezcla suavemente",
+  "entra": 91.55,
+  "sale": 93.23,
+  "corte": true
+ },
+ {
+  "texto": "para conservar sus burbujas",
+  "entra": 93.23,
+  "sale": 95.18,
+  "corte": true
+ },
+ {
+  "texto": "Colocamos hierbabuena",
+  "entra": 97.01,
+  "sale": 98.55,
+  "corte": false
+ },
+ {
+  "texto": "azúcar y zumo de lima",
+  "entra": 98.55,
+  "sale": 100.15,
+  "corte": true
+ },
+ {
+  "texto": "Presionamos suavemente",
+  "entra": 100.15,
+  "sale": 101.77,
+  "corte": true
+ },
+ {
+  "texto": "añadimos ron blanco",
+  "entra": 101.77,
+  "sale": 103.33,
+  "corte": true
+ },
+ {
+  "texto": "hielo y mezclamos",
+  "entra": 103.33,
+  "sale": 104.71,
+  "corte": true
+ },
+ {
+  "texto": "Completamos con agua con gas",
+  "entra": 104.71,
+  "sale": 106.53,
+  "corte": true
+ },
+ {
+  "texto": "removemos delicadamente",
+  "entra": 106.53,
+  "sale": 107.77,
+  "corte": true
+ },
+ {
+  "texto": "y decoramos con una ramita",
+  "entra": 107.77,
+  "sale": 109.49,
+  "corte": true
+ },
+ {
+  "texto": "fresca de hierbabuena",
+  "entra": 109.49,
+  "sale": 110.81,
+  "corte": true
+ },
+ {
+  "texto": "y una rodaja de lima",
+  "entra": 110.81,
+  "sale": 112.54,
+  "corte": true
+ },
+ {
+  "texto": "Dale una palmada",
+  "entra": 113.65,
+  "sale": 114.49,
+  "corte": false
+ },
+ {
+  "texto": "a la hierbabuena",
+  "entra": 114.49,
+  "sale": 115.25,
+  "corte": true
+ },
+ {
+  "texto": "antes de decorar",
+  "entra": 115.25,
+  "sale": 116.31,
+  "corte": true
+ },
+ {
+  "texto": "para potenciar su aroma",
+  "entra": 116.31,
+  "sale": 117.83,
+  "corte": true
+ },
+ {
+  "texto": "Y recuerda",
+  "entra": 117.83,
+  "sale": 118.67,
+  "corte": true
+ },
+ {
+  "texto": "un buen mojito no depende",
+  "entra": 118.67,
+  "sale": 120.11,
+  "corte": true
+ },
+ {
+  "texto": "de mezclar ingredientes al azar",
+  "entra": 120.11,
+  "sale": 122.22,
+  "corte": true
+ }
+]

@@ -5,8 +5,8 @@
 
 ## Archivo
 
-- `exotico-secretos-del-mojito.mp4` — 1080 × 1920, 30 fps, 2:19.6
-- Portada sugerida: `portada.jpg` (fotograma 1,6 s con el título «Los secretos del Mojito»)
+- `exotico-secretos-del-mojito.mp4` — 1080 × 1920, 30 fps, 2:19.6, 37 MB
+- Portada sugerida: `portada.jpg` (primer plano del mojito con el título «Los secretos del Mojito»)
 
 ## Texto (caption)
 
