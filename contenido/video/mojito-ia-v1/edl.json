@@ -1,0 +1,349 @@
+{
+  "fps": 30,
+  "cuerpo_s": 133.3,
+  "planos": [
+    {
+      "plano": "h1",
+      "imagen": "h1_s101.png",
+      "movimiento": "avance",
+      "entra": 0.0,
+      "sale": 2.3
+    },
+    {
+      "plano": "h4",
+      "imagen": "h4_s104.png",
+      "movimiento": "orbita",
+      "entra": 2.3,
+      "sale": 4.7
+    },
+    {
+      "plano": "h2",
+      "imagen": "h2_s102.png",
+      "movimiento": "lateral_d",
+      "entra": 4.7,
+      "sale": 8.4
+    },
+    {
+      "plano": "h3",
+      "imagen": "h3_s103.png",
+      "movimiento": "dron",
+      "entra": 8.4,
+      "sale": 12.267
+    },
+    {
+      "plano": "f3",
+      "imagen": "f3_s193.png",
+      "movimiento": "retroceso",
+      "entra": 12.267,
+      "sale": 14.4
+    },
+    {
+      "plano": "x1",
+      "imagen": "x1_s201.png",
+      "movimiento": "avance",
+      "entra": 14.4,
+      "sale": 17.133
+    },
+    {
+      "plano": "c1",
+      "imagen": "c1_s111.png",
+      "movimiento": "lateral_d",
+      "entra": 17.133,
+      "sale": 20.533
+    },
+    {
+      "plano": "c3",
+      "imagen": "c3_s113.png",
+      "movimiento": "lateral_i",
+      "entra": 20.533,
+      "sale": 23.467
+    },
+    {
+      "plano": "c2",
+      "imagen": "c2_s122.png",
+      "movimiento": "avance",
+      "entra": 23.467,
+      "sale": 26.067
+    },
+    {
+      "plano": "c4",
+      "imagen": "c4_s114.png",
+      "movimiento": "avance",
+      "entra": 26.067,
+      "sale": 30.067
+    },
+    {
+      "plano": "m1",
+      "imagen": "m1_s121.png",
+      "movimiento": "orbita",
+      "entra": 30.067,
+      "sale": 32.0
+    },
+    {
+      "plano": "m2",
+      "imagen": "m2_s132.png",
+      "movimiento": "avance",
+      "entra": 32.0,
+      "sale": 33.4
+    },
+    {
+      "plano": "m5",
+      "imagen": "m5_s125.png",
+      "movimiento": "retroceso",
+      "entra": 33.4,
+      "sale": 34.533
+    },
+    {
+      "plano": "m3",
+      "imagen": "m3_s123.png",
+      "movimiento": "dron",
+      "entra": 34.533,
+      "sale": 38.133
+    },
+    {
+      "plano": "x2",
+      "imagen": "x2_s222.png",
+      "movimiento": "avance",
+      "entra": 38.133,
+      "sale": 40.867
+    },
+    {
+      "plano": "m4",
+      "imagen": "m4_s124.png",
+      "movimiento": "lateral_d",
+      "entra": 40.867,
+      "sale": 45.067
+    },
+    {
+      "plano": "x3",
+      "imagen": "x3_s203.png",
+      "movimiento": "avance",
+      "entra": 45.067,
+      "sale": 47.8
+    },
+    {
+      "plano": "m6",
+      "imagen": "m6_s126.png",
+      "movimiento": "orbita",
+      "entra": 47.8,
+      "sale": 50.667
+    },
+    {
+      "plano": "l1",
+      "imagen": "l1_s131.png",
+      "movimiento": "lateral_i",
+      "entra": 50.667,
+      "sale": 52.333
+    },
+    {
+      "plano": "l2",
+      "imagen": "l2_s132.png",
+      "movimiento": "avance",
+      "entra": 52.333,
+      "sale": 54.4
+    },
+    {
+      "plano": "l3",
+      "imagen": "l3_s133.png",
+      "movimiento": "dron",
+      "entra": 54.4,
+      "sale": 58.4
+    },
+    {
+      "plano": "x4",
+      "imagen": "x4_s204.png",
+      "movimiento": "retroceso",
+      "entra": 58.4,
+      "sale": 61.467
+    },
+    {
+      "plano": "l4",
+      "imagen": "l4_s134.png",
+      "movimiento": "avance",
+      "entra": 61.467,
+      "sale": 64.4
+    },
+    {
+      "plano": "r1",
+      "imagen": "r1_s141.png",
+      "movimiento": "avance",
+      "entra": 64.4,
+      "sale": 66.533
+    },
+    {
+      "plano": "r2",
+      "imagen": "r2_s142.png",
+      "movimiento": "lateral_d",
+      "entra": 66.533,
+      "sale": 69.533
+    },
+    {
+      "plano": "x5",
+      "imagen": "x5_s205.png",
+      "movimiento": "orbita",
+      "entra": 69.533,
+      "sale": 71.933
+    },
+    {
+      "plano": "r3",
+      "imagen": "r3_s143.png",
+      "movimiento": "avance",
+      "entra": 71.933,
+      "sale": 75.867
+    },
+    {
+      "plano": "i1",
+      "imagen": "i1_s151.png",
+      "movimiento": "lateral_i",
+      "entra": 75.867,
+      "sale": 79.467
+    },
+    {
+      "plano": "i2",
+      "imagen": "i2_s152.png",
+      "movimiento": "dron",
+      "entra": 79.467,
+      "sale": 84.1
+    },
+    {
+      "plano": "a1",
+      "imagen": "a1_s161.png",
+      "movimiento": "avance",
+      "entra": 84.1,
+      "sale": 86.4
+    },
+    {
+      "plano": "a2",
+      "imagen": "a2_s162.png",
+      "movimiento": "orbita",
+      "entra": 86.4,
+      "sale": 89.733
+    },
+    {
+      "plano": "x6",
+      "imagen": "x6_s206.png",
+      "movimiento": "avance",
+      "entra": 89.733,
+      "sale": 92.0
+    },
+    {
+      "plano": "a3",
+      "imagen": "a3_s163.png",
+      "movimiento": "dron",
+      "entra": 92.0,
+      "sale": 94.933
+    },
+    {
+      "plano": "p0",
+      "imagen": "p0_s171.png",
+      "movimiento": "retroceso",
+      "entra": 94.933,
+      "sale": 96.933
+    },
+    {
+      "plano": "p1",
+      "imagen": "p1_s172.png",
+      "movimiento": "dron",
+      "entra": 96.933,
+      "sale": 100.1
+    },
+    {
+      "plano": "p2",
+      "imagen": "p2_s183.png",
+      "movimiento": "avance",
+      "entra": 100.1,
+      "sale": 101.7
+    },
+    {
+      "plano": "p3",
+      "imagen": "p3_s174.png",
+      "movimiento": "avance",
+      "entra": 101.7,
+      "sale": 103.267
+    },
+    {
+      "plano": "p4",
+      "imagen": "p4_s175.png",
+      "movimiento": "avance",
+      "entra": 103.267,
+      "sale": 104.667
+    },
+    {
+      "plano": "p5",
+      "imagen": "p5_s176.png",
+      "movimiento": "orbita",
+      "entra": 104.667,
+      "sale": 106.467
+    },
+    {
+      "plano": "p6",
+      "imagen": "p6_s177.png",
+      "movimiento": "avance",
+      "entra": 106.467,
+      "sale": 107.733
+    },
+    {
+      "plano": "p7",
+      "imagen": "p7_s178.png",
+      "movimiento": "retroceso",
+      "entra": 107.733,
+      "sale": 112.1
+    },
+    {
+      "plano": "s1",
+      "imagen": "s1_s181.png",
+      "movimiento": "avance",
+      "entra": 112.1,
+      "sale": 113.6
+    },
+    {
+      "plano": "m5b",
+      "imagen": "m5_s125.png",
+      "movimiento": "avance",
+      "entra": 113.6,
+      "sale": 115.733
+    },
+    {
+      "plano": "x8",
+      "imagen": "x8_s208.png",
+      "movimiento": "avance",
+      "entra": 115.733,
+      "sale": 117.733
+    },
+    {
+      "plano": "f1",
+      "imagen": "f1_s191.png",
+      "movimiento": "lateral_d",
+      "entra": 117.733,
+      "sale": 121.933
+    },
+    {
+      "plano": "l4b",
+      "imagen": "l4_s134.png",
+      "movimiento": "orbita",
+      "entra": 121.933,
+      "sale": 124.4
+    },
+    {
+      "plano": "f2",
+      "imagen": "f2_s192.png",
+      "movimiento": "avance",
+      "entra": 124.4,
+      "sale": 126.333
+    },
+    {
+      "plano": "f3b",
+      "imagen": "f3_s193.png",
+      "movimiento": "lateral_i",
+      "entra": 126.333,
+      "sale": 131.8
+    },
+    {
+      "plano": "p7b",
+      "imagen": "p7_s178.png",
+      "movimiento": "avance",
+      "entra": 131.8,
+      "sale": 133.3
+    }
+  ]
+}
