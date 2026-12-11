@@ -1,0 +1,58 @@
+{
+  "estilo": ", ultra realistic photograph, cinematic lighting, low key, deep black shadows, warm golden accent light, high detail, professional advertising photography, no text, no labels",
+  "tomas": [
+    {"id": "h1", "seed": 101, "prompt": "extreme close-up macro photograph of an ice-cold mojito cocktail in a tall highball glass, fresh mint leaves, lime wedges and crushed ice, condensation droplets on the glass, tiny rising bubbles, pure black background, golden rim light"},
+    {"id": "h2", "seed": 102, "prompt": "a long row of mojito cocktails in tall highball glasses lined up on a glossy black bar counter, fresh mint sprigs and lime wheels, shallow depth of field, receding into darkness, warm golden bokeh lights"},
+    {"id": "h3", "seed": 103, "prompt": "top-down flat lay of mojito ingredients on black slate, a bunch of fresh mint, halved limes, a small bowl of white sugar, crystal clear ice cubes, a wooden muddler, a bar spoon and an empty highball glass, dramatic low key light"},
+    {"id": "h4", "seed": 104, "prompt": "a mojito cocktail backlit by golden light, thin wisps of smoke curling around the glass, glowing mint leaves and lime, pure black background, moody luxury still life"},
+
+    {"id": "c1", "seed": 111, "prompt": "cinematic photograph of an old Havana street at golden hour, colorful colonial buildings with iron balconies, a classic 1950s car parked by the curb, warm sunlight and long shadows, nostalgic film look, empty street, no people"},
+    {"id": "c2", "seed": 112, "prompt": "sugar cane field at sunset in the Caribbean countryside, tall green sugar cane stalks backlit by the golden sun, warm haze, cinematic landscape"},
+    {"id": "c3", "seed": 113, "prompt": "vintage wooden bar counter in an old Cuban tavern, antique glass bottles of cane spirit without labels, freshly cut sugar cane stalks, limes, a bowl of raw sugar and fresh herbs, warm candle light, 1920s atmosphere"},
+    {"id": "c4", "seed": 114, "prompt": "rows of old oak rum barrels aging in a dim stone cellar, warm amber light rays, dust floating in the air, cinematic"},
+
+    {"id": "m1", "seed": 121, "prompt": "macro photograph of fresh mint leaves covered in water droplets, vivid green, pure black background, golden rim light, shallow depth of field"},
+    {"id": "m2", "seed": 122, "prompt": "close-up of a wooden muddler gently pressing fresh mint leaves at the bottom of a highball glass, black bar counter, warm golden side light"},
+    {"id": "m3", "seed": 123, "prompt": "extreme macro of a fresh mint leaf surface showing glistening aromatic oil glands and veins, backlit, glowing green, black background"},
+    {"id": "m4", "seed": 124, "prompt": "inside a glass, over-crushed shredded dark bruised mint leaves turned into a wilted dark green pulp, unappetizing, moody dark lighting, macro"},
+    {"id": "m5", "seed": 125, "prompt": "a fresh mint sprig resting on the open palm of a hand, close-up, black background, warm golden light, natural skin"},
+    {"id": "m6", "seed": 126, "prompt": "close-up of the top of a mojito with a lush fresh mint sprig garnish and a lime wheel, crushed ice, condensation, faint aromatic mist, black background, golden rim light"},
+
+    {"id": "l1", "seed": 131, "prompt": "halved fresh limes on black slate, juicy glistening pulp, water droplets, dramatic low key golden light, macro"},
+    {"id": "l2", "seed": 132, "prompt": "fresh lime juice dripping from a squeezed lime half into a small steel jigger, juice droplets frozen in the air, black background, golden backlight, high speed photography"},
+    {"id": "l3", "seed": 133, "prompt": "macro of crushed lime wedges with green peel at the bottom of a glass, peel texture and citrus oil, dark moody light"},
+    {"id": "l4", "seed": 134, "prompt": "minimalist still life on black, a halved lime, a small bowl of white sugar and a small crystal glass of clear rum arranged in a row, perfectly balanced symmetrical composition, soft golden light"},
+
+    {"id": "r1", "seed": 141, "prompt": "clear white rum being poured from a crystal decanter into a highball glass full of ice and mint, liquid stream and splash, black background, golden rim light"},
+    {"id": "r2", "seed": 142, "prompt": "an unlabeled crystal bottle of clear white rum next to fresh mint and limes on a black marble bar, elegant, low key golden light"},
+    {"id": "r3", "seed": 143, "prompt": "amber aged rum in a crystal snifter glass, warm glow, an oak barrel blurred in the background, dark moody"},
+    {"id": "i1", "seed": 151, "prompt": "crystal clear ice cubes next to a bowl of finely crushed ice on a black surface, frosty texture, macro, cool light with golden accents"},
+    {"id": "i2", "seed": 152, "prompt": "macro of crushed ice melting inside a frosted glass, water droplets and condensation running down, black background"},
+
+    {"id": "a1", "seed": 161, "prompt": "a polished stainless steel cocktail shaker standing unused on a black bar counter, single spotlight, dramatic shadows, minimal"},
+    {"id": "a2", "seed": 162, "prompt": "a mojito being built directly in a tall highball glass on a black bar counter, a long bar spoon resting inside, mint, lime and ice, golden side light"},
+    {"id": "a3", "seed": 163, "prompt": "macro of sparkling soda water bubbles rising in a glass with mint leaves and ice, effervescence, black background, golden backlight"},
+
+    {"id": "p0", "seed": 171, "prompt": "bartender mise en place on a black marble bar counter, fresh mint, limes, sugar, an unlabeled bottle of white rum, an ice bucket, a highball glass, a muddler and a bar spoon, warm golden light, elegant"},
+    {"id": "p1", "seed": 172, "prompt": "top-down view into an empty highball glass with fresh mint leaves, white sugar and lime juice at the bottom, black background"},
+    {"id": "p2", "seed": 173, "prompt": "close-up of a wooden muddler pressing mint, sugar and lime at the bottom of a highball glass, black background, golden side light"},
+    {"id": "p3", "seed": 174, "prompt": "white rum being poured into a highball glass with muddled mint, clear liquid stream, black background, golden light"},
+    {"id": "p4", "seed": 175, "prompt": "ice cubes falling into a highball glass with mint, frozen motion splash, black background, golden rim light"},
+    {"id": "p5", "seed": 176, "prompt": "soda water being poured on top of a mojito in a highball glass, fizzing bubbles, black background, golden rim light"},
+    {"id": "p6", "seed": 177, "prompt": "a long bar spoon gently stirring a mojito in a highball glass, mint and lime swirling, condensation, black background"},
+    {"id": "p7", "seed": 178, "prompt": "perfect mojito cocktail in a tall highball glass garnished with a fresh mint sprig and a lime wheel, crushed ice, condensation, on a black marble bar, golden rim light, luxury advertising photography"},
+
+    {"id": "s1", "seed": 181, "prompt": "a single fresh mint sprig under a narrow spotlight on a pure black background, mysterious, dramatic golden light"},
+    {"id": "f1", "seed": 191, "prompt": "cocktail ingredients scattered chaotically on a dark bar counter, spilled sugar, random lime pieces and loose mint leaves, messy, moody light"},
+    {"id": "f2", "seed": 192, "prompt": "close-up of a frosted highball glass of mojito, thick frost and condensation on the glass, crushed ice, black background, cold atmosphere, golden rim light"},
+    {"id": "f3", "seed": 193, "prompt": "two frosted mojito glasses side by side on a black bar counter, fresh mint and lime, golden rim light, condensation, luxury"},
+
+    {"id": "x1", "seed": 201, "prompt": "a mojito cocktail on a wooden bar counter, a blurred vintage Havana bar with warm lamps in the background, golden evening light, nostalgic elegant mood"},
+    {"id": "x2", "seed": 202, "prompt": "a wooden muddler barely touching a few fresh whole mint leaves at the bottom of a highball glass, gentle pressure, black background, soft golden side light, macro"},
+    {"id": "x3", "seed": 203, "prompt": "faint aromatic mist rising from a fresh mint sprig, macro photograph, pure black background, golden backlight, ethereal"},
+    {"id": "x4", "seed": 204, "prompt": "a heap of many fresh whole limes on a black surface, glossy green skins, water droplets, low key golden light"},
+    {"id": "x5", "seed": 205, "prompt": "fresh mint leaves and a lime wheel suspended in crystal clear liquid with ice inside a glass, macro, clarity, black background, golden rim light"},
+    {"id": "x6", "seed": 206, "prompt": "sparkling soda water being poured from a small unlabeled glass bottle into a highball glass with mint and ice, fizzing, black background, golden rim light"},
+    {"id": "x8", "seed": 208, "prompt": "a fresh mint sprig being placed as garnish into a mojito glass full of crushed ice, close-up, black background, golden light"}
+  ]
+}
