@@ -3,7 +3,7 @@
   "total_s": 139.6,
   "marca_entra_s": 133.3,
   "musica": {"archivo": "Latinish.mp3", "fuente": "FreePD (CC0, dominio público)", "desde_s": 0.5, "bpm": 107.7},
-  "seleccion": {"c2": "c2_s122.png"},
+  "seleccion": {"c2": "c2_s122.png", "x2": "x2_s222.png"},
   "planos": [
     [0.00, "h1", "avance"],
     [2.30, "h4", "orbita"],
