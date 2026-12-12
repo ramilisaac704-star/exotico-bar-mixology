@@ -1,0 +1,555 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<title>Nitrógeno líquido — animación</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Outfit:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root{--negro:#0a0806;--oro:#d9ad52;--oro2:#f3d78c;--oro3:#9c6f1f;--crema:#f4ead6;--frio:#bfefff;--alerta:#e2603f}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--negro)}
+canvas,svg,#capa,#fin{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#art .g{fill:none;stroke:var(--oro);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+#art .c{fill:none;stroke:var(--crema);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;opacity:.75}
+#art .f{fill:none;stroke:var(--frio);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+#art .r{fill:none;stroke:var(--alerta);stroke-width:14;stroke-linecap:round}
+#art .fino{stroke-width:2.5}
+#art .grueso{stroke-width:9}
+.tx{position:absolute;left:0;right:0;text-align:center;opacity:0;color:var(--crema)}
+.lab{font-family:'Cinzel',serif;font-weight:500;font-size:32px;letter-spacing:.42em;padding-left:.42em;color:var(--oro2);display:flex;align-items:center;justify-content:center;gap:24px}
+.lab::before,.lab::after{content:"";display:block;width:80px;height:1px;background:linear-gradient(90deg,transparent,var(--oro))}
+.lab::after{background:linear-gradient(90deg,var(--oro),transparent)}
+.tit{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:104px;line-height:1.04;text-shadow:0 3px 18px rgba(0,0,0,.6);padding-top:.1em}
+.tit em,.big em{font-style:italic;font-weight:500;color:var(--oro2)}
+.big{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:230px;line-height:1;color:var(--oro2);text-shadow:0 0 40px rgba(217,173,82,.25)}
+.kw{font-family:'Cinzel',serif;font-weight:500;font-size:76px;letter-spacing:.14em;padding-left:.14em;color:var(--oro2);text-shadow:0 3px 20px rgba(0,0,0,.7)}
+.kw.c{color:var(--crema)}
+.pie{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:44px;line-height:1.1;color:var(--crema)}
+.nota{font-family:'Outfit',sans-serif;font-weight:300;font-size:30px;letter-spacing:.06em;color:var(--crema)}
+.mini{font-family:'Cinzel',serif;font-size:26px;letter-spacing:.3em;padding-left:.3em;color:var(--oro2)}
+#velo{position:absolute;left:-60px;right:-60px;top:1310px;height:380px;opacity:0;
+ background:radial-gradient(50% 50% at 50% 50%,rgba(8,6,4,.5),rgba(8,6,4,.3) 55%,rgba(8,6,4,0) 100%)}
+#sub{position:absolute;left:80px;right:80px;top:1440px;text-align:center;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;
+ font-size:66px;line-height:1.12;color:#f8efdc;text-shadow:0 2px 5px rgba(0,0,0,.9),0 0 26px rgba(0,0,0,.8);text-wrap:balance;opacity:0}
+/* tarjeta final */
+#fin{background:#060504;opacity:0;color:var(--crema)}
+#fin .c2{position:absolute;left:0;right:0;text-align:center}
+.oro{background:linear-gradient(100deg,var(--oro3) 0%,var(--oro) 30%,#fff1c4 50%,var(--oro) 70%,var(--oro3) 100%);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+#sello2{position:absolute;left:50%;top:400px;width:300px;height:300px;margin-left:-150px;filter:drop-shadow(0 14px 40px rgba(217,173,82,.25))}
+#nombre{top:740px;padding-top:.3em;font-family:'Cinzel',serif;font-weight:500;font-size:116px;line-height:1}
+#sub2{top:910px;font-family:'Cinzel',serif;font-size:30px;letter-spacing:.56em;padding-left:.56em;color:var(--oro2)}
+#linea{position:absolute;left:50%;top:992px;height:1px;width:0;background:linear-gradient(90deg,transparent,var(--oro),transparent);transform:translateX(-50%)}
+#lema{top:1030px;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:54px;line-height:1.15}
+#lema em{color:var(--oro2)}
+#cta{top:1196px;font-family:'Outfit',sans-serif;font-weight:300;font-size:26px;letter-spacing:.2em;padding-left:.2em}
+#tel{top:1240px;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:92px;color:var(--oro2);letter-spacing:.02em}
+#ig{top:1366px;font-family:'Outfit',sans-serif;font-weight:300;font-size:28px;letter-spacing:.08em;opacity:.8}
+.marco{position:absolute;left:56px;right:56px;top:200px;bottom:200px;border:1px solid rgba(217,173,82,.42)}
+</style></head><body>
+<canvas id="fondo" width="1080" height="1920"></canvas>
+<svg id="art" viewBox="0 0 1080 1920">
+ <defs>
+  <filter id="brillo" x="-20%" y="-20%" width="140%" height="140%">
+   <feGaussianBlur stdDeviation="5" result="b"/><feColorMatrix in="b" type="matrix" values="1 0 0 0 0  0 .85 0 0 0  0 0 .55 0 0  0 0 0 .7 0" result="g"/>
+   <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <linearGradient id="gFrio" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dff7ff"/><stop offset="1" stop-color="#6fc6e6"/></linearGradient>
+  <linearGradient id="gOro" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3d78c"/><stop offset="1" stop-color="#9c6f1f"/></linearGradient>
+ </defs>
+ <g id="raiz" filter="url(#brillo)"></g>
+</svg>
+<canvas id="fx" width="1080" height="1920"></canvas>
+<div id="capa"><div id="velo"></div><div id="sub"></div></div>
+<div id="fin">
+ <canvas id="finfx" width="1080" height="1920"></canvas><div class="marco" id="marco"></div>
+ <img id="sello2" src="../../fotos/sello.webp" alt="">
+ <div class="c2 oro" id="nombre">EXÓTICO</div>
+ <div class="c2" id="sub2">BAR &amp; MIXOLOGY</div>
+ <div id="linea"></div>
+ <div class="c2" id="lema">No solo preparo cócteles.<br><em>Creo experiencias.</em></div>
+ <div class="c2" id="cta">RESERVA TU FECHA POR WHATSAPP</div>
+ <div class="c2" id="tel">829-320-9581</div>
+ <div class="c2" id="ig">@exotico_mixology</div>
+</div>
+<script src="datos.js"></script>
+<script>
+// Animación determinista: render(t) dibuja el segundo t. Tiempos alineados con la narración (ver transcripción).
+const NS = 'http://www.w3.org/2000/svg';
+const $ = id => document.getElementById(id);
+const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const eo = x => 1 - Math.pow(1 - cl(x), 3);
+const eio = x => { x = cl(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const seg = (t, a, b) => eo((t - a) / (b - a));
+const lerp = (a, b, k) => a + (b - a) * k;
+function rnd(i) { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); }
+const RAIZ = $('raiz'), CAPA = $('capa');
+const SC = [], DR = [], FI = [], TX = [], UP = [], DRAWFX = [], EM = [];
+const FIN_T = 114.4;
+
+function el(tag, at, parent) { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); parent.appendChild(e); return e; }
+function escena(a, b, zoom = 0.035) { const g = el('g', {}, RAIZ); g._a = a; g._b = b; g._z = zoom; SC.push(g); return g; }
+function grupo(parent, at = {}) { return el('g', at, parent); }
+// trazo que se dibuja solo entre a y a+d
+function tr(g, tag, at, a, d, cls = 'g') { const e = el(tag, Object.assign({ class: cls, pathLength: 1 }, at), g); e._a = a; e._d = d; e.style.strokeDasharray = '1 1'; DR.push(e); return e; }
+// relleno que aparece
+function rel(g, tag, at, a, d, op) { const e = el(tag, at, g); e._a = a; e._d = d; e._op = op; e.setAttribute('fill-opacity', 0); FI.push(e); return e; }
+// texto HTML
+function tx(html, cls, top, a, b, extra = '') { const e = document.createElement('div'); e.className = 'tx ' + cls; e.innerHTML = html; e.style.top = top + 'px'; if (extra) e.style.cssText += extra; CAPA.insertBefore(e, $('velo')); e._a = a; e._b = b; TX.push(e); return e; }
+// emisor de niebla / chispas
+function em(o) { EM.push(Object.assign({ rate: 20, life: 3, vx: [-20, 20], vy: [-30, 30], g: 0, s: [40, 160], al: 0.3, kind: 'niebla', sx: 0, sy: 0 }, o)); }
+
+// ---------- utilidades de dibujo ----------
+function copa(g, cx, top, a, sc = 1, liq = true) {          // copa coupé
+  const w = 185 * sc, h = 192 * sc, st = 224 * sc;
+  tr(g, 'ellipse', { cx, cy: top, rx: w, ry: 24 * sc }, a, 0.7);
+  tr(g, 'path', { d: `M${cx - w} ${top} C ${cx - w + 5 * sc} ${top + 140 * sc}, ${cx - 100 * sc} ${top + h}, ${cx} ${top + h} C ${cx + 100 * sc} ${top + h}, ${cx + w - 5 * sc} ${top + 140 * sc}, ${cx + w} ${top}` }, a + 0.2, 0.8);
+  tr(g, 'path', { d: `M${cx} ${top + h} L${cx} ${top + h + st}` }, a + 0.65, 0.45);
+  tr(g, 'ellipse', { cx, cy: top + h + st + 10 * sc, rx: 125 * sc, ry: 17 * sc }, a + 0.85, 0.5);
+  if (liq) rel(g, 'path', { d: `M${cx - w + 14 * sc} ${top + 26 * sc} C ${cx - w + 22 * sc} ${top + 135 * sc}, ${cx - 90 * sc} ${top + h - 16 * sc}, ${cx} ${top + h - 16 * sc} C ${cx + 90 * sc} ${top + h - 16 * sc}, ${cx + w - 22 * sc} ${top + 135 * sc}, ${cx + w - 14 * sc} ${top + 26 * sc} Z`, fill: 'url(#gOro)' }, a + 0.9, 0.8, 0.32);
+}
+function copo(g, cx, cy, r, a, d, cls = 'f') {               // copo de nieve de 6 brazos
+  let p = '';
+  for (let k = 0; k < 6; k++) {
+    const an = k * Math.PI / 3 - Math.PI / 2, ca = Math.cos(an), sa = Math.sin(an);
+    p += `M${cx} ${cy} L${cx + ca * r} ${cy + sa * r} `;
+    for (const f of [0.45, 0.72]) {
+      const bx = cx + ca * r * f, by = cy + sa * r * f, l = r * 0.28 * (f < 0.5 ? 1.15 : 0.85);
+      for (const s of [-1, 1]) { const a2 = an + s * 0.75; p += `M${bx} ${by} L${bx + Math.cos(a2) * l} ${by + Math.sin(a2) * l} `; }
+    }
+  }
+  return tr(g, 'path', { d: p }, a, d, cls);
+}
+function nube(g, cx, cy, s, a, d, cls = 'c') {
+  const P = (x, y) => `${cx + x * s} ${cy + y * s}`;
+  return tr(g, 'path', { d: `M${P(-90, 40)} Q${P(-115, 40)} ${P(-115, 15)} Q${P(-115, -15)} ${P(-80, -18)} Q${P(-70, -60)} ${P(-25, -55)} Q${P(5, -88)} ${P(45, -58)} Q${P(85, -60)} ${P(88, -22)} Q${P(118, -18)} ${P(116, 12)} Q${P(114, 40)} ${P(88, 40)} Z` }, a, d, cls);
+}
+function termo(g, cx, base, s, a, d) {                          // termo Dewar (vertical)
+  const P = (x, y) => `${cx + x * s} ${base + y * s}`;
+  tr(g, 'path', { d: `M${P(-70, 0)} L${P(-70, -230)} Q${P(-70, -260)} ${P(-40, -262)} L${P(-30, -262)} L${P(-30, -300)} L${P(30, -300)} L${P(30, -262)} L${P(40, -262)} Q${P(70, -260)} ${P(70, -230)} L${P(70, 0)} Q${P(70, 14)} ${P(56, 14)} L${P(-56, 14)} Q${P(-70, 14)} ${P(-70, 0)} Z` }, a, d);
+  tr(g, 'path', { d: `M${P(-38, -300)} L${P(38, -300)} L${P(34, -322)} L${P(-34, -322)} Z` }, a + d * 0.6, d * 0.4, 'c');
+  tr(g, 'path', { d: `M${P(70, -200)} Q${P(118, -200)} ${P(118, -150)} Q${P(118, -100)} ${P(70, -100)}` }, a + d * 0.5, d * 0.5, 'c');
+  tr(g, 'path', { d: `M${P(-70, -150)} L${P(70, -150)} M${P(-70, -120)} L${P(70, -120)}` }, a + d * 0.7, d * 0.3, 'c fino');
+}
+
+// ================= ESCENAS =================
+// 1–2 · Gancho: copa que se dibuja con niebla de nitrógeno; el termo vierte (0 – 10.45)
+{
+  const g = escena(0, 10.45);
+  copa(g, 540, 830, 0.0);
+  // escarcha: ramas procedurales sobre la copa
+  const fr = grupo(g);
+  for (let i = 0; i < 26; i++) {
+    const u = rnd(i + 40), x0 = 380 + u * 320, y0 = 860 + rnd(i + 90) * 110;
+    let p = `M${x0} ${y0}`, x = x0, y = y0, an = -Math.PI / 2 + (rnd(i + 7) - 0.5) * 2.4;
+    for (let k = 0; k < 4; k++) { const l = 14 + rnd(i * 9 + k) * 22; x += Math.cos(an) * l; y += Math.sin(an) * l; p += ` L${x.toFixed(1)} ${y.toFixed(1)}`; an += (rnd(i * 13 + k) - 0.5) * 1.6; }
+    tr(fr, 'path', { d: p }, 4.2 + rnd(i + 3) * 1.6, 0.7, 'f fino');
+  }
+  // termo inclinado que vierte (entra en «¡Existe!»)
+  const dw = grupo(g, { transform: 'rotate(-38 830 640)' });
+  termo(dw, 830, 760, 0.85, 7.3, 0.8);
+  tr(g, 'path', { d: 'M752 540 C 712 600, 650 700, 600 850' }, 7.75, 0.45, 'f grueso');
+  em({ t: [0.3, 10.2], vis: [0, 10.45], x: k => 380 + rnd(k) * 320, y: 828, rate: 24, life: 3.4, vx: [-35, 35], vy: [20, 70], g: 8, s: [30, 150], al: 0.26, out: true, cx: 540 });
+  em({ t: [7.9, 10.2], vis: [0, 10.45], x: 560, y: 850, sx: 120, rate: 34, life: 2.8, vx: [-70, 70], vy: [-25, 45], s: [40, 210], al: 0.3 });
+  tx('<div class="lab">CIENCIA EN LA BARRA</div>', '', 270, 8.0, 10.4);
+  tx('<div class="tit">Nitrógeno <em>líquido</em></div>', '', 330, 8.85, 10.4);
+}
+// 3 · Termómetro: −196 °C (10.45 – 15.25)
+{
+  const g = escena(10.45, 15.25);
+  tr(g, 'path', { d: 'M305 600 L305 1215 A 58 58 0 1 0 355 1215 L355 600 A 25 25 0 0 0 305 600 Z' }, 10.5, 0.9);
+  for (let i = 0; i <= 10; i++) { const y = 640 + i * 56; tr(g, 'path', { d: `M370 ${y} L${i % 5 ? 392 : 410} ${y}` }, 10.9 + i * 0.05, 0.25, 'c'); }
+  const merc = rel(g, 'rect', { x: 316, y: 620, width: 28, height: 650, rx: 14, fill: 'url(#gFrio)' }, 10.9, 0.4, 0.95);
+  const bulbo = rel(g, 'circle', { cx: 330, cy: 1250, r: 44, fill: '#8fd6ee' }, 10.9, 0.4, 0.95);
+  UP.push(t => { const k = eio((t - 11.5) / (14.4 - 11.5)); const top = lerp(640, 1200, k); merc.setAttribute('y', top); merc.setAttribute('height', 1262 - top); });
+  tx('<div class="mini">0 °C</div>', '', 620, 11.0, 15.25, 'left:410px;right:auto;text-align:left');
+  tx('<div class="mini">−196 °C</div>', '', 1180, 13.6, 15.25, 'left:430px;right:auto;text-align:left');
+  const num = tx('<div class="big"><span id="grados">0</span><span style="font-size:110px"> °C</span></div>', '', 760, 11.3, 15.25, 'left:420px;right:40px');
+  tx('<div class="lab" style="font-size:28px">TEMPERATURA</div>', '', 700, 11.0, 15.25, 'left:420px;right:40px');
+  tx('<div class="pie">grados Celsius</div>', '', 1010, 14.0, 15.25, 'left:420px;right:40px');
+  UP.push(t => { const v = Math.round(196 * eio((t - 11.8) / (13.9 - 11.8))); $('grados').textContent = v ? '−' + v : '0'; });
+  em({ t: [10.5, 15.0], vis: [10.45, 19.3], x: k => 80 + rnd(k) * 920, y: 1380, rate: 8, life: 4.5, vx: [-15, 15], vy: [-30, -8], s: [90, 280], al: 0.12 });
+}
+// 4 · Hielo contra nitrógeno (15.25 – 19.3)
+{
+  const g = escena(15.25, 19.3);
+  // cubo de hielo isométrico
+  tr(g, 'path', { d: 'M260 640 L340 600 L420 640 L340 680 Z M260 640 L260 730 L340 770 L340 680 M420 640 L420 730 L340 770' }, 15.4, 0.8, 'f');
+  termo(g, 760, 760, 0.55, 15.6, 0.8);
+  tx('<div class="mini">HIELO</div>', '', 800, 15.8, 19.3, 'left:180px;right:auto;width:320px');
+  tx('<div class="mini">NITRÓGENO</div>', '', 800, 16.0, 19.3, 'left:600px;right:auto;width:320px');
+  tr(g, 'path', { d: 'M150 880 L930 880' }, 16.0, 0.6, 'c');
+  tx('<div class="nota">0 °C</div>', '', 836, 16.2, 19.3, 'left:40px;right:auto;width:110px');
+  rel(g, 'rect', { x: 290, y: 880, width: 100, height: 14, fill: '#9fe0f5' }, 16.4, 0.4, 0.9);
+  const barra = rel(g, 'rect', { x: 710, y: 880, width: 100, height: 0, fill: 'url(#gFrio)' }, 16.6, 0.3, 0.95);
+  UP.push(t => barra.setAttribute('height', 530 * eio((t - 16.6) / (17.9 - 16.6))));
+  tx('<div class="nota" style="font-weight:400">≈ 0 °C</div>', '', 912, 16.6, 19.3, 'left:180px;right:auto;width:320px');
+  tx('<div class="big" style="font-size:96px">−196 °C</div>', '', 1420 - 0, 17.6, 19.3, 'left:600px;right:auto;width:320px;top:1290px');
+}
+// 5 · Gotas sobre la barra (efecto Leidenfrost) (19.3 – 25.85)
+const GOTAS = [];
+{
+  const g = escena(19.3, 25.85);
+  tr(g, 'path', { d: 'M110 1130 L970 1130' }, 19.45, 0.7);
+  tr(g, 'path', { d: 'M110 1130 L80 1185 L1000 1185 L970 1130' }, 19.7, 0.7, 'c');
+  for (let k = 0; k < 10; k++) {
+    const t0 = 19.8 + k * 0.52 + rnd(k + 300) * 0.2, x0 = 200 + rnd(k + 310) * 680, r = 13 + rnd(k + 320) * 12, dir = rnd(k + 330) > 0.5 ? 1 : -1, v = 140 + rnd(k + 340) * 180;
+    const tf = Math.sqrt(2 * (1130 - 480) / 2400);
+    const d = { t0, x0, r, dir, v, tf };
+    d.pos = tt => { const a = tt - t0; if (a < tf) return [x0, 480 + 1200 * a * a]; const b = a - tf; const dx = dir * v * (1 - Math.exp(-b * 1.6)) / 1.6; return [x0 + dx, 1130 - r * 0.6]; };
+    GOTAS.push(d);
+    em({ t: [t0 + tf, t0 + tf + 1.9], vis: [19.3, 25.85], x: (k2, tb) => d.pos(tb)[0], y: (k2, tb) => d.pos(tb)[1] - 4, rate: 16, life: 1.6, vx: [-25, 25], vy: [-70, -20], s: [14, 70], al: 0.3 });
+  }
+  DRAWFX.push((c, t) => {
+    if (t < 19.3 || t > 25.9) return;
+    const vis = Math.min(cl((t - 19.3) / 0.35), cl((25.85 - t) / 0.35));
+    for (const d of GOTAS) {
+      const a = t - d.t0; if (a < 0) continue;
+      const life = a < d.tf ? 1 : 1 - cl((a - d.tf) / 1.9); if (life <= 0) continue;
+      const [x, y] = d.pos(t); const r = d.r * (0.35 + 0.65 * life); const fl = a < d.tf ? 1 : 0.62;
+      c.globalAlpha = vis * (0.4 + 0.6 * life);
+      const gr = c.createRadialGradient(x - r * 0.3, y - r * 0.4, 1, x, y, r * 1.1);
+      gr.addColorStop(0, '#ffffff'); gr.addColorStop(0.35, '#cdf3ff'); gr.addColorStop(1, 'rgba(111,198,230,0.85)');
+      c.fillStyle = gr; c.beginPath(); c.ellipse(x, y, r * (a < d.tf ? 0.85 : 1.15), r * fl, 0, 0, 6.2832); c.fill();
+      c.strokeStyle = 'rgba(243,215,140,.8)'; c.lineWidth = 2; c.stroke();
+    }
+    c.globalAlpha = 1;
+  });
+}
+// 6 · Gastronomía molecular: tres efectos y la gran nube (25.85 – 37.65)
+{
+  const g = escena(25.85, 37.65, 0.02);
+  tx('<div class="lab">GASTRONOMÍA MOLECULAR</div>', '', 330, 26.9, 37.5);
+  copo(g, 220, 760, 82, 28.9, 1.0);
+  tx('<div class="pie">Congelación<br>ultrarrápida</div>', '', 880, 29.4, 37.5, 'left:40px;right:auto;width:360px');
+  tr(g, 'path', { d: 'M455 760 Q 462 842 540 846 Q 618 842 625 760 Z' }, 31.65, 0.7);
+  for (let i = 0; i < 7; i++) tr(g, 'circle', { cx: 478 + i * 20 + (i % 2) * 4, cy: 742 - (i % 3) * 16, r: 11 }, 32.0 + i * 0.07, 0.35, 'f');
+  tx('<div class="pie">Texturas<br>sorprendentes</div>', '', 880, 32.3, 37.5, 'left:360px;right:auto;width:360px');
+  nube(g, 860, 770, 1.0, 34.0, 0.9);
+  tx('<div class="pie">Nubes<br>de película</div>', '', 880, 34.8, 37.5, 'left:680px;right:auto;width:360px');
+  em({ t: [34.5, 37.6], vis: [34.4, 38.0], x: k => -60 + rnd(k) * 1200, y: k => 1640 + rnd(k + 9) * 240, rate: 38, life: 4.2, vx: [-60, 60], vy: [-230, -70], g: 20, s: [160, 420], al: 0.15 });
+}
+// 7 · No es humo: gotas de agua y cristales de hielo (37.65 – 49.45)
+{
+  const g = escena(37.65, 49.45, 0.02);
+  const q = grupo(g); q._a = 37.65; q._b = 39.8; SC.push(q); q._z = 0;
+  tr(q, 'path', { d: 'M440 640 C 440 520, 640 500, 650 620 C 658 720, 540 720, 540 820 L540 860' }, 37.85, 0.9, 'g grueso');
+  rel(q, 'circle', { cx: 540, cy: 945, r: 16, fill: '#d9ad52' }, 38.6, 0.3, 1);
+  const hm = grupo(g); hm._a = 39.95; hm._b = 42.95; hm._z = 0; SC.push(hm);
+  tr(hm, 'path', { d: 'M250 668 L830 652' }, 41.25, 0.5, 'g grueso');
+  tx('<div class="kw c" style="font-size:170px;letter-spacing:.12em">HUMO</div>', '', 560, 40.05, 42.95);
+  // lupa
+  tr(g, 'circle', { cx: 540, cy: 1000, r: 230 }, 43.0, 0.75);
+  tr(g, 'path', { d: 'M705 1165 L850 1310' }, 43.5, 0.45, 'g grueso');
+  rel(g, 'circle', { cx: 540, cy: 1000, r: 228, fill: '#070605' }, 43.0, 0.6, 0.72);
+  tr(g, 'path', { d: 'M260 700 L380 820' }, 44.55, 0.35, 'c fino');
+  tr(g, 'path', { d: 'M820 700 L700 820' }, 45.45, 0.35, 'c fino');
+  tx('<div class="pie">gotas de agua</div>', '', 630, 44.5, 49.3, 'left:60px;right:auto;width:420px');
+  tx('<div class="pie">cristales de hielo</div>', '', 630, 45.4, 49.3, 'left:600px;right:auto;width:440px');
+  tx('<div class="mini">VAPOR DE AGUA + FRÍO</div>', '', 1260, 47.2, 49.3);
+  em({ t: [37.7, 49.2], vis: [37.65, 49.45], x: k => rnd(k) * 1080, y: k => 1250 + rnd(k + 5) * 300, rate: 12, life: 5.5, vx: [-25, 25], vy: [-60, -15], s: [120, 380], al: 0.14 });
+  const D = Array.from({ length: 15 }, (_, i) => ({ x: 540 + (rnd(i + 500) - 0.5) * 340, y: 1000 + (rnd(i + 520) - 0.5) * 340, r: 9 + rnd(i + 540) * 24, t: 44.5 + i * 0.07 }));
+  const C = Array.from({ length: 7 }, (_, i) => ({ x: 540 + (rnd(i + 600) - 0.5) * 320, y: 1000 + (rnd(i + 620) - 0.5) * 320, r: 20 + rnd(i + 640) * 22, t: 45.4 + i * 0.1, w: (rnd(i + 660) - 0.5) * 0.8 }));
+  const M = Array.from({ length: 16 }, (_, i) => ({ x: 540 + (rnd(i + 700) - 0.5) * 330, y: 1000 + (rnd(i + 720) - 0.5) * 330, ph: rnd(i + 740) * 6.28, an: rnd(i + 760) * 6.28 }));
+  DRAWFX.push((c, t) => {
+    if (t < 44.3 || t > 49.5) return;
+    const vis = cl((49.45 - t) / 0.35);
+    c.save(); c.beginPath(); c.arc(540, 1000, 222, 0, 6.2832); c.clip();
+    const dim = t > 47.0 ? 1 - 0.65 * cl((t - 47.0) / 0.5) : 1;
+    for (const d of D) {
+      const k = eo((t - d.t) / 0.4); if (k <= 0) continue;
+      const x = d.x + Math.sin(t * 0.9 + d.r) * 6, y = d.y + Math.cos(t * 0.7 + d.r) * 6, r = d.r * k;
+      c.globalAlpha = vis * dim;
+      const gr = c.createRadialGradient(x - r * 0.35, y - r * 0.35, 1, x, y, r);
+      gr.addColorStop(0, 'rgba(255,255,255,.95)'); gr.addColorStop(0.4, 'rgba(200,240,255,.55)'); gr.addColorStop(1, 'rgba(120,200,235,.25)');
+      c.fillStyle = gr; c.beginPath(); c.arc(x, y, r, 0, 6.2832); c.fill();
+      c.strokeStyle = 'rgba(223,247,255,.8)'; c.lineWidth = 1.6; c.stroke();
+    }
+    for (const s of C) {
+      const k = eo((t - s.t) / 0.5); if (k <= 0) continue;
+      c.globalAlpha = vis * dim; c.strokeStyle = '#dff7ff'; c.lineWidth = 2.4; c.lineCap = 'round';
+      c.save(); c.translate(s.x, s.y); c.rotate(s.w * t); c.scale(k, k);
+      for (let a = 0; a < 6; a++) { c.rotate(Math.PI / 3); c.beginPath(); c.moveTo(0, 0); c.lineTo(0, -s.r); c.moveTo(0, -s.r * 0.55); c.lineTo(s.r * 0.22, -s.r * 0.75); c.moveTo(0, -s.r * 0.55); c.lineTo(-s.r * 0.22, -s.r * 0.75); c.stroke(); }
+      c.restore();
+    }
+    if (t > 47.05) {                                     // moléculas de H2O que se frenan al enfriarse
+      const k = cl((t - 47.05) / 0.4), slow = 1 - 0.85 * cl((t - 48.4) / 0.9);
+      for (const m of M) {
+        const x = m.x + Math.sin(t * 9 * slow + m.ph) * 26 * slow, y = m.y + Math.cos(t * 7.3 * slow + m.ph * 1.7) * 26 * slow, an = m.an + t * 2 * slow;
+        c.globalAlpha = vis * k;
+        c.fillStyle = slow < 0.5 ? '#bfefff' : '#f4ead6';
+        c.beginPath(); c.arc(x, y, 11, 0, 6.2832); c.fill();
+        c.fillStyle = '#d9ad52';
+        for (const s of [-1, 1]) { const a2 = an + s * 0.91; c.beginPath(); c.arc(x + Math.cos(a2) * 15, y + Math.sin(a2) * 15, 6.5, 0, 6.2832); c.fill(); }
+      }
+    }
+    c.restore(); c.globalAlpha = 1;
+  });
+}
+// 8 · De líquido a gas: ≈ 700 veces más volumen (49.45 – 58.5)
+{
+  const g = escena(49.45, 58.5, 0.02);
+  tx('<div class="lab" style="font-size:28px;letter-spacing:.3em;padding-left:.3em;white-space:nowrap">UNA CARACTERÍSTICA INCREÍBLE</div>', '', 330, 50.4, 54.2);
+  tx('<div class="lab">DE LÍQUIDO A GAS</div>', '', 330, 54.3, 58.4);
+  const vas = grupo(g);
+  UP.push(t => vas.setAttribute('opacity', 1 - seg(t, 56.3, 57.0)));
+  tr(vas, 'path', { d: 'M440 1000 L455 1010 L455 1240 Q455 1262 477 1262 L603 1262 Q625 1262 625 1240 L625 1010 L640 1000' }, 49.6, 0.9);
+  for (let i = 0; i < 4; i++) tr(vas, 'path', { d: `M590 ${1050 + i * 45} L620 ${1050 + i * 45}` }, 50.2 + i * 0.08, 0.25, 'c fino');
+  const liq = rel(vas, 'rect', { x: 462, y: 1170, width: 156, height: 86, rx: 12, fill: 'url(#gFrio)' }, 50.0, 0.5, 0.9);
+  UP.push(t => { const k = cl((t - 54.3) / 4.0); liq.setAttribute('y', 1170 + 70 * k); liq.setAttribute('height', 86 - 70 * k); });
+  for (const [x, s] of [[360, 0], [720, 0.15], [300, 0.3], [780, 0.45]]) tr(vas, 'path', { d: `M${x} 1240 q 18 -30 0 -60 q -18 -30 0 -60 q 18 -30 0 -60` }, 53.0 + s, 0.6, 'g fino');
+  const cubo = grupo(g);
+  tr(cubo, 'path', { d: 'M-170 -120 L130 -120 L130 180 L-170 180 Z M-170 -120 L-110 -180 L190 -180 L130 -120 M130 180 L190 120 L190 -180', 'vector-effect': 'non-scaling-stroke' }, 56.45, 0.5, 'c');
+  UP.push(t => { const k = eio((t - 56.45) / (57.9 - 56.45)); const s = lerp(0.12, 1.15, k), y = lerp(1000, 720, k); cubo.setAttribute('transform', `translate(540 ${y}) scale(${s})`); });
+  tx('<div class="big" style="font-size:190px">≈ ×700</div>', '', 1000, 57.0, 58.4);
+  tx('<div class="mini" style="font-size:30px">MÁS VOLUMEN COMO GAS</div>', '', 1215, 57.3, 58.4);
+  const N = Array.from({ length: 150 }, (_, i) => ({ t: 54.3 + rnd(i + 800) * 2.4, an: -Math.PI / 2 + (rnd(i + 820) - 0.5) * 2.6, v: 260 + rnd(i + 840) * 520, rot: rnd(i + 860) * 6.28, w: (rnd(i + 880) - 0.5) * 6 }));
+  DRAWFX.push((c, t) => {
+    if (t < 54.2 || t > 58.6) return;
+    const vis = cl((58.5 - t) / 0.35);
+    for (const m of N) {
+      const a = t - m.t; if (a < 0) continue;
+      const d = m.v * (1 - Math.exp(-a * 1.3)) / 1.3;
+      const x = 540 + Math.cos(m.an) * d, y = 1000 + Math.sin(m.an) * d * 0.9;
+      c.globalAlpha = vis * cl(a / 0.25) * 0.9; c.fillStyle = '#dff7ff';
+      const an = m.rot + m.w * a;
+      for (const s of [-1, 1]) { c.beginPath(); c.arc(x + Math.cos(an) * 7 * s, y + Math.sin(an) * 7 * s, 6.5, 0, 6.2832); c.fill(); }
+    }
+    c.globalAlpha = 1;
+  });
+  em({ t: [54.3, 58.2], vis: [49.45, 58.5], x: 540, y: 1000, sx: 90, rate: 30, life: 2.4, vx: [-120, 120], vy: [-320, -140], s: [50, 280], al: 0.2 });
+}
+// 9 · Técnica y equipo profesional (58.5 – 61.55)
+{
+  const g = escena(58.5, 61.55);
+  tx('<div class="lab">EQUIPO PROFESIONAL</div>', '', 330, 58.75, 61.5);
+  // guante criogénico
+  tr(g, 'path', { d: 'M175 1000 L175 905 L160 860 Q150 820 170 812 Q186 806 195 830 L198 760 Q198 740 214 740 Q228 740 228 760 L230 720 Q230 702 246 702 Q262 702 262 720 L263 732 Q265 712 280 712 Q296 712 296 732 L296 760 Q298 744 312 744 Q326 746 326 764 L326 905 L330 1000 Z M178 950 L328 950' }, 58.9, 0.9);
+  tx('<div class="pie">Guantes<br>criogénicos</div>', '', 1040, 59.3, 61.5, 'left:60px;right:auto;width:360px');
+  // gafas
+  tr(g, 'path', { d: 'M420 820 Q420 780 460 780 L510 780 Q528 780 532 800 Q540 790 548 800 Q552 780 570 780 L620 780 Q660 780 660 820 Q660 880 610 880 L575 880 Q550 880 540 850 Q530 880 505 880 L470 880 Q420 880 420 820 Z M420 815 L380 805 M660 815 L700 805' }, 59.5, 0.9);
+  tx('<div class="pie">Gafas de<br>protección</div>', '', 1040, 59.9, 61.5, 'left:360px;right:auto;width:360px');
+  termo(g, 860, 1000, 0.7, 60.1, 0.9);
+  tx('<div class="pie">Termo<br>Dewar</div>', '', 1040, 60.5, 61.5, 'left:680px;right:auto;width:360px');
+}
+// 10 · Seguridad: nunca servir sin evaporar (61.55 – 71.75)
+{
+  const g = escena(61.55, 71.75, 0.02);
+  tr(g, 'path', { d: 'M540 250 L610 370 L470 370 Z M540 290 L540 335' }, 61.7, 0.7, 'g');
+  rel(g, 'circle', { cx: 540, cy: 352, r: 5, fill: '#d9ad52' }, 62.3, 0.2, 1);
+  tx('<div class="lab">SEGURIDAD</div>', '', 392, 61.9, 71.6);
+  tx('<div class="tit" style="font-size:88px">Nunca sirvas sin <em>evaporar</em></div>', '', 440, 63.5, 71.6);
+  tr(g, 'path', { d: 'M425 720 L442 1250 Q443 1264 458 1264 L622 1264 Q637 1264 638 1250 L655 720' }, 61.8, 0.9);
+  tr(g, 'path', { d: 'M438 1268 L642 1268' }, 62.4, 0.4, 'g grueso');
+  rel(g, 'path', { d: 'M434 860 L446 1248 Q447 1256 458 1256 L622 1256 Q633 1256 634 1248 L646 860 Z', fill: 'url(#gOro)' }, 62.2, 0.6, 0.3);
+  rel(g, 'ellipse', { cx: 540, cy: 862, rx: 104, ry: 12, fill: '#bfefff' }, 62.4, 0.5, 0.85);
+  tr(g, 'path', { d: 'M360 700 L720 1300' }, 63.6, 0.45, 'r');
+  tr(g, 'path', { d: 'M720 700 L360 1300' }, 63.9, 0.45, 'r');
+  tx('<div class="pie" style="font-size:46px;color:#f2b3a0">Riesgo de congelación interna</div>', '', 1318, 68.4, 71.6);
+  em({ t: [61.9, 71.5], vis: [61.55, 71.75], x: k => 450 + rnd(k) * 180, y: 858, rate: 22, life: 3.2, vx: [-45, 45], vy: [-40, 50], g: 14, s: [30, 170], al: 0.27 });
+  DRAWFX.push((c, t) => {                                   // burbujeo del nitrógeno en la superficie
+    if (t < 62.4 || t > 71.8) return;
+    const vis = Math.min(cl((t - 62.4) / 0.4), cl((71.75 - t) / 0.35));
+    c.fillStyle = '#ffffff';
+    for (let i = 0; i < 26; i++) {
+      const ph = (t * (1.6 + rnd(i) * 1.4) + rnd(i + 40)) % 1;
+      c.globalAlpha = vis * (1 - ph) * 0.8;
+      c.beginPath(); c.arc(450 + rnd(i + 80) * 180, 862 - ph * 16, 2 + rnd(i + 120) * 3, 0, 6.2832); c.fill();
+    }
+    c.globalAlpha = 1;
+  });
+}
+// 11 · La ciencia transforma la coctelería (71.75 – 94.15)
+{
+  const g = escena(71.75, 79.3, 0.03);
+  tx('<div class="lab">CIENCIA + COCTELERÍA</div>', '', 330, 72.0, 79.2);
+  tr(g, 'path', { d: 'M285 760 L285 870 L190 1160 Q184 1182 206 1182 L434 1182 Q456 1182 450 1160 L355 870 L355 760 M268 760 L372 760' }, 72.1, 1.0);
+  rel(g, 'path', { d: 'M222 1060 L418 1060 L448 1160 Q452 1176 434 1176 L206 1176 Q188 1176 192 1160 Z', fill: 'url(#gFrio)' }, 72.7, 0.6, 0.55);
+  tr(g, 'path', { d: 'M640 800 L900 800 L770 965 Z M770 965 L770 1150 M690 1162 Q770 1176 850 1162' }, 72.5, 1.0);
+  const glq = rel(g, 'path', { d: 'M662 815 L878 815 L770 952 Z', fill: 'url(#gOro)' }, 76.4, 0.9, 0.45);
+  tr(g, 'path', { d: 'M330 752 C 380 600, 640 610, 720 790' }, 75.5, 0.8, 'f');
+  const at = grupo(g); const atR = grupo(at);
+  for (const r of [0, 60, 120]) tr(atR, 'ellipse', { cx: 0, cy: 0, rx: 120, ry: 38, transform: `rotate(${r})` }, 74.0, 0.8, 'g fino');
+  rel(at, 'circle', { cx: 0, cy: 0, r: 13, fill: '#d9ad52' }, 74.3, 0.3, 1);
+  UP.push(t => { at.setAttribute('transform', 'translate(540 560)'); atR.setAttribute('transform', `rotate(${t * 22})`); });
+  em({ t: [76.8, 79.2], vis: [71.75, 79.3], x: 770, y: 820, sx: 100, rate: 18, life: 2.6, vx: [-40, 40], vy: [-10, 40], s: [30, 150], al: 0.25 });
+
+  const g2 = escena(79.3, 83.1, 0.03);
+  const sh = grupo(g2);
+  tr(sh, 'path', { d: 'M-90 250 L-70 -130 L70 -130 L90 250 Z M-60 -130 L-50 -190 L50 -190 L60 -130 M-35 -190 L-30 -235 Q0 -252 30 -235 L35 -190 M-80 60 L80 60' }, 79.4, 1.0);
+  UP.push(t => { const k = t > 81.85 && t < 82.9 ? Math.sin((t - 81.85) * 30) * 7 * (1 - (t - 81.85) / 1.05) : 0; sh.setAttribute('transform', `translate(540 930) rotate(${k})`); });
+
+  const g3 = escena(83.1, 88.55, 0.02);
+  tx('<div class="kw">EXPERIMENTAR</div>', '', 720, 83.86, 88.45);
+  tx('<div class="kw c">SORPRENDER</div>', '', 870, 85.06, 88.45);
+  tx('<div class="kw">CREAR EXPERIENCIAS</div>', '', 1020, 86.0, 88.45, 'font-size:64px');
+  em({ t: [83.2, 88.4], vis: [83.1, 88.55], kind: 'oro', x: k => rnd(k) * 1080, y: k => 600 + rnd(k + 3) * 900, rate: 30, life: 2.5, vx: [-15, 15], vy: [-60, -20], s: [3, 7], al: 0.9 });
+
+  const g4 = escena(88.55, 94.15, 0.04);
+  copa(g4, 540, 760, 88.6, 1.0);
+  em({ t: [89.2, 94.0], vis: [88.55, 94.15], x: k => 380 + rnd(k) * 320, y: 758, rate: 22, life: 3.2, vx: [-35, 35], vy: [20, 60], g: 8, s: [30, 140], al: 0.24 });
+  em({ t: [89.6, 94.0], vis: [88.55, 94.15], kind: 'oro', x: k => 420 + rnd(k) * 240, y: 740, rate: 18, life: 3.0, vx: [-30, 30], vy: [-140, -60], s: [3, 6], al: 0.9 });
+}
+// 12 · EXÓTICO: la barra, los servicios y el brindis (94.15 – 114.4)
+{
+  const g = escena(94.15, 98.95, 0.03);
+  const im = el('image', { href: '../../fotos/sello.webp', x: 390, y: 470, width: 300, height: 300, opacity: 0 }, g);
+  UP.push(t => { const k = seg(t, 94.4, 95.2); im.setAttribute('opacity', k); });
+  tr(g, 'circle', { cx: 540, cy: 620, r: 172 }, 94.4, 1.0, 'g fino');
+  tr(g, 'path', { d: 'M222 1040 L858 1040 Q872 1040 872 1054 L872 1060 Q872 1074 858 1074 L222 1074 Q208 1074 208 1060 L208 1054 Q208 1040 222 1040 Z' }, 95.3, 0.8);
+  tr(g, 'path', { d: 'M250 1074 L250 1320 L830 1320 L830 1074' }, 95.7, 0.8);
+  tr(g, 'path', { d: 'M282 1104 L798 1104 L798 1290 L282 1290 Z' }, 96.0, 0.8, 'c fino');
+  tr(g, 'path', { d: 'M282 1150 L798 1150' }, 96.3, 0.6, 'g fino');
+  tr(g, 'path', { d: 'M520 1222 L540 1202 L560 1222 L540 1242 Z' }, 96.6, 0.4, 'g fino');
+  tr(g, 'path', { d: 'M240 1320 L240 1340 M840 1320 L840 1340' }, 96.4, 0.3, 'c');
+  tr(g, 'path', { d: 'M300 960 L780 960' }, 96.0, 0.5, 'c');
+  for (let i = 0; i < 6; i++) { const x = 330 + i * 80, h = 50 + (i % 3) * 14; tr(g, 'path', { d: `M${x} 960 L${x} ${960 - h} Q${x} ${952 - h} ${x + 8} ${948 - h} L${x + 8} ${930 - h} L${x + 22} ${930 - h} L${x + 22} ${948 - h} Q${x + 30} ${952 - h} ${x + 30} ${960 - h} L${x + 30} 960` }, 96.3 + i * 0.12, 0.5, 'c fino'); }
+
+  const g2 = escena(98.95, 102.55, 0.02);
+  tx('<div class="kw">CREATIVIDAD</div>', '', 720, 99.42, 102.45);
+  tx('<div class="kw c">TÉCNICA</div>', '', 870, 100.54, 102.45);
+  tx('<div class="kw">EXPERIENCIAS</div>', '', 1020, 101.24, 102.45);
+  em({ t: [99.0, 102.4], vis: [98.95, 102.55], kind: 'oro', x: k => rnd(k) * 1080, y: k => 600 + rnd(k + 3) * 900, rate: 26, life: 2.5, vx: [-15, 15], vy: [-60, -20], s: [3, 7], al: 0.9 });
+
+  const g3 = escena(102.55, 107.75, 0.02);
+  tx('<div class="lab">LO QUE LLEVO A TU EVENTO</div>', '', 330, 102.8, 107.7);
+  // clásica: copa de martini
+  tr(g3, 'path', { d: 'M240 640 L420 640 L330 760 Z M330 760 L330 880 M275 888 Q330 898 385 888' }, 103.7, 0.8);
+  tx('<div class="pie">Clásica</div>', '', 910, 103.9, 107.7, 'left:150px;right:auto;width:360px');
+  // de autor: coupé con hoja y destello
+  copa(g3, 750, 660, 104.4, 0.5, false);
+  tr(g3, 'path', { d: 'M800 640 Q 830 600 860 610 Q 840 640 800 640 Z M890 600 L890 570 M875 585 L905 585' }, 104.9, 0.5, 'f');
+  tx('<div class="pie">De autor</div>', '', 910, 104.6, 107.7, 'left:570px;right:auto;width:360px');
+  // molecular: vaso con niebla
+  tr(g3, 'path', { d: 'M270 1040 L280 1200 L380 1200 L390 1040' }, 105.8, 0.7);
+  em({ t: [106.0, 107.6], vis: [102.55, 107.75], x: k => 290 + rnd(k) * 80, y: 1042, rate: 20, life: 2.2, vx: [-25, 25], vy: [10, 40], g: 6, s: [20, 90], al: 0.3 });
+  tx('<div class="pie">Molecular</div>', '', 1240, 106.0, 107.7, 'left:150px;right:auto;width:360px');
+  // show: botella en el aire con llama
+  tr(g3, 'path', { d: 'M700 1160 L700 1080 Q700 1060 715 1052 L715 1020 L735 1020 L735 1052 Q750 1060 750 1080 L750 1160 Z', transform: 'rotate(-25 725 1090)' }, 106.6, 0.6);
+  tr(g3, 'path', { d: 'M640 1200 Q 700 960 830 1010' }, 106.75, 0.5, 'c fino');
+  tr(g3, 'path', { d: 'M850 1200 Q 830 1170 845 1140 Q 852 1160 862 1150 Q 870 1130 862 1112 Q 890 1140 885 1175 Q 880 1200 850 1200 Z' }, 106.9, 0.5);
+  tx('<div class="pie">Show</div>', '', 1240, 106.9, 107.7, 'left:570px;right:auto;width:360px');
+
+  const g4 = escena(107.75, 114.4, 0.04);
+  const L = grupo(g4), R = grupo(g4);
+  copa(L, 0, -120, 107.9, 0.62); copa(R, 0, -120, 108.1, 0.62);
+  UP.push(t => {
+    const k = eio((t - 109.6) / (111.55 - 109.6));
+    L.setAttribute('transform', `translate(${lerp(300, 452, k)} 930) rotate(${lerp(4, 14, k)})`);
+    R.setAttribute('transform', `translate(${lerp(780, 628, k)} 930) rotate(${lerp(-4, -14, k)})`);
+  });
+  em({ t: [111.56, 112.0], vis: [107.75, 114.4], kind: 'oro', x: 540, y: 812, sx: 40, sy: 16, rate: 260, life: 1.9, vx: [-460, 460], vy: [-620, 80], g: 420, s: [7, 15], al: 1 });
+  DRAWFX.push((c, t) => {                                   // destello del choque de copas
+    const a = t - 111.56; if (a < 0 || a > 0.9) return;
+    c.globalCompositeOperation = 'lighter';
+    const r = 60 + a * 520; c.globalAlpha = Math.pow(1 - a / 0.9, 2) * 0.9;
+    c.drawImage(SPR.oro, 540 - r, 812 - r, r * 2, r * 2);
+    c.globalAlpha = Math.pow(1 - a / 0.9, 1.5) * 0.7; c.strokeStyle = '#f3d78c'; c.lineWidth = 3;
+    c.beginPath(); c.arc(540, 812, 40 + a * 420, 0, 6.2832); c.stroke();
+    c.globalAlpha = 1; c.globalCompositeOperation = 'source-over';
+  });
+  em({ t: [108.4, 114.2], vis: [107.75, 114.4], kind: 'oro', x: k => rnd(k) * 1080, y: k => 500 + rnd(k + 3) * 1000, rate: 10, life: 3.0, vx: [-10, 10], vy: [-40, -10], s: [2, 5], al: 0.7 });
+}
+
+// ================= MOTOR =================
+for (const e of DR) e.style.strokeDashoffset = 1;
+const fondo = $('fondo').getContext('2d'), fx = $('fx').getContext('2d');
+function sprite(col) {
+  const c = document.createElement('canvas'); c.width = c.height = 256; const x = c.getContext('2d');
+  const g = x.createRadialGradient(128, 128, 0, 128, 128, 128);
+  g.addColorStop(0, col(1)); g.addColorStop(0.45, col(0.45)); g.addColorStop(1, col(0)); x.fillStyle = g; x.fillRect(0, 0, 256, 256); return c;
+}
+const SPR = { niebla: sprite(a => `rgba(236,248,255,${a})`), oro: sprite(a => `rgba(255,224,150,${a})`) };
+function fondoDraw(t) {
+  const g = fondo.createRadialGradient(540, 860, 60, 540, 960, 1150);
+  g.addColorStop(0, '#1a140b'); g.addColorStop(0.55, '#0c0a07'); g.addColorStop(1, '#050403');
+  fondo.fillStyle = g; fondo.fillRect(0, 0, 1080, 1920);
+  fondo.globalCompositeOperation = 'lighter';
+  for (let i = 0; i < 70; i++) {                                // polvo dorado muy tenue
+    const y = ((rnd(i + 1000) - t * (0.004 + rnd(i + 1100) * 0.01)) % 1 + 1) % 1 * 1920, x = (rnd(i + 1200) + Math.sin(t * 0.3 + i) * 0.01) * 1080;
+    fondo.globalAlpha = 0.05 + 0.08 * (0.5 + 0.5 * Math.sin(t * 1.3 + i));
+    fondo.drawImage(SPR.oro, x - 6, y - 6, 12, 12);
+  }
+  fondo.globalAlpha = 1; fondo.globalCompositeOperation = 'source-over';
+}
+function val(v, k, tb) { return typeof v === 'function' ? v(k, tb) : v; }
+function emDraw(t) {
+  for (let ei = 0; ei < EM.length; ei++) {
+    const E = EM[ei];
+    if (t < E.vis[0] || t > E.vis[1]) continue;
+    const vis = Math.min(cl((t - E.vis[0]) / 0.4), cl((E.vis[1] - t) / 0.4));
+    const n0 = Math.max(0, Math.floor((t - E.life - E.t[0]) * E.rate)), n1 = Math.floor((Math.min(t, E.t[1]) - E.t[0]) * E.rate);
+    fx.globalCompositeOperation = E.kind === 'oro' ? 'lighter' : 'source-over';
+    for (let k = n0; k <= n1; k++) {
+      const tb = E.t[0] + k / E.rate, a = t - tb; if (a < 0 || a > E.life) continue;
+      const id = ei * 10007 + k;
+      const x0 = val(E.x, id, tb) + (rnd(id + 1) - 0.5) * E.sx, y0 = val(E.y, id, tb) + (rnd(id + 2) - 0.5) * E.sy;
+      let vx = lerp(E.vx[0], E.vx[1], rnd(id + 3)), vy = lerp(E.vy[0], E.vy[1], rnd(id + 4));
+      if (E.out) vx = Math.abs(vx) * Math.sign(x0 - E.cx || 1);
+      const u = a / E.life;
+      const x = x0 + vx * a + Math.sin(a * 1.3 + id) * 12, y = y0 + vy * a + 0.5 * E.g * a * a;
+      const s = lerp(E.s[0], E.s[1], Math.sqrt(u)) * (0.7 + 0.6 * rnd(id + 5));
+      let al = E.al * cl(a / 0.35) * Math.pow(1 - u, 1.3) * vis;
+      if (E.kind === 'oro') al *= 0.6 + 0.4 * Math.sin(a * 9 + id);
+      if (al <= 0.003) continue;
+      fx.globalAlpha = al;
+      fx.drawImage(SPR[E.kind], x - s, y - s, s * 2, s * 2);
+    }
+  }
+  fx.globalAlpha = 1; fx.globalCompositeOperation = 'source-over';
+}
+// subtítulos
+const SUBS = window.SUBS || [];
+function subDraw(t) {
+  let s = null, i = 0;
+  for (; i < SUBS.length; i++) if (t >= SUBS[i].entra && t < SUBS[i].sale) { s = SUBS[i]; break; }
+  const sub = $('sub'), velo = $('velo');
+  if (!s) { sub.style.opacity = 0; velo.style.opacity = 0; return; }
+  if (sub._i !== i) { sub.textContent = s.texto; sub._i = i; }
+  let a = s.corte ? 1 : cl((t - s.entra) / 0.12);
+  const sig = SUBS[i + 1]; if (!(sig && sig.corte)) a = Math.min(a, cl((s.sale - t) / 0.15));
+  sub.style.opacity = a; velo.style.opacity = a;
+}
+// tarjeta final (adaptada de mojito-ia-v1/marca_fin.html)
+const P = Array.from({ length: 150 }, (_, i) => ({ x: rnd(i), y: rnd(i + 500), r: 1.2 + rnd(i + 900) * 5, v: 0.02 + rnd(i + 1300) * 0.05, ph: rnd(i + 1700) * 6.28, d: rnd(i + 2100) }));
+function finDraw(tf) {
+  const c = $('finfx').getContext('2d'); c.clearRect(0, 0, 1080, 1920);
+  const g = c.createRadialGradient(540, 900, 0, 540, 900, 1000);
+  g.addColorStop(0, `rgba(96,64,16,${0.24 * seg(tf, 0, 1.0)})`); g.addColorStop(1, 'rgba(6,5,4,0)');
+  c.fillStyle = g; c.fillRect(0, 0, 1080, 1920); c.globalCompositeOperation = 'lighter';
+  const ap = seg(tf, 0, 0.8);
+  for (const p of P) {
+    const y = ((p.y - p.v * tf) % 1 + 1) % 1 * 2040 - 60, x = (p.x + Math.sin(tf * 0.7 + p.ph) * 0.02) * 1080;
+    const a = ap * (0.55 + 0.45 * Math.sin(tf * (1.4 + p.d * 2) + p.ph)) * (0.16 + 0.5 * p.d), r = p.r * (1 + p.d * 2);
+    const gr = c.createRadialGradient(x, y, 0, x, y, r * 3);
+    gr.addColorStop(0, `rgba(255,226,150,${a})`); gr.addColorStop(0.35, `rgba(217,173,82,${a * 0.5})`); gr.addColorStop(1, 'rgba(217,173,82,0)');
+    c.fillStyle = gr; c.beginPath(); c.arc(x, y, r * 3, 0, 6.2832); c.fill();
+  }
+  c.globalCompositeOperation = 'source-over';
+  const up = (id, a, d = 0.55, px = 16) => { const e = $(id); const v = seg(tf, a, a + d); e.style.opacity = v; e.style.transform = `translateY(${(1 - v) * px}px)`; };
+  $('marco').style.opacity = seg(tf, 0.1, 0.9);
+  const s = $('sello2'); s.style.opacity = seg(tf, 0.0, 0.6); s.style.transform = `scale(${0.92 + 0.08 * seg(tf, 0, 1.0)})`;
+  const n = $('nombre'), k = seg(tf, 0.1, 1.1);
+  n.style.opacity = k; n.style.letterSpacing = (0.5 - 0.2 * k) + 'em'; n.style.paddingLeft = (0.5 - 0.2 * k) + 'em';
+  n.style.backgroundPosition = (100 - cl((tf - 0.5) / 2.2) * 100) + '% 0';
+  $('sub2').style.opacity = seg(tf, 0.55, 1.15);
+  $('linea').style.width = (560 * seg(tf, 0.85, 1.5)) + 'px';
+  up('lema', 2.05, 0.7, 18); up('cta', 3.3); up('tel', 3.5); up('ig', 3.8);
+}
+
+function render(t) {
+  fondoDraw(t);
+  for (const g of SC) {
+    const o = Math.min(cl((t - g._a) / 0.35), cl((g._b - t) / 0.35));
+    g.style.display = o > 0 ? '' : 'none'; g.style.opacity = o;
+    if (g._z && g.parentNode === RAIZ) { const z = 1 + g._z * cl((t - g._a) / (g._b - g._a)); g.setAttribute('transform', `translate(540 900) scale(${z}) translate(-540 -900)`); }
+  }
+  for (const e of DR) { const p = eio((t - e._a) / e._d); e.style.strokeDashoffset = 1 - p; e.style.visibility = p > 0 ? 'visible' : 'hidden'; }
+  for (const e of FI) e.setAttribute('fill-opacity', e._op * seg(t, e._a, e._a + e._d));
+  for (const e of TX) { const v = Math.min(seg(t, e._a, e._a + 0.45), cl((e._b - t) / 0.3)); e.style.opacity = v; e.style.transform = `translateY(${(1 - v) * 14}px)`; }
+  for (const f of UP) f(t);
+  fx.clearRect(0, 0, 1080, 1920);
+  for (const f of DRAWFX) f(fx, t);
+  emDraw(t);
+  subDraw(t);
+  const tf = t - FIN_T, fin = $('fin');
+  fin.style.opacity = cl(tf / 0.3); if (tf > -0.01) finDraw(Math.max(0, tf));
+}
+render(0);
+</script></body></html>

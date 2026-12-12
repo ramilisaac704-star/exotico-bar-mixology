@@ -1,0 +1,476 @@
+[
+ {
+  "texto": "¿Te imaginas enfriar una bebida",
+  "entra": 0.0,
+  "sale": 1.73,
+  "corte": false
+ },
+ {
+  "texto": "utilizando algo tan frío",
+  "entra": 1.73,
+  "sale": 3.71,
+  "corte": true
+ },
+ {
+  "texto": "que puede congelar",
+  "entra": 3.71,
+  "sale": 4.65,
+  "corte": true
+ },
+ {
+  "texto": "instantáneamente",
+  "entra": 4.65,
+  "sale": 5.73,
+  "corte": true
+ },
+ {
+  "texto": "muchos materiales?",
+  "entra": 5.73,
+  "sale": 7.27,
+  "corte": true
+ },
+ {
+  "texto": "¡Existe!",
+  "entra": 7.27,
+  "sale": 8.25,
+  "corte": true
+ },
+ {
+  "texto": "Y se llama nitrógeno líquido",
+  "entra": 8.25,
+  "sale": 10.45,
+  "corte": true
+ },
+ {
+  "texto": "Su temperatura",
+  "entra": 10.45,
+  "sale": 11.05,
+  "corte": true
+ },
+ {
+  "texto": "es de aproximadamente",
+  "entra": 11.05,
+  "sale": 12.21,
+  "corte": true
+ },
+ {
+  "texto": "menos 196 grados Celsius",
+  "entra": 12.21,
+  "sale": 15.29,
+  "corte": true
+ },
+ {
+  "texto": "Para que tengas una idea",
+  "entra": 15.29,
+  "sale": 16.59,
+  "corte": true
+ },
+ {
+  "texto": "es muchísimo",
+  "entra": 16.59,
+  "sale": 17.33,
+  "corte": true
+ },
+ {
+  "texto": "más frío que el hielo",
+  "entra": 17.33,
+  "sale": 18.51,
+  "corte": true
+ },
+ {
+  "texto": "convencional",
+  "entra": 18.51,
+  "sale": 19.37,
+  "corte": true
+ },
+ {
+  "texto": "Pero lo más impresionante",
+  "entra": 19.37,
+  "sale": 20.69,
+  "corte": true
+ },
+ {
+  "texto": "no es su temperatura",
+  "entra": 20.69,
+  "sale": 22.27,
+  "corte": true
+ },
+ {
+  "texto": "sino lo que sucede cuando entra",
+  "entra": 22.27,
+  "sale": 23.91,
+  "corte": true
+ },
+ {
+  "texto": "en contacto",
+  "entra": 23.91,
+  "sale": 24.61,
+  "corte": true
+ },
+ {
+  "texto": "con otros materiales",
+  "entra": 24.61,
+  "sale": 25.81,
+  "corte": true
+ },
+ {
+  "texto": "Al utilizarlo",
+  "entra": 25.81,
+  "sale": 26.73,
+  "corte": true
+ },
+ {
+  "texto": "en gastronomía molecular",
+  "entra": 26.73,
+  "sale": 28.17,
+  "corte": true
+ },
+ {
+  "texto": "podemos conseguir congelaciones",
+  "entra": 28.17,
+  "sale": 29.53,
+  "corte": true
+ },
+ {
+  "texto": "extremadamente rápidas",
+  "entra": 29.53,
+  "sale": 31.55,
+  "corte": true
+ },
+ {
+  "texto": "crear texturas sorprendentes",
+  "entra": 31.55,
+  "sale": 33.15,
+  "corte": true
+ },
+ {
+  "texto": "y producir esas enormes",
+  "entra": 33.15,
+  "sale": 34.85,
+  "corte": true
+ },
+ {
+  "texto": "nubes blancas que parecen",
+  "entra": 34.85,
+  "sale": 36.17,
+  "corte": true
+ },
+ {
+  "texto": "sacadas de una película",
+  "entra": 36.17,
+  "sale": 37.67,
+  "corte": true
+ },
+ {
+  "texto": "¿Y sabes qué",
+  "entra": 37.67,
+  "sale": 38.31,
+  "corte": true
+ },
+ {
+  "texto": "es lo más interesante?",
+  "entra": 38.31,
+  "sale": 39.89,
+  "corte": true
+ },
+ {
+  "texto": "Ese humo blanco que ves",
+  "entra": 39.89,
+  "sale": 41.13,
+  "corte": true
+ },
+ {
+  "texto": "no es realmente humo",
+  "entra": 41.13,
+  "sale": 42.95,
+  "corte": true
+ },
+ {
+  "texto": "Es una nube de diminutas gotas",
+  "entra": 42.95,
+  "sale": 44.83,
+  "corte": true
+ },
+ {
+  "texto": "de agua y cristales de hielo",
+  "entra": 44.83,
+  "sale": 46.39,
+  "corte": true
+ },
+ {
+  "texto": "que se forman cuando",
+  "entra": 46.39,
+  "sale": 47.21,
+  "corte": true
+ },
+ {
+  "texto": "el vapor de agua",
+  "entra": 47.21,
+  "sale": 48.17,
+  "corte": true
+ },
+ {
+  "texto": "del aire se enfría",
+  "entra": 48.17,
+  "sale": 49.51,
+  "corte": true
+ },
+ {
+  "texto": "El nitrógeno líquido",
+  "entra": 49.51,
+  "sale": 50.57,
+  "corte": true
+ },
+ {
+  "texto": "también tiene",
+  "entra": 50.57,
+  "sale": 51.19,
+  "corte": true
+ },
+ {
+  "texto": "una característica increíble",
+  "entra": 51.19,
+  "sale": 52.89,
+  "corte": true
+ },
+ {
+  "texto": "Al calentarse",
+  "entra": 52.89,
+  "sale": 54.23,
+  "corte": true
+ },
+ {
+  "texto": "pasa rápidamente de líquido",
+  "entra": 54.23,
+  "sale": 55.89,
+  "corte": true
+ },
+ {
+  "texto": "a gas y aumenta muchísimo",
+  "entra": 55.89,
+  "sale": 57.59,
+  "corte": true
+ },
+ {
+  "texto": "su volumen",
+  "entra": 57.59,
+  "sale": 58.53,
+  "corte": true
+ },
+ {
+  "texto": "Por eso requiere técnicas",
+  "entra": 58.53,
+  "sale": 59.93,
+  "corte": true
+ },
+ {
+  "texto": "y equipos profesionales",
+  "entra": 59.93,
+  "sale": 61.53,
+  "corte": true
+ },
+ {
+  "texto": "Y aquí hay algo",
+  "entra": 61.53,
+  "sale": 62.21,
+  "corte": true
+ },
+ {
+  "texto": "que debes saber",
+  "entra": 62.21,
+  "sale": 63.37,
+  "corte": true
+ },
+ {
+  "texto": "Jamás se debe servir",
+  "entra": 63.37,
+  "sale": 64.49,
+  "corte": true
+ },
+ {
+  "texto": "una bebida mientras",
+  "entra": 64.49,
+  "sale": 65.37,
+  "corte": true
+ },
+ {
+  "texto": "todavía tenga",
+  "entra": 65.37,
+  "sale": 66.35,
+  "corte": true
+ },
+ {
+  "texto": "nitrógeno líquido sin evaporar",
+  "entra": 66.35,
+  "sale": 68.29,
+  "corte": true
+ },
+ {
+  "texto": "Puede provocar",
+  "entra": 68.29,
+  "sale": 68.93,
+  "corte": true
+ },
+ {
+  "texto": "lesiones gravísimas",
+  "entra": 68.93,
+  "sale": 70.15,
+  "corte": true
+ },
+ {
+  "texto": "por congelación interna",
+  "entra": 70.15,
+  "sale": 71.77,
+  "corte": true
+ },
+ {
+  "texto": "La gastronomía molecular",
+  "entra": 71.77,
+  "sale": 72.95,
+  "corte": true
+ },
+ {
+  "texto": "nos demuestra",
+  "entra": 72.95,
+  "sale": 73.73,
+  "corte": true
+ },
+ {
+  "texto": "que la ciencia puede transformar",
+  "entra": 73.73,
+  "sale": 75.43,
+  "corte": true
+ },
+ {
+  "texto": "completamente la manera",
+  "entra": 75.43,
+  "sale": 76.85,
+  "corte": true
+ },
+ {
+  "texto": "en que experimentamos",
+  "entra": 76.85,
+  "sale": 77.81,
+  "corte": true
+ },
+ {
+  "texto": "la comida y los cócteles",
+  "entra": 77.81,
+  "sale": 79.17,
+  "corte": true
+ },
+ {
+  "texto": "Porque la mixología no se trata",
+  "entra": 79.17,
+  "sale": 81.15,
+  "corte": true
+ },
+ {
+  "texto": "solamente de mezclar bebidas",
+  "entra": 81.15,
+  "sale": 82.9,
+  "corte": true
+ },
+ {
+  "texto": "Y esto es solamente",
+  "entra": 88.57,
+  "sale": 89.69,
+  "corte": false
+ },
+ {
+  "texto": "una pequeña muestra",
+  "entra": 89.69,
+  "sale": 91.07,
+  "corte": true
+ },
+ {
+  "texto": "de lo que la ciencia",
+  "entra": 91.07,
+  "sale": 91.95,
+  "corte": true
+ },
+ {
+  "texto": "puede hacer",
+  "entra": 91.95,
+  "sale": 92.53,
+  "corte": true
+ },
+ {
+  "texto": "en el mundo de la coctelería",
+  "entra": 92.53,
+  "sale": 94.23,
+  "corte": true
+ },
+ {
+  "texto": "En EXÓTICO Bar & Mixology",
+  "entra": 94.23,
+  "sale": 95.79,
+  "corte": true
+ },
+ {
+  "texto": "llevamos",
+  "entra": 95.79,
+  "sale": 96.27,
+  "corte": true
+ },
+ {
+  "texto": "la mixología más allá",
+  "entra": 96.27,
+  "sale": 97.79,
+  "corte": true
+ },
+ {
+  "texto": "de lo convencional",
+  "entra": 97.79,
+  "sale": 98.9,
+  "corte": true
+ },
+ {
+  "texto": "Desde coctelería clásica",
+  "entra": 102.93,
+  "sale": 104.27,
+  "corte": false
+ },
+ {
+  "texto": "y de autor hasta",
+  "entra": 104.27,
+  "sale": 105.15,
+  "corte": true
+ },
+ {
+  "texto": "experiencias moleculares",
+  "entra": 105.15,
+  "sale": 106.51,
+  "corte": true
+ },
+ {
+  "texto": "y espectáculos de bar",
+  "entra": 106.51,
+  "sale": 107.75,
+  "corte": true
+ },
+ {
+  "texto": "Porque no se trata simplemente",
+  "entra": 107.75,
+  "sale": 109.35,
+  "corte": true
+ },
+ {
+  "texto": "de servir una bebida",
+  "entra": 109.35,
+  "sale": 110.93,
+  "corte": true
+ },
+ {
+  "texto": "Se trata de crear algo",
+  "entra": 110.93,
+  "sale": 112.15,
+  "corte": true
+ },
+ {
+  "texto": "que tus invitados nunca olviden",
+  "entra": 112.15,
+  "sale": 114.4,
+  "corte": true
+ }
+]
