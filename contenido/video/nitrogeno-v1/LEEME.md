@@ -37,7 +37,7 @@ Las imágenes no son de IA. Son **dibujos de línea dorada que se trazan solos**
 - `animacion.html` — toda la animación y la tarjeta final.
 - `construir.py` — subtítulos → fotogramas → mezcla → vídeo.
 - `datos.js`, `subtitulos.json` — subtítulos con tiempos.
-- `exotico-nitrogeno-liquido.mp4` — versión para subir (2 Mbps). La de máxima calidad se generó en la sesión.
+- `exotico-nitrogeno-liquido.mp4` — versión para subir: máxima calidad (CRF 19), 19,6 MB. Al ser un fondo oscuro con líneas, comprime muy bien.
 - `portada.jpg` — portada sugerida.
 - `publicacion.md` — texto y pasos para publicar (pendiente de aprobación).
 
@@ -50,4 +50,12 @@ python3 construir.py ... <salida> --pruebas 9.5,36,57.6   # solo fotogramas de p
 
 ## Verificación hecha
 
-(se completa tras el render)
+- 3630 fotogramas, 121,0 s, 1080 × 1920 a 30 fps. Ningún tramo en negro.
+- Sonoridad −14,1 LUFS, pico −1,3 dBFS. La música va ~17 dB por debajo y se atenúa cuando hablas.
+- Transcripción automática de la mezcla final: la narración se reconoce completa, palabra por palabra.
+- Fotogramas de prueba revisados escena por escena. Se corrigieron:
+  - la niebla de la escena 6, que formaba un anillo;
+  - el «≈ ×700», que estaba tapado por las moléculas;
+  - la barra móvil, que parecía una valla;
+  - el destello del brindis, que no se veía;
+  - un rótulo que se partía en dos líneas.
