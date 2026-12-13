@@ -1,0 +1,236 @@
+[
+ {
+  "texto": "¿Qué tiene el ron dominicano",
+  "entra": 0.0,
+  "sale": 1.35,
+  "corte": false
+ },
+ {
+  "texto": "que hace que el mundo",
+  "entra": 1.35,
+  "sale": 2.39,
+  "corte": true
+ },
+ {
+  "texto": "quiera probarlo?",
+  "entra": 2.39,
+  "sale": 3.77,
+  "corte": true
+ },
+ {
+  "texto": "Y no",
+  "entra": 3.77,
+  "sale": 4.57,
+  "corte": true
+ },
+ {
+  "texto": "no es solamente porque",
+  "entra": 4.57,
+  "sale": 5.69,
+  "corte": true
+ },
+ {
+  "texto": "seamos dominicanos",
+  "entra": 5.69,
+  "sale": 7.23,
+  "corte": true
+ },
+ {
+  "texto": "Hay tres cosas que hacen",
+  "entra": 7.23,
+  "sale": 8.59,
+  "corte": true
+ },
+ {
+  "texto": "especial a nuestro ron",
+  "entra": 8.59,
+  "sale": 10.15,
+  "corte": true
+ },
+ {
+  "texto": "En República Dominicana",
+  "entra": 12.73,
+  "sale": 14.37,
+  "corte": false
+ },
+ {
+  "texto": "el calor tropical influye",
+  "entra": 14.37,
+  "sale": 15.71,
+  "corte": true
+ },
+ {
+  "texto": "en el envejecimiento",
+  "entra": 15.71,
+  "sale": 16.51,
+  "corte": true
+ },
+ {
+  "texto": "del ron dentro de las barricas",
+  "entra": 16.51,
+  "sale": 18.67,
+  "corte": true
+ },
+ {
+  "texto": "La madera",
+  "entra": 18.67,
+  "sale": 19.17,
+  "corte": true
+ },
+ {
+  "texto": "y el destilado interactúan",
+  "entra": 19.17,
+  "sale": 20.65,
+  "corte": true
+ },
+ {
+  "texto": "de una manera distinta",
+  "entra": 20.65,
+  "sale": 21.85,
+  "corte": true
+ },
+ {
+  "texto": "a la de los países fríos",
+  "entra": 21.85,
+  "sale": 23.48,
+  "corte": true
+ },
+ {
+  "texto": "¿Sabías que ese aroma a vainilla",
+  "entra": 26.13,
+  "sale": 28.55,
+  "corte": false
+ },
+ {
+  "texto": "caramelo, especias y madera",
+  "entra": 28.55,
+  "sale": 30.53,
+  "corte": true
+ },
+ {
+  "texto": "que encuentras en un ron añejo",
+  "entra": 30.53,
+  "sale": 32.03,
+  "corte": true
+ },
+ {
+  "texto": "no aparece por arte de magia?",
+  "entra": 32.03,
+  "sale": 34.17,
+  "corte": true
+ },
+ {
+  "texto": "Se desarrolla durante",
+  "entra": 34.17,
+  "sale": 35.11,
+  "corte": true
+ },
+ {
+  "texto": "su maduración",
+  "entra": 35.11,
+  "sale": 35.89,
+  "corte": true
+ },
+ {
+  "texto": "en barricas de roble",
+  "entra": 35.89,
+  "sale": 37.4,
+  "corte": true
+ },
+ {
+  "texto": "no son simplemente marcas de ron",
+  "entra": 41.85,
+  "sale": 44.21,
+  "corte": false
+ },
+ {
+  "texto": "Son nombres",
+  "entra": 44.21,
+  "sale": 44.89,
+  "corte": true
+ },
+ {
+  "texto": "con generaciones",
+  "entra": 44.89,
+  "sale": 45.97,
+  "corte": true
+ },
+ {
+  "texto": "de historia detrás",
+  "entra": 45.97,
+  "sale": 47.35,
+  "corte": true
+ },
+ {
+  "texto": "Pero aquí viene",
+  "entra": 47.35,
+  "sale": 47.91,
+  "corte": true
+ },
+ {
+  "texto": "lo más interesante",
+  "entra": 47.91,
+  "sale": 49.39,
+  "corte": true
+ },
+ {
+  "texto": "No todos los rones dominicanos",
+  "entra": 49.39,
+  "sale": 51.07,
+  "corte": true
+ },
+ {
+  "texto": "saben igual",
+  "entra": 51.07,
+  "sale": 51.65,
+  "corte": true
+ },
+ {
+  "texto": "Cada casa tiene su propio estilo",
+  "entra": 51.65,
+  "sale": 54.07,
+  "corte": true
+ },
+ {
+  "texto": "sus mezclas y su personalidad",
+  "entra": 54.07,
+  "sale": 56.15,
+  "corte": true
+ },
+ {
+  "texto": "Por eso, nuestro ron",
+  "entra": 56.15,
+  "sale": 57.13,
+  "corte": true
+ },
+ {
+  "texto": "no es solamente una bebida",
+  "entra": 57.13,
+  "sale": 58.43,
+  "corte": true
+ },
+ {
+  "texto": "para mezclar con Coca-Cola",
+  "entra": 58.43,
+  "sale": 59.85,
+  "corte": true
+ },
+ {
+  "texto": "o preparar un mojito",
+  "entra": 59.85,
+  "sale": 61.21,
+  "corte": true
+ },
+ {
+  "texto": "También merece una copa",
+  "entra": 61.21,
+  "sale": 62.89,
+  "corte": true
+ },
+ {
+  "texto": "tiempo y una buena degustación",
+  "entra": 62.89,
+  "sale": 65.3,
+  "corte": true
+ }
+]
