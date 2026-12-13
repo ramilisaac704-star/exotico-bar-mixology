@@ -36,7 +36,7 @@ El guion de la voz se organiza en tres capítulos, y el video los marca con port
 - `animacion.html` — toda la animación y la tarjeta final.
 - `construir.py` — subtítulos → fotogramas → mezcla → vídeo. Se ejecuta con un Python que tenga numpy y scipy.
 - `datos.js`, `subtitulos.json` — subtítulos con tiempos.
-- `exotico-ron-dominicano.mp4` — versión para subir.
+- `exotico-ron-dominicano.mp4` — versión para subir: máxima calidad (CRF 19), 12 MB.
 - `portada.jpg` — portada sugerida.
 - `publicacion.md` — texto y pasos para publicar (pendiente de aprobación).
 
@@ -49,4 +49,12 @@ python3 construir.py ... <salida> --pruebas 11.6,30.8,46.9   # solo fotogramas d
 
 ## Verificación hecha
 
-(se completa tras el render)
+- 2400 fotogramas, 80,0 s, 1080 × 1920 a 30 fps. Ningún tramo en negro.
+- Sonoridad −14,6 LUFS, pico −1,2 dBFS.
+- Transcripción automática de la mezcla final: la narración se reconoce completa. Se quitó un soplido de transición que tapaba «Exótico» en la firma.
+- Fotogramas de prueba revisados escena por escena. Se corrigieron:
+  - el «01», que con los números de estilo antiguo se leía «OI»;
+  - el asta de la bandera, que cruzaba el rótulo;
+  - el tamaño del indicador de capítulos;
+  - la posición de la botella respecto a las palabras clave;
+  - las hojas de roble, que pisaban el título.
