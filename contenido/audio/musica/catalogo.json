@@ -1,0 +1,107 @@
+[
+ {
+  "estilo": "elegante-lounge",
+  "titulo": "Bossa Antigua",
+  "archivo": "elegante-lounge/Bossa-Antigua.mp3",
+  "duracion": 283.4,
+  "bpm": 144
+ },
+ {
+  "estilo": "elegante-lounge",
+  "titulo": "Airport Lounge",
+  "archivo": "elegante-lounge/Airport-Lounge.mp3",
+  "duracion": 307.7,
+  "bpm": 129
+ },
+ {
+  "estilo": "elegante-lounge",
+  "titulo": "Smooth Lovin",
+  "archivo": "elegante-lounge/Smooth-Lovin.mp3",
+  "duracion": 259.4,
+  "bpm": 152
+ },
+ {
+  "estilo": "tropical-latino",
+  "titulo": "Island Meet and Greet",
+  "archivo": "tropical-latino/Island-Meet-and-Greet.mp3",
+  "duracion": 217.0,
+  "bpm": 99
+ },
+ {
+  "estilo": "tropical-latino",
+  "titulo": "Samba Isobel",
+  "archivo": "tropical-latino/Samba-Isobel.mp3",
+  "duracion": 250.2,
+  "bpm": 129
+ },
+ {
+  "estilo": "tropical-latino",
+  "titulo": "Pamgaea",
+  "archivo": "tropical-latino/Pamgaea.mp3",
+  "duracion": 168.6,
+  "bpm": 96
+ },
+ {
+  "estilo": "fiesta-energia",
+  "titulo": "Funkorama",
+  "archivo": "fiesta-energia/Funkorama.mp3",
+  "duracion": 201.5,
+  "bpm": 99
+ },
+ {
+  "estilo": "fiesta-energia",
+  "titulo": "Volatile Reaction",
+  "archivo": "fiesta-energia/Volatile-Reaction.mp3",
+  "duracion": 165.4,
+  "bpm": 152
+ },
+ {
+  "estilo": "fiesta-energia",
+  "titulo": "Rollin at 5",
+  "archivo": "fiesta-energia/Rollin-at-5.mp3",
+  "duracion": 130.8,
+  "bpm": 103
+ },
+ {
+  "estilo": "fiesta-energia",
+  "titulo": "Hot Swing",
+  "archivo": "fiesta-energia/Hot-Swing.mp3",
+  "duracion": 50.1,
+  "bpm": 144
+ },
+ {
+  "estilo": "chill-moderno",
+  "titulo": "Cool Vibes",
+  "archivo": "chill-moderno/Cool-Vibes.mp3",
+  "duracion": 218.4,
+  "bpm": 83
+ },
+ {
+  "estilo": "chill-moderno",
+  "titulo": "Dreamer",
+  "archivo": "chill-moderno/Dreamer.mp3",
+  "duracion": 204.1,
+  "bpm": 99
+ },
+ {
+  "estilo": "cinematico-epico",
+  "titulo": "Inspired",
+  "archivo": "cinematico-epico/Inspired.mp3",
+  "duracion": 286.1,
+  "bpm": 117
+ },
+ {
+  "estilo": "cinematico-epico",
+  "titulo": "Heroic Age",
+  "archivo": "cinematico-epico/Heroic-Age.mp3",
+  "duracion": 97.5,
+  "bpm": 129
+ },
+ {
+  "estilo": "misterio-noir",
+  "titulo": "Night on the Docks - Sax",
+  "archivo": "misterio-noir/Night-on-the-Docks-Sax.mp3",
+  "duracion": 174.1,
+  "bpm": 99
+ }
+]
