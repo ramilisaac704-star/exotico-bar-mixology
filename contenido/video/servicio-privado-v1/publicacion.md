@@ -12,7 +12,7 @@ Esta vez llevé la barra a la casa de una clienta para un servicio privado. Así
 🥃 La base: tequila Don Julio, con carácter y notas de agave.
 🍊 Los sabores: jugo de naranja, limón y zumo de caña de azúcar.
 🧊 Hielo y coctelera Boston para integrar, enfriar y dar textura.
-💨 Escarchado en el aire para oxigenar la mezcla.
+💨 Escarchado en el aire: pulverización para aportar oxígeno y una experiencia visual diferente.
 🍫 El toque final: humo de chocolate con pistola de humo.
 
 Porque no solo preparo cócteles. Creo experiencias.

@@ -12,12 +12,12 @@ Reel vertical 1080 × 1920, 30 fps, de unos 2:12. Combina los videos reales del 
 
 | Etapa | Tiempo | Material |
 |---|---|---|
-| Gancho | 0–5,2 | Humo real a cámara lenta, salpicadura dorada (IA), lanzado entre coctelerillas a cámara lenta |
+| Gancho | 0–5,2 | Humo real a cámara lenta, salpicadura dorada (IA), lanzado entre cocteleras a cámara lenta |
 | 01 El servicio privado | 5,2–13,7 | Barra (IA), barra montada en la casa, herramientas doradas (IA), ingredientes |
 | 02 La base | 13,7–23,2 | Agave (IA), botella de Don Julio, vertido con jigger |
 | 03 Los sabores | 23,2–49,3 | Jugos reales y primeros planos de naranja, limón y caña (IA) sincronizados con cada palabra |
 | 04 El macerado | 49,3–57 | Trozos de naranja y macerado reales, aceites esenciales (IA) |
-| 05 El hielo | 57–62,95 | Hielo real, cubos cayendo (IA), coctelera con escarcha (IA) |
+| 05 El hielo | 57–62,95 | Hielo real, cubos cayendo (IA), acero con escarcha (IA) |
 | 06 La coctelera | 62,95–70,6 | Agitado real con la Boston, escarcha (IA) |
 | 07 Escarchado en el aire | 70,6–81,4 | Lanzados reales (dos a cámara lenta), burbujas de oxígeno (IA) |
 | 08 El servicio | 81,4–90,85 | Servido desde lo alto en la taza calavera, decoración |
@@ -36,6 +36,9 @@ Reel vertical 1080 × 1920, 30 fps, de unos 2:12. Combina los videos reales del 
 | `planos.py` | Recorta los clips reales, aplica cámara lenta interpolada y el color |
 | `audio.py` | Mezcla: voz, música que crece por etapas, sonido real de los clips y efectos; -14 LUFS |
 | `montar.py` | Composición final: transiciones, zooms, viñeta, grano, capítulos, subtítulos y cierre |
+| `transcripcion.json` | Palabras de la narración con sus tiempos (faster-whisper medium, revisada a mano: se añadió «todo su aroma», 55,9–56,7 s, que el modelo omitió) |
+| `portada.py` / `portada.jpg` | Portada: fotograma real del lanzado con titular, texto dentro del recorte 4:5 de la cuadrícula |
+| `exotico-servicio-privado.mp4` | Video final para publicar |
 | `publicacion.md` | Caption y pasos para publicar (pendiente de aprobación) |
 
 ## Rehacerlo
@@ -49,6 +52,25 @@ python planos.py clips/ lujo.cube planos/
 ~/ComfyUI/.venv/bin/python parallax.py ia/ suave.cube planos_ia/
 python audio.py voz.mp3 Vibing_Over_Venus.mp3 clips/ ../../audio/efectos mezcla.wav
 python montar.py planos/ planos_ia/ transcripcion.json fuentes/ sello.png mezcla.wav final.mp4
+python portada.py planos/p02.mp4 1.5 fuentes/ portada.jpg
+# versión de entrega (master a crf 18 → 2 pasadas a 2,6 Mb/s)
+ffmpeg -i final.mp4 -c:v libx264 -preset slow -b:v 2600k -pass 1 -an -f mp4 /dev/null
+ffmpeg -i final.mp4 -c:v libx264 -preset slow -b:v 2600k -maxrate 5000k -bufsize 8000k -pass 2 -c:a aac -b:a 192k -movflags +faststart exotico-servicio-privado.mp4
 ```
+
+## Verificación del video final
+
+| Prueba | Resultado |
+|---|---|
+| Formato | H.264 1080 × 1920, 30 fps, 3960 fotogramas, 132,0 s; AAC 48 kHz estéreo; 46 MB |
+| Sonoridad | -14,2 LUFS integrados, LRA 4,0 LU, pico real -1,3 dBFS |
+| Tramos en negro | Ninguno |
+| Calidad frente al master (crf 18, 197 MB) | SSIM 0,977 |
+| Voz | Transcrita de nuevo sobre la mezcla final: narración completa, sin cortes ni cambios de velocidad |
+| Revisión visual | Hoja de contactos cada 2,2 s y cuadros clave a resolución completa: capítulos, subtítulos y cierre legibles |
+
+## Revisión de la IA
+
+Se revisaron las 29 imágenes a resolución completa. Cuatro se rehicieron con otro prompt: ia16 (salía una coctelera de tres piezas en lugar de una Boston; ahora es escarcha sobre acero), ia19 (el humo salía de un recipiente con crema), ia25 (botellas con etiquetas; ahora solo bokeh) e ia27 (centro de la naranja con aspecto metálico).
 
 Fuentes: Cinzel, Cormorant Garamond y Outfit (Google Fonts, OFL). Música: «Vibing Over Venus», Kevin MacLeod, CC BY 4.0.

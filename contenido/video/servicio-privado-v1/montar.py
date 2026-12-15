@@ -64,7 +64,7 @@ def capa_texto_oro(txt, f, esp=0):
 FIX = {"sumo": "zumo", "Exotico": "Exótico", "cocteles,": "cócteles,", "cocteles": "cócteles"}
 ORO_PAL = {"don", "julio,", "julio", "tequila", "agave,", "naranja,", "naranja", "limón", "limón,", "caña", "azúcar.", "azúcar",
            "hielo", "coctelera.", "escarchado", "pulverización", "oxígeno", "servicio,", "humo", "chocolate", "aromática",
-           "exótico", "bar", "&", "mixology,", "autor,", "experiencias.", "privado,", "macerarlos", "aceites", "esenciales"}
+           "exótico", "bar", "&", "mixology,", "autor,", "experiencias.", "privado,", "macerarlos", "aceites", "esenciales", "aroma."}
 pal = json.loads(TRANS.read_text())
 for w in pal:
     w["w"] = FIX.get(w["w"], w["w"])
