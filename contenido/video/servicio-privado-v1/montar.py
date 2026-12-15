@@ -73,19 +73,57 @@ for i in range(len(pal) - 2):
     if pal[i]["w"] == "Bar" and pal[i + 1]["w"] == "y" and pal[i + 2]["w"].lower().startswith("mixology"):
         pal[i + 1]["w"] = "&"
 
+DEBIL = {"de", "la", "el", "los", "las", "y", "que", "para", "con", "en", "a", "al", "del", "un", "una", "sus", "su",
+         "se", "lo", "no", "más", "por", "es", "me", "te", "mis", "tu", "e", "o", "como", "pero", "porque", "antes",
+         "buen", "otra", "muy"}
+MAXP, MAXC = 5, 30
+
+def largo(g):
+    return len(" ".join(w["w"] for w in g).rstrip(".,;:?!"))
+
+def partir(g):
+    """Divide una cláusula larga por el mejor punto: equilibrado y sin dejar palabras débiles al final."""
+    if len(g) <= MAXP and largo(g) <= MAXC:
+        return [g]
+    mejor, coste_min = None, 1e9
+    for k in range(1, len(g)):
+        a, b = g[:k], g[k:]
+        coste = abs(largo(a) - largo(b)) / 10
+        ult = a[-1]["w"].lower().strip("¿?¡!.,")
+        if ult in DEBIL: coste += 6
+        sig = b[0]["w"].lower().strip("¿?¡!.,")
+        if sig in ("de", "del") and not (len(b) > 1 and b[1]["w"][:1].isupper()): coste += 4
+        if ult in ("don", "exótico", "exotico", "bar", "&") : coste += 12     # no partir nombres
+        if len(b) == 1 or len(a) == 1: coste += 3
+        if b[0]["s"] - a[-1]["e"] > 0.15: coste -= 2
+        if coste < coste_min: mejor, coste_min = k, coste
+    return partir(g[:mejor]) + partir(g[mejor:])
+
 def grupos(pal):
-    out, act = [], []
+    clausulas, act = [], []
     for i, w in enumerate(pal):
         act.append(w)
         nxt = pal[i + 1] if i + 1 < len(pal) else None
-        txt = " ".join(x["w"] for x in act)
         fin = w["w"][-1] in ".?!"
-        coma = w["w"][-1] in ",;:" and len(act) >= 2
-        pausa = nxt is not None and nxt["s"] - w["e"] > 0.3
-        largo = len(act) >= 5 or (nxt is not None and len(txt + " " + nxt["w"]) > 30)
-        if fin or coma or pausa or largo or nxt is None:
-            out.append(act); act = []
-    # no dejar una palabra suelta de relleno al final de un grupo
+        coma = w["w"][-1] in ",;:"
+        pausa = nxt is not None and nxt["s"] - w["e"] > 0.45 and len(act) >= 3
+        if fin or coma or pausa or nxt is None:
+            clausulas.append(act); act = []
+    out = []
+    for c in clausulas:
+        out += partir(c)
+    # unir grupos de 1-2 palabras con el siguiente si caben
+    k = 0
+    while k < len(out):
+        g = out[k]
+        h = out[k + 1] if k + 1 < len(out) else None
+        prev = out[k - 1] if k > 0 else None
+        if len(g) <= 2 and h and g[-1]["w"][-1] not in ".?!" and len(g) + len(h) <= 6 and largo(g + h) <= 32:
+            out[k] = g + h; del out[k + 1]
+        elif len(g) <= 2 and prev and prev[-1]["w"][-1] not in ".?!" and len(prev) + len(g) <= 6 and largo(prev + g) <= 32:
+            out[k - 1] = prev + g; del out[k]
+        else:
+            k += 1
     return out
 
 SUBS = []
@@ -97,7 +135,7 @@ for k in range(len(SUBS) - 1):
     SUBS[k][1] = min(SUBS[k][1], SUBS[k + 1][0] - 0.02)
 SUBS = [s for s in SUBS if s[0] < FIN - 0.05 or s[0] > cfg["fin_marca"] + OFF + 5.5]   # en el cierre solo la última frase
 
-f_sub = fuente("Outfit.ttf", 54, 500)
+f_sub = fuente("Outfit.ttf", 58, 500)
 cache_sub = {}
 def capa_sub(g):
     key = id(g)
@@ -116,16 +154,16 @@ def capa_sub(g):
     return a
 
 # ---------- capítulos ----------
-f_num = fuente("Cinzel.ttf", 34, 600)
-f_cap = fuente("Cinzel.ttf", 27, 500)
+f_num = fuente("Cinzel.ttf", 46, 600)
+f_cap = fuente("Cinzel.ttf", 34, 600)
 CAPS = []
 for t, num, nom in cfg["capitulos"]:
     img = Image.new("RGBA", (900, 120), (0, 0, 0, 0))
     g = capa_texto_oro(num, f_num, 4)
     img.alpha_composite(g, (0, 6))
     d = ImageDraw.Draw(img)
-    d.line([(int(g.size[0]) + 6, 38), (int(g.size[0]) + 66, 38)], fill=ORO + (200,), width=2)
-    texto(img, (int(g.size[0]) + 82, 20), nom.upper(), f_cap, CREMA + (255,), esp=6)
+    d.line([(int(g.size[0]) + 6, 46), (int(g.size[0]) + 70, 46)], fill=ORO + (220,), width=3)
+    texto(img, (int(g.size[0]) + 86, 23), nom.upper(), f_cap, CREMA + (255,), esp=5)
     CAPS.append((t + OFF, np.array(img)))
 
 # ---------- cierre de marca ----------
