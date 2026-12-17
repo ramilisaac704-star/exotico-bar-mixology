@@ -1,6 +1,8 @@
 # Publicación — «Una peluquería convertida en experiencia de mixología»
 
-**Estado:** pendiente de aprobación del dueño. No publicar sin su visto bueno.
+**Estado:** publicado el 17-12-2026 con la aprobación del dueño, como Reel también en el feed, con la portada `portada.jpg` y la etiqueta de IA de Instagram: https://www.instagram.com/reel/DhDhQJsTvco/
+Primer comentario publicado: «¿Sandía o piña: cuál va primero en tu vaso? 👇» (fijarlo a mano desde la app).
+Nota: Instagram solo admite 5 hashtags por publicación; en las próximas, usar como máximo 5.
 
 ## Caption
 
