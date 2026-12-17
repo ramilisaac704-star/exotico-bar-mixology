@@ -1,0 +1,22 @@
+{
+  "estilo": ", ultra realistic photograph, luxury beverage commercial, cinematic low key lighting, warm golden light, deep black background, shallow depth of field, high detail, 85mm macro lens",
+  "negativo": "text, watermark, logo, label, brand name, letters, people, person, hands, face, cartoon, illustration, deformed, blurry, oversaturated",
+  "tomas": [
+    {"id": "pq01", "seed": 201, "prompt": "macro of a fresh watermelon slice, deep red juicy flesh glistening with water droplets, green rind, black seeds"},
+    {"id": "pq02", "seed": 202, "prompt": "splash of intense red watermelon juice frozen in mid-air with glistening droplets, backlit, vivid crimson red"},
+    {"id": "pq03", "seed": 203, "prompt": "fresh green rosemary sprig with tiny water droplets, aromatic herb macro, warm side light"},
+    {"id": "pq04", "seed": 204, "prompt": "fresh orange slices and half orange with glistening juicy segments and water droplets"},
+    {"id": "pq05", "seed": 205, "prompt": "macro of fresh cut pineapple slices glowing vivid saturated tropical golden yellow, backlit juicy texture, droplets"},
+    {"id": "pq06", "seed": 206, "prompt": "aged golden rum being poured into a crystal tumbler, amber liquid stream with bubbles, plain unlabeled glass"},
+    {"id": "pq07", "seed": 207, "prompt": "thick golden honey dripping slowly from a wooden honey dipper, glossy amber honey stream"},
+    {"id": "pq08", "seed": 208, "prompt": "whole fresh pineapple with green crown next to juicy pineapple wedges, water droplets, tropical freshness"},
+    {"id": "pq09", "seed": 209, "prompt": "extreme macro of golden honeycomb cells filled with glowing honey, warm backlight"},
+    {"id": "pq10", "seed": 210, "prompt": "amber rum swirling inside a crystal snifter glass, warm golden reflections, smooth liquid motion"},
+    {"id": "pq11", "seed": 211, "prompt": "abstract red and golden yellow liquids swirling and blending together in slow motion, ribbons of crimson and tropical yellow, color gradient"},
+    {"id": "pq12", "seed": 212, "prompt": "elegant white aromatic smoke drifting over a dark luxury bar counter with soft golden bokeh lights, empty, moody"},
+    {"id": "pq13", "seed": 213, "prompt": "elegant golden smoke swirling on a pure black background, minimal, luxury, soft glow"},
+    {"id": "pq14", "seed": 214, "prompt": "crystal clear ice cubes with cold condensation, macro, cool highlights with warm golden rim light"},
+    {"id": "pq15", "seed": 215, "prompt": "warm golden light rays shining through slowly drifting smoke in a dark luxury cocktail bar, soft bokeh, empty, cinematic atmosphere"},
+    {"id": "pq16", "seed": 216, "prompt": "polished gold cocktail shaker, gold jigger and gold bar spoon on black marble with soft white smoke drifting, premium mixology tools"}
+  ]
+}
