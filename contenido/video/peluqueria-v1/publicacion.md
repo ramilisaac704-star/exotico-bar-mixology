@@ -37,3 +37,17 @@ Música: «Cool Vibes», de Kevin MacLeod (incompetech.com), con licencia CC BY 
 - Aparecen clientes e invitados con la cara visible (la pareja de la entrega con humo y los invitados del sofá). Confirma que están de acuerdo antes de publicar.
 - Portada sugerida: `portada.jpg` (tú con los tres vasos en degradado y el titular «Degradado tropical»). El texto cabe en el recorte 3:4 de la cuadrícula.
 - Fija como primer comentario: «¿Sandía o piña: cuál va primero en tu vaso? 👇».
+
+## Historias (publicadas el 17-12-2026 con la aprobación del dueño)
+
+Hechas con `historias.py` a partir de fotogramas reales del evento. Duran 24 horas. La API no admite stickers de encuesta, pregunta o enlace, así que la interacción llega como respuestas por mensaje directo.
+
+| Orden | Archivo | Para qué |
+|---|---|---|
+| 1 | `historias/historia-1-nuevo-reel.mp4` | Adelanto de 13 s del Reel: «Míralo completo en mi perfil» |
+| 2 | `historias/historia-2-sandia-o-pina.jpg` | «¿Cuál va primero en tu vaso?»: responden con 🍉 o 🍍 |
+| 3 | `historias/historia-3-trivia.jpg` | Trivia de la mezcla amarilla (A, B o C); la respuesta, A, está en el Reel |
+| 4 | `historias/historia-4-celebrarias.jpg` | Tu sonrisa real: «¿Qué celebrarías con una barra privada?» |
+| 5 | `historias/historia-5-evento.jpg` | «¿Tienes un evento? Escríbeme EVENTO por mensaje» + WhatsApp |
+
+Las respuestas no se contestan sin la aprobación del dueño.
