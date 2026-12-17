@@ -30,7 +30,7 @@ Reel vertical 1080 × 1920, 30 fps, de 1:35. Monta el video real del servicio en
 | `parallax.py` | Movimiento de cámara 3D en las imágenes de IA (Depth Anything V2 Small) |
 | `color.py` | LUTs: `clara` para los planos reales (cálida, cuida la piel y baja el morado de las luces LED), `suave` para la IA |
 | `planos.py` | Recorta cada plano del 4K, aplica la cámara lenta y el color |
-| `audio.py` | Limpieza de la voz (filtro de graves, de-esser, compresión suave), música que crece por etapas, efectos sutiles; -14 LUFS |
+| `audio.py` | Limpieza de la voz (filtro de graves, de-esser, compresión suave), música que crece por etapas y solo sonidos reales de barra (vertidos, hielo, coctelera, humo, vidrio); sin whoosh, risers ni destellos en las transiciones; -14 LUFS |
 | `montar.py` | Composición: transiciones, zooms, viñeta, grano, capítulos, subtítulos sincronizados por palabra y cierre |
 | `transcripcion.json` | Palabras de la narración con sus tiempos (faster-whisper medium). En pantalla se corrige «cocktail» → «cóctel» y «Body» → «Bar &»; el audio no se toca |
 | `portada.py` / `portada.jpg` | Portada: el dueño con los tres vasos en degradado y el titular «Degradado tropical», dentro del recorte 3:4 de la cuadrícula |
@@ -65,7 +65,7 @@ ffmpeg -i master.mp4 -c:v libx264 -preset slow -b:v 2600k -maxrate 5000k -bufsiz
 | Prueba | Resultado |
 |---|---|
 | Formato | H.264 1080 × 1920, 30 fps, 2838 fotogramas, 94,6 s; AAC 48 kHz estéreo; 33 MB |
-| Sonoridad | -14,1 LUFS integrados, LRA 2,6 LU, pico real -1,3 dBFS (voz a -20 LUFS, por encima de la música en todo momento) |
+| Sonoridad | -14,1 LUFS integrados, LRA 2,6 LU, pico real -1,4 dBFS (voz a -20 LUFS, por encima de la música en todo momento) |
 | Tramos en negro | Ninguno |
 | Calidad frente al master (12 Mb/s, 143 MB) | SSIM 0,974 |
 | Voz | Transcrita de nuevo sobre la mezcla final: narración completa, palabra por palabra, sin cortes ni cambios de velocidad |

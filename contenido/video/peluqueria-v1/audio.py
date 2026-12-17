@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Mezcla del reel: voz original al frente (limpieza ligera, sin tocar velocidad ni tono), música que crece
-por etapas (filtro + nivel) y efectos sutiles de la biblioteca. Final a -14 LUFS.
+por etapas (filtro + nivel) y sonidos reales de barra de la biblioteca, sin efectos en las transiciones. Final a -14 LUFS.
 El audio del clip no se usa: en la peluquería sonaba música de fondo todo el tiempo.
 
 Uso: python audio.py <voz.mp3> <musica.mp3> <clip.mp4> <efectos> <salida.wav>
@@ -73,26 +73,21 @@ m *= (db(base + nivel) * duck * fin_m * ini_m)[:, None].astype(np.float32)
 real = np.zeros((N, 2), np.float32)                      # sin audio del clip (música ajena de fondo)
 
 # 4. Efectos (biblioteca del proyecto). (tiempo narración, archivo, dB); en risers el tiempo es el final
+# Solo sonidos reales de barra. Sin whoosh, risers, destellos, dings ni golpes en las transiciones
+# (el dueño los encontró molestos).
 E = lambda n: SFX / n
 EF = [
-    (-0.4, "kit-exotico/barra-vapor-nitrogeno.mp3", -13), (-0.35, "kit-exotico/impacto-sub-drop.mp3", -10),
-    (0.95, "kit-exotico/transicion-whoosh-suave.mp3", -15), (2.85, "kit-exotico/transicion-reverse-swell.mp3", -18),
-    (5.55, "kit-exotico/brillo-destello-magico.mp3", -19),
+    (-0.4, "kit-exotico/barra-vapor-nitrogeno.mp3", -13),
     (12.9, "kit-exotico/barra-servir-liquido.mp3", -12), (15.5, "kit-exotico/barra-servir-liquido.mp3", -14),
     (16.6, "kit-exotico/barra-hielo-en-vaso.mp3", -11),
-    (22.55, "kit-exotico/transicion-whoosh-suave.mp3", -16), (25.2, "botellas-y-liquidos/salpicadura-01.mp3", -15),
-    (27.5, "kit-exotico/transicion-riser-corto.mp3", -17), (27.4, "kit-exotico/brillo-ding-oro.mp3", -19),
+    (25.2, "botellas-y-liquidos/salpicadura-01.mp3", -15),
     (29.4, "kit-exotico/barra-servir-liquido.mp3", -11), (32.2, "kit-exotico/barra-servir-liquido.mp3", -14),
-    (39.15, "kit-exotico/transicion-whoosh-rapido.mp3", -14), (39.25, "kit-exotico/barra-coctelera.mp3", -15),
+    (39.25, "kit-exotico/barra-coctelera.mp3", -15),
     (40.8, "kit-exotico/barra-servir-liquido.mp3", -15), (43.6, "kit-exotico/barra-servir-liquido.mp3", -13),
     (49.4, "kit-exotico/barra-servir-liquido.mp3", -13),
-    (61.25, "kit-exotico/transicion-swoosh-brillante.mp3", -16), (61.3, "kit-exotico/brillo-destello-magico.mp3", -20),
     (68.0, "kit-exotico/barra-vapor-nitrogeno.mp3", -11), (70.2, "kit-exotico/barra-vapor-nitrogeno.mp3", -15),
     (75.4, "kit-exotico/barra-vapor-nitrogeno.mp3", -14),
-    (76.95, "kit-exotico/transicion-whoosh-suave.mp3", -17), (79.45, "vidrio-y-brindis/vidrio-toque-02.mp3", -17),
-    (84.95, "kit-exotico/transicion-riser-tension.mp3", -18), (84.85, "kit-exotico/impacto-cinematico.mp3", -15),
-    (85.85, "kit-exotico/brillo-ding-oro.mp3", -19), (89.5, "kit-exotico/brillo-destello-magico.mp3", -20),
-    (91.0, "kit-exotico/texto-click-suave.mp3", -18),
+    (79.45, "vidrio-y-brindis/vidrio-toque-02.mp3", -17),
 ]
 sfx = np.zeros((N, 2), np.float32)
 for t0, f, g in EF:
