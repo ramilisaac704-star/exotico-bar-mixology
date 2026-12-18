@@ -1,0 +1,100 @@
+{
+ "vaso_limon": [
+  "a crystal whisky tumbler glass half filled with whisky, a lemon wedge resting on the rim",
+  21
+ ],
+ "limon": [
+  "a whole lemon and a lemon cut in half showing its segments, with two leaves",
+  22
+ ],
+ "destileria": [
+  "a small old scottish whisky distillery with a pagoda roof kiln and a stone chimney, round vignette composition fading into black at the edges",
+  52
+ ],
+ "cebada": [
+  "a bundle of barley ears and stalks tied together",
+  24
+ ],
+ "fermento": [
+  "a large wooden fermentation vat with bubbling foam on top",
+  25
+ ],
+ "alambique": [
+  "a traditional copper pot still for whisky distillation, large onion shaped copper pot with a tall swan neck pipe bending down into a condenser coil, distillery equipment, side view",
+  51
+ ],
+ "barrica": [
+  "an oak whisky barrel lying on its side on a wooden rack",
+  27
+ ],
+ "vainilla": [
+  "vanilla pods and a vanilla orchid flower",
+  28
+ ],
+ "caramelo": [
+  "a spoon pouring thick caramel sauce dripping into a small bowl",
+  29
+ ],
+ "miel": [
+  "a honey dipper dripping honey over a piece of honeycomb",
+  30
+ ],
+ "nueces": [
+  "a pile of walnuts, almonds and hazelnuts",
+  31
+ ],
+ "madera": [
+  "a branch of oak leaves with acorns over a split log of wood",
+  32
+ ],
+ "especias": [
+  "cinnamon sticks, star anise and cloves",
+  33
+ ],
+ "humo": [
+  "delicate thin wisps of smoke curling gracefully in the air, minimal",
+  61
+ ],
+ "vaso_solo": [
+  "a brandy snifter glass holding a small pour of amber whisky (se borró a mano una rodaja de limón que el modelo dibujó al pie)",
+  65
+ ],
+ "agua": [
+  "a small glass water jug pouring a thin stream of water",
+  36
+ ],
+ "hielo": [
+  "a crystal whisky tumbler glass with whisky and one large ice cube",
+  37
+ ],
+ "sour": [
+  "a classic whisky sour cocktail in a coupe glass with thick egg white foam on top",
+  38
+ ],
+ "botella": [
+  "a plain round glass whisky decanter with a cork stopper, smooth glass with no label and no writing",
+  55
+ ],
+ "azucar": [
+  "a small pile of sugar cubes",
+  40
+ ],
+ "huevo": [
+  "an egg broken in half, two empty eggshell halves side by side",
+  56
+ ],
+ "libro": [
+  "an old closed leather book with a ribbon bookmark",
+  42
+ ],
+ "ojo": [
+  "an ornate open eye with long eyelashes and decorative flourishes",
+  43
+ ],
+ "vaso_whisky": [
+  "a short heavy crystal rocks glass with a finger of whisky and no ice",
+  64
+ ],
+ "_estilo": "19th century antique engraving illustration of {}, drawn in fine gold ink lines on a pure black background, etching, crosshatching, intricate linework, centered, isolated object, no text, no letters",
+ "_modelo": "RealVisXL V5.0 Lightning, 1024x1024, 6 pasos, euler/sgm_uniform, CFG 1"
+}
