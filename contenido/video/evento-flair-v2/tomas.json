@@ -1,0 +1,104 @@
+{
+ "estilo": ", ultra realistic photograph, luxury beverage commercial, cinematic low key lighting, warm golden light, deep black background, shallow depth of field, high detail, 85mm macro lens",
+ "negativo": "text, watermark, logo, label, brand name, letters, people, person, hands, fingers, face, cartoon, illustration, deformed, blurry, oversaturated, plastic",
+ "tomas": [
+  {
+   "id": "ev01",
+   "seed": 301,
+   "prompt": "elegant cocktail in a crystal coupe glass on a black reflective bar top, golden rim light, orange twist garnish, tiny condensation droplets"
+  },
+  {
+   "id": "ev02",
+   "seed": 302,
+   "estilo": ", ultra realistic aerial drone photograph, cinematic color grade, warm golden hour light, high detail",
+   "prompt": "aerial view of a tropical coastal road lined with palm trees next to the turquoise Caribbean sea at golden hour, Punta Cana Dominican Republic, no cars, no people"
+  },
+  {
+   "id": "ev03",
+   "seed": 303,
+   "prompt": "crystal clear ice cubes falling into an empty heavy whiskey glass, water droplets frozen in mid-air, golden rim light"
+  },
+  {
+   "id": "ev04",
+   "seed": 304,
+   "prompt": "fresh lime wedges and bright green mint leaves with water droplets on dark slate, macro"
+  },
+  {
+   "id": "ev05",
+   "seed": 305,
+   "prompt": "golden sparks and glowing embers bursting in darkness, cinematic light streaks, long exposure"
+  },
+  {
+   "id": "ev06",
+   "seed": 306,
+   "prompt": "plain smooth polished silver cocktail shaker with no engraving or markings, jigger and hawthorne strainer on a dark marble bar top, dramatic side light, mirror reflections"
+  },
+  {
+   "id": "ev07",
+   "seed": 307,
+   "prompt": "backlit bar shelf with rows of unlabeled glass bottles glowing amber, warm golden bokeh, moody luxury lounge, empty"
+  },
+  {
+   "id": "ev08",
+   "seed": 308,
+   "prompt": "orange peel twist with citrus oil mist sparkling in the air above a cocktail glass, backlit droplets"
+  },
+  {
+   "id": "ev09",
+   "seed": 309,
+   "prompt": "smoked cocktail in a rocks glass with a large clear ice sphere, thick white smoke pouring over the rim, golden light"
+  },
+  {
+   "id": "ev10",
+   "seed": 310,
+   "prompt": "elegant golden smoke swirling on a pure black background, minimal, luxury, soft glow"
+  },
+  {
+   "id": "ev11",
+   "seed": 311,
+   "estilo": ", ultra realistic photograph, cinematic, dreamy bokeh, warm golden light, high detail",
+   "prompt": "warm string lights glowing over a tropical garden at dusk, palm tree silhouettes, empty, no people, dreamy bokeh"
+  },
+  {
+   "id": "ev12",
+   "seed": 312,
+   "prompt": "amber liquid splashing out of a crystal glass, liquid crown frozen in motion, droplets flying"
+  },
+  {
+   "id": "ev13",
+   "seed": 313,
+   "estilo": ", ultra realistic photograph, cinematic wide shot, warm golden hour light, high detail",
+   "prompt": "tropical sunset over the Caribbean sea with palm tree silhouettes, golden sky, calm water reflections, empty beach"
+  },
+  {
+   "id": "ev14",
+   "seed": 314,
+   "prompt": "cold beer bottles without labels in a metal bucket full of ice, condensation droplets, golden backlight"
+  },
+  {
+   "id": "ev15",
+   "seed": 315,
+   "prompt": "fresh tropical cocktail ingredients, passion fruit halves, lime, mint leaves, cinnamon sticks and star anise arranged on dark wood, overhead macro"
+  },
+  {
+   "id": "ev16",
+   "seed": 316,
+   "prompt": "elegant cocktail garnished with an edible orchid flower and a dehydrated orange wheel in a crystal glass"
+  },
+  {
+   "id": "ev17",
+   "seed": 317,
+   "prompt": "cocktail glass filled with swirling dry ice fog spilling over the rim, mysterious and magical, golden backlight"
+  },
+  {
+   "id": "ev18",
+   "seed": 318,
+   "prompt": "two crystal cocktail glasses touching in a toast, golden liquid splashing, droplets frozen in mid-air, golden bokeh"
+  },
+  {
+   "id": "ev19",
+   "seed": 319,
+   "prompt": "golden confetti and warm bokeh lights falling in darkness, celebration, festive glow"
+  }
+ ]
+}
