@@ -42,20 +42,19 @@ def pulso(vt):
 
 
 C02F = (1.30, 1.36, 0.27, 0.44)      # flair de día: encuadre cerrado en Ramil (deja fuera al niño)
-C12F = (1.12, 1.18, 0.33, 0.45)      # flair en trípode, con el invitado mirando
+C12F = (1.30, 1.36, 0.34, 0.42)      # flair en trípode: cerrado en Ramil (deja fuera la nevera y las botellas de la barra)
 POV = (1.05, 1.10, 0.5, 0.45)        # primera persona: encuadre amplio, estabilizado
 E = {"estab": 12}                    # estabilización tipo gimbal
 E10 = {"estab": 10}
 
 L = [
     # ---- Gancho: «Hay eventos a los que simplemente te invitan… Hoy nos toca uno de esos.» ----
-    [0.00, "c10", 3.30, 0.3, 1.10, 1.14, 0.5, 0.5, "negro", "POV: dos lanzamientos de coctelera sobre los invitados, el segundo contra el cielo",
-     {"estab": 12, "rampa": [[3.30, 1.0], [3.58, 1.0], [3.64, 0.33], [3.87, 0.33], [3.92, 1.0], [3.98, 1.0], [4.03, 1.6],
-                             [4.27, 1.6], [4.38, 0.29], [4.79, 0.29], [4.85, 1.0]]}],
-    [3.16, "c02", 45.0, 0.45, *C02F, "corte", "flair de día: lanzamiento alto"],
+    [0.00, "c10", 4.37, 0.18, 1.10, 1.14, 0.5, 0.5, "negro", "POV: la coctelera sube contra el cielo (muy lenta) y vuelve a su mano",
+     {"estab": 12, "rampa": [[4.37, 0.18], [4.79, 0.18], [4.85, 1.0], [4.97, 1.0]]}],
+    [2.58, "c02", 45.0, 0.45, *C02F, "corte", "flair de día: lanzamiento alto"],
     [5.48, "c07", 40.2, 0.8, 1.10, 1.15, 0.5, 0.45, "corte", "POV: el invitado de gafas sonríe a Ramil: «confían en ti»", E10],
     [6.64, "c12", 83.0, 0.75, 1.15, 1.22, 0.30, 0.42, "corte", "el cóctel en alto ante los invitados: «experiencia exclusiva»"],
-    [8.38, "c11", 92.0, 0.8, 1.05, 1.10, 0.5, 0.5, "corte", "invitados en las mesas: «hoy nos toca uno de esos»"],
+    [8.38, "c11", 92.0, 0.8, 1.32, 1.38, 0.40, 0.40, "corte", "invitados en las mesas: «hoy nos toca uno de esos»"],
     # ---- Traslado ----
     [10.70, "c01", 0.4, 1.0, 1.10, 1.16, 0.5, 0.5, "fundido", "carretera"],
     [11.87, "c01", 5.6, 0.9, 1.15, 1.22, 0.5, 0.5, "corte", "Ramil al volante"],
@@ -72,7 +71,7 @@ L = [
     # ---- Ambiente y servicio ----
     [28.70, "c02", 6.6, 1.0, 1.05, 1.10, 0.5, 0.5, "corte", "el ambiente: invitados en el bufé"],
     [31.02, "c10", 109.4, 0.8, 1.05, 1.10, 0.5, 0.48, "corte", "POV: llega una invitada a la barra", E10],
-    [32.76, "c11", 109.8, 1.0, 1.12, 1.18, 0.45, 0.5, "corte", "atiende a los tres invitados: «que no falte nada»"],
+    [32.76, "c11", 109.8, 1.0, 1.45, 1.50, 0.45, 0.34, "corte", "atiende a los tres invitados: «que no falte nada»"],
     [34.50, "c13", 147.4, 0.8, 1.30, 1.35, 0.58, 0.72, "corte", "POV: sirve de la coctelera al vaso: «atendemos»", E10],
     [35.67, "c10", 44.2, 0.8, *POV, "corte", "POV: entrega el cóctel a la invitada de blanco", E10],
     [37.41, "c10", 49.0, 0.8, 1.05, 1.10, 0.5, 0.45, "corte", "POV: la invitada de blanco aprueba", E10],
@@ -87,7 +86,7 @@ L = [
     [49.64, "c12", 12.4, 0.8, *C12F, "corte", "agita frente al invitado"],
     [50.43, "c02", 39.6, 0.7, *C02F, "corte", "agita junto a la cara, mirando a cámara: «nos ponemos creativos»"],
     [52.40, "c12", 15.5, 0.5, *C12F, "golpe", "lanzamiento alto de coctelera (drop)"],
-    [53.98, "c11", 146.0, 0.8, 1.12, 1.18, 0.40, 0.5, "corte", "saluda y los invitados se ríen: «buena energía»"],
+    [53.98, "c11", 146.0, 0.8, 1.45, 1.50, 0.46, 0.34, "corte", "saluda y los invitados se ríen: «buena energía»"],
     [55.16, "c02", 42.8, 0.6, *C02F, "golpe", "giro y lanzamiento por detrás de la cabeza"],
     [56.35, "c07", 123.23, 0.4, *POV, "corte", "POV: hace girar la coctelera ante dos invitados", E],
     [57.14, "c02", 46.9, 0.5, *C02F, "corte", "movimiento por la espalda: «ese toque diferente»"],
@@ -99,7 +98,7 @@ L = [
     [62.66, "c02", 51.0, 0.6, *C02F, "corte", "equilibrio sobre la mano: «habilidad»"],
     [63.85, "c12", 18.4, 0.6, *C12F, "golpe", "atrapa frente al invitado: «coordinación»"],
     [64.64, "c13", 23.6, 0.9, 1.30, 1.35, 0.64, 0.75, "corte", "POV: mide en el jigger: «técnica»", E10],
-    [65.43, "c11", 150.4, 0.8, 1.12, 1.18, 0.40, 0.5, "corte", "gira la botella, los invitados se ríen: «entretenimiento»"],
+    [65.43, "c11", 150.4, 0.8, 1.45, 1.50, 0.42, 0.34, "corte", "gira la botella, los invitados se ríen: «entretenimiento»"],
     [66.61, "c12", 20.0, 0.6, *C12F, "golpe", "lanza frente al invitado y sonríe: «parezcan sencillos»"],
     [68.59, "c11", 94.6, 1.0, 1.10, 1.16, 0.40, 0.5, "corte", "prepara concentrado: «práctica»"],
     [70.17, "c11", 184.4, 0.9, 1.10, 1.16, 0.45, 0.5, "corte", "trabaja en la barra: «dedicación»"],
@@ -108,13 +107,13 @@ L = [
     [72.53, "c07", 121.56, 0.3, *POV, "golpe", "POV: la lanza, vuela frente al edificio y la atrapa: «por aquí»",
      {"estab": 12, "rampa": [[121.56, 1.0], [121.70, 1.0], [121.78, 0.3], [121.99, 0.3], [122.04, 1.0], [122.12, 1.0],
                              [122.17, 0.6]]}],
-    [74.30, "c11", 158.0, 0.5, 1.0, 1.05, 0.38, 0.45, "golpe", "la botella en el aire: «por allá»"],
+    [74.30, "c11", 158.0, 0.5, 1.40, 1.44, 0.30, 0.35, "golpe", "la botella en el aire: «por allá»"],
     [76.08, "c13", 201.8, 1.0, 1.12, 1.18, 0.58, 0.5, "corte", "POV: sirve y entrega el cóctel a la invitada: «con estilo»", E10],
     [77.66, "c10", 175.4, 0.8, 1.05, 1.10, 0.5, 0.45, "corte", "POV: la invitada de flores sonríe con su cóctel"],
     [79.24, "c07", 119.27, 0.3, *POV, "golpe", "POV: lanzamiento ante los invitados, que se ríen: «sacar una sonrisa»",
      {"estab": 12, "rampa": [[119.27, 0.6], [119.33, 0.6], [119.38, 0.3], [119.74, 0.3], [119.79, 1.0], [119.86, 1.0],
                              [119.91, 0.4]]}],
-    [81.21, "c11", 131.2, 0.8, 1.12, 1.18, 0.45, 0.45, "corte", "los invitados brindan: «disfrutando del evento»"],
+    [81.21, "c11", 135.9, 0.8, 1.55, 1.62, 0.58, 0.45, "corte", "dos invitados brindan con la cerveza servida en servilleta: «disfrutando del evento»"],
     # ---- Quién soy (entra «Heroic Age»): Ramil con sus Ray-Ban, y se congela bajo su nombre ----
     [82.56, "c05", 12.52, 0.6, 1.45, 1.55, 0.58, 0.40, "fundido", "Ramil con sus Ray-Ban termina un vaso y mira a cámara (4K)"],
     [86.74, "f9", 0, 1, 1, 1, 0, 0, "destello", "congelado: Ramil mira a cámara (rótulo con el nombre)"],
@@ -141,15 +140,15 @@ L = [
     [118.32, "c10", 25.8, 0.8, 1.05, 1.10, 0.5, 0.5, "corte", "POV: llegan más invitados: «ni quiénes sean»"],
     [120.18, "c12", 38.0, 0.9, 1.25, 1.30, 0.30, 0.42, "corte", "entrega a la invitada de granate: «dedicación»"],
     [122.03, "c13", 85.1, 0.35, 1.10, 1.16, 0.45, 0.42, "corte", "POV: invitado con barba sonríe a cámara: «profesionalidad»"],
-    [123.43, "c11", 163.6, 0.8, 1.08, 1.14, 0.30, 0.5, "corte", "entrega una bebida y los invitados la disfrutan: «una experiencia»"],
+    [123.43, "c11", 163.6, 0.8, 1.45, 1.50, 0.38, 0.34, "corte", "entrega una bebida y los invitados la disfrutan: «una experiencia»"],
     [125.75, "c10", 167.9, 0.6, 1.05, 1.10, 0.5, 0.5, "corte", "POV: entrega el cóctel con menta: «no se trata solamente»", E10],
     [127.61, "c02", 0.0, 0.9, 1.08, 1.14, 0.38, 0.44, "corte", "la estación con invitados: «de servir una bebida»"],
-    [129.46, "c11", 123.0, 0.8, 1.10, 1.16, 0.40, 0.45, "corte", "Ramil brinda con los invitados: «crear momentos»"],
+    [129.46, "c11", 123.0, 0.8, 1.45, 1.50, 0.40, 0.34, "corte", "Ramil brinda con los invitados: «crear momentos»"],
     [131.32, "c13", 187.9, 0.8, 1.05, 1.10, 0.42, 0.45, "corte", "POV: brinda con la invitada de blanco: «transmitir emociones»", E10],
     [132.71, "c07", 130.9, 0.7, 1.0, 1.05, 0.5, 0.45, "corte", "POV: dos invitados sonríen: «una buena impresión»", E10],
-    [134.11, "c11", 56.6, 0.8, 1.05, 1.10, 0.5, 0.5, "fundido", "las mesas: «después de que termine»"],
+    [134.11, "c11", 56.6, 0.8, 1.28, 1.33, 0.42, 0.40, "fundido", "las mesas: «después de que termine»"],
     # ---- Cierre de marca sobre una toma real desenfocada y oscurecida ----
-    [136.89, "c11", 86.0, 0.35, 1.05, 1.08, 0.5, 0.5, "fundido", "fondo del cierre"],
+    [136.89, "c11", 86.0, 0.35, 1.18, 1.22, 0.45, 0.42, "fundido", "fondo del cierre"],
 ]
 
 # ---- Tramos que no deben salir (segundos del clip) ----

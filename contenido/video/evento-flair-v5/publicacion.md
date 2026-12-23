@@ -11,9 +11,12 @@
 - **Diferencia con la v4:**
   - Casi la mitad del video se ve desde las gafas de Ramil o con Ramil llevándolas puestas.
   - Siete lanzamientos desde sus ojos, estabilizados, con cámara lenta mientras la coctelera está en el aire y velocidad real en la atrapada.
+  - El flair desde fuera va con un encuadre más cerrado en Ramil.
+  - Dos invitados brindan con la cerveza servida en servilleta, sujetándola con elegancia, como la sirve Ramil.
   - «Un lanzamiento por aquí» se ve desde sus gafas y «por allá», desde fuera de la barra.
   - La presentación termina en un fotograma congelado de Ramil mirando a cámara, con su nombre.
   - Se quitaron tres cosas que se colaban en la v4: una botella de refresco con etiqueta, un vaso con el logo de otra empresa bajo el rótulo del nombre y una moto con marca detrás de la barra.
+  - Fuera de cuadro también: una botella de agua vacía y una funda plástica junto a las mesas, las repisas de abajo de la barra con vasos usados y una nevera.
 
 ## Al publicar
 

@@ -6,6 +6,10 @@ Después de la v4, Ramil pidió:
 
 > «Siento que tienes demasiado contenido para darme tan poco. Busca las mejores tomas cuando tengo puesta la Ray-Ban, bro, haz algo extraordinario.»
 
+Y durante la edición añadió:
+
+> «Trata de que no se vean botellas vacías, que eso se ve falta de organización. Hay unas tomas donde los invitados están agarrando las cervezas de una manera elegante, que es como yo lo hago: muestra eso. Y que se destaque bien el flair y se vea pro.»
+
 La v5 se cuenta, sobre todo, desde sus gafas con cámara (Ray-Ban Meta). Las tomas que grabó él mismo con las gafas puestas son c03, c04, c06, c07, c10 y c13. Siguen en vigor todas las reglas de la v4:
 
 - el evento es el protagonista;
@@ -19,11 +23,14 @@ La v5 se cuenta, sobre todo, desde sus gafas con cámara (Ray-Ban Meta). Las tom
 
 | | v4 | v5 |
 |---|---|---|
-| Desde las gafas de Ramil | 26 planos y 47 s (32 %), casi todos de atención y ambiente | **36 planos y 56 s (39 %).** Con las tomas del iPhone en las que lleva las gafas y el congelado: **68 s (47 %)** |
-| Flair desde dentro de la barra | Un lanzamiento | **Ocho lanzamientos vistos desde sus ojos, en siete planos.** En el aire, cámara lenta (0,28–0,4×); en las atrapadas con rampa, velocidad real con los fotogramas originales; después, la reacción de los invitados |
+| Desde las gafas de Ramil | 26 planos y 47 s (32 %), casi todos de atención y ambiente | **36 planos y 55,5 s (38 %).** Con las tomas del iPhone en las que lleva las gafas y el congelado: **67,5 s (46 %)** |
+| Flair desde dentro de la barra | Un lanzamiento | **Siete lanzamientos vistos desde sus ojos.** En el aire, cámara lenta (0,18–0,4×); en las atrapadas con rampa, velocidad real con los fotogramas originales; después, la reacción de los invitados |
 | Estabilización | Ninguna | Las tomas de las gafas se estabilizan con `estabilizar.py`. Es flujo óptico, con la trayectoria suavizada y un encuadre que nunca deja bordes negros |
 | «Un lanzamiento por aquí… por allá» | Dos tomas desde fuera | **«Por aquí», desde las gafas; «por allá», desde fuera de la barra** |
-| Gancho | Un lanzamiento desde fuera | Dos lanzamientos seguidos desde las gafas: el primero gira entre los árboles y el segundo se eleva contra el cielo |
+| Gancho | Un lanzamiento desde fuera | La coctelera sube contra el cielo, vista desde las gafas, en cámara muy lenta (0,18×) y vuelve a su mano a velocidad real. Enseguida, el lanzamiento alto de día desde fuera |
+| Flair desde fuera | Encuadre abierto en el trípode | Encuadre más cerrado en Ramil: el flair llena la pantalla y quedan fuera la nevera y las botellas de la barra |
+| Cerveza con servilleta | No se veía | Dos invitados brindan con la cerveza servida en servilleta, sujetándola con elegancia como la sirve Ramil, en «disfrutando del evento». Los demás planos junto a la barra se cerraron para que se vea la cerveza en la mano |
+| Botellas vacías y desorden | Se colaban | Fuera de cuadro: una botella de agua vacía y una funda plástica junto a las mesas, las repisas de abajo de la barra con vasos usados y, en el gancho, una nevera |
 | Presentación | Ramil muestra su cóctel bajo el rótulo. Se veía el logo de otra empresa en el vaso | Ramil termina un vaso, levanta la vista y **la imagen se congela mirando a cámara** con el rótulo «RAMIL NÚÑEZ» |
 | Tomas del iPhone | Plano abierto: se colaban una botella de Coca-Cola, una nevera y una moto con marca detrás de la barra | Primeros planos 4K de Ramil con sus gafas, encuadrados para dejar fuera la botella, la nevera y la moto |
 | Planos | 73 | 81 |
@@ -32,13 +39,13 @@ La v5 se cuenta, sobre todo, desde sus gafas con cámara (Ray-Ban Meta). Las tom
 
 | Etapa | Tiempo | Qué se ve |
 |---|---|---|
-| Gancho | 0–10,7 | Desde negro, dos lanzamientos de coctelera desde las gafas (cámara lenta en el aire, atrapada a velocidad real). El flair desde fuera, un invitado que sonríe a Ramil, el cóctel en alto y las mesas |
+| Gancho | 0–10,7 | Desde negro, la coctelera sube contra el cielo desde las gafas (cámara muy lenta) y vuelve a su mano a velocidad real. El lanzamiento alto de día desde fuera, un invitado que sonríe a Ramil, el cóctel en alto y las mesas |
 | Traslado | 10,7–17,7 | La carretera, Ramil al volante, la menta con pinza en «cuidando cada detalle», el lugar y Ramil montando su estación |
 | Llegada | 17,7–28,7 | Ramil con sus gafas en su estación (iPhone 4K) en «organizamos nuestra estación», las cervezas al hielo y la barra en orden desde las gafas. Después, los invitados que aún no lo saben y un vertido lento en «la experiencia ya comenzó» |
 | Ambiente y atención | 28,7–48,4 | Casi todo desde las gafas: la invitada que llega a la barra, servir, entregar, el brindis, la aprobación de la invitada, las rodajas de limón, la menta y un invitado bailando |
 | Flair | 48,4–59,5 | Entra «Volatile Reaction» y su drop cae en el lanzamiento alto de «un poquito de espectáculo». Se alternan el flair desde fuera y dos lanzamientos desde las gafas |
 | «El flair es una disciplina» | 59,5–72,5 | Cada palabra con su imagen: lanzar, el equilibrio, atrapar, el jigger desde las gafas, la botella girando y Ramil trabajando en «práctica», «dedicación» y «horas de trabajo» |
-| «Un lanzamiento por aquí…» | 72,5–82,6 | «Por aquí»: la coctelera vuela y vuelve a su mano, vista desde las gafas. «Por allá»: la botella en el aire, desde fuera. Una entrega con estilo, el lanzamiento entre los árboles con los invitados riendo y el brindis |
+| «Un lanzamiento por aquí…» | 72,5–82,6 | «Por aquí»: la coctelera vuela y vuelve a su mano, vista desde las gafas. «Por allá»: la botella en el aire, desde fuera. Una entrega con estilo, el lanzamiento entre los árboles con los invitados riendo y dos invitados que brindan con la cerveza servida en servilleta |
 | Presentación | 82,6–90,5 | Entra «Heroic Age». Ramil con sus gafas (iPhone 4K) termina un vaso, levanta la vista y se congela mirando a cámara bajo el rótulo |
 | Retrospectiva | 90,5–100,7 | Lo único que no es de este evento: foto de 2023, foto de 2024, flair de noche, foto de 2026 y un vertido largo en otra barra |
 | De vuelta al evento | 100,7–108,1 | «Experimentar», «aprender cosas nuevas», la guarnición de lima de cerca en «cuidar cada presentación» (4K) y un invitado animado en «sorprender» |
@@ -49,7 +56,7 @@ La v5 se cuenta, sobre todo, desde sus gafas con cámara (Ray-Ban Meta). Las tom
 
 Cada lanzamiento se cronometró fotograma a fotograma: lanzamiento, vuelo, atrapada y reacción.
 
-- Mientras la coctelera está en el aire, la velocidad baja a 0,28–0,33×.
+- Mientras la coctelera está en el aire, la velocidad baja a 0,28–0,33× (0,18× en el gancho).
 - En la atrapada vuelve a 1× y se usan los fotogramas originales, sin interpolar. Así el golpe se siente y no hay imágenes fantasma en la mano.
 - Después baja a 0,4–0,6× para ver la reacción de los invitados.
 
@@ -81,8 +88,8 @@ Las claves de cada rampa están en `cortes.py`; `planos.py` las aplica.
 | c05 | IMG_4348.MOV | iPhone 4K, Ramil con sus gafas: su estación, la guarnición y el congelado de la presentación |
 | c06 | FWA_4DCDEACD…mov | Gafas: un invitado sentado antes de empezar y los invitados alrededor de la barra |
 | c07 | FWA_A50A070C…mov | Gafas: cinco lanzamientos, invitados riendo, un invitado bailando, las mesas |
-| c10 | FWA_10363250…mov | Gafas: dos lanzamientos del gancho y una atrapada contra el cielo, la barra en orden, entregas, brindis, invitados llegando |
-| c11 | FWA_529E1EC6…mov | Desde fuera de la barra: el lugar, invitados, Ramil atendiendo y brindando, la botella en el aire |
+| c10 | FWA_10363250…mov | Gafas: el lanzamiento del gancho y una atrapada contra el cielo, la barra en orden, entregas, brindis, invitados llegando |
+| c11 | FWA_529E1EC6…mov | Desde fuera de la barra: el lugar, invitados, Ramil atendiendo y brindando, la botella en el aire, el brindis con la cerveza en servilleta |
 | c12 | FWA_823E3723…mov | Trípode: lanzamientos frente al invitado, el cóctel en alto, Ramil trabajando |
 | c13 | FWA_A246538E…mov | Gafas: la menta con pinza, el jigger, servir, el bufé, brindis |
 | c08, c09, f2, f4, f5 | 20260915_192643_1.mp4, Snapchat-1919426867.mp4, 20260621_230416.jpg, IMG-20230718-WA0025.jpg, Picsart_24-11-05_11-28-23-210.jpg | **Solo la retrospectiva** |
