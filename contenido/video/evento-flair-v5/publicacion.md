@@ -11,6 +11,7 @@
 - **Diferencia con la v4:**
   - Casi la mitad del video se ve desde las gafas de Ramil o con Ramil llevándolas puestas.
   - Siete lanzamientos desde sus ojos, estabilizados, con cámara lenta mientras la coctelera está en el aire y velocidad real en la atrapada.
+  - La cámara lenta se revisó fotograma a fotograma: ni la mano ni los invitados del fondo salen deformados.
   - El flair desde fuera va con un encuadre más cerrado en Ramil.
   - Dos invitados brindan con la cerveza servida en servilleta, sujetándola con elegancia, como la sirve Ramil.
   - «Un lanzamiento por aquí» se ve desde sus gafas y «por allá», desde fuera de la barra.
