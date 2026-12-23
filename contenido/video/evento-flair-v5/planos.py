@@ -128,7 +128,7 @@ for i, p in enumerate(P):
             vf.append(ESCALA)
         if vel < 0.999:
             f2 = Fraction(FPS) / Fraction(vel).limit_denominator(100)
-            vf.append(f"minterpolate=fps={f2.numerator}/{f2.denominator}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1")
+            vf.append(f"minterpolate=fps={f2.numerator}/{f2.denominator}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1:search_param=128")
             vf.append(f"setpts=PTS*{float(1 / vel):.6f}")
             if w <= 1080:
                 vf.append(ESCALA)
@@ -156,7 +156,7 @@ for i, p in enumerate(P):
             idx = np.where(vloc >= 0.9, np.round((taus - ent) * FPS).astype(int) * paso, idx)
             idx = np.maximum.accumulate(idx)
             hi = subprocess.Popen(["ffmpeg", "-v", "error", "-i", str(base), "-vf",
-                                   f"minterpolate=fps={fhi}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1",
+                                   f"minterpolate=fps={fhi}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1:search_param=128",
                                    "-f", "rawvideo", "-pix_fmt", "bgr24", "-"], stdout=subprocess.PIPE)
             enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24",
                                     "-s", "1080x1920", "-r", str(FPS), "-i", "-", "-vf", f"lut3d={lut}",
@@ -177,7 +177,7 @@ for i, p in enumerate(P):
             enc.wait()
         elif vel < 0.999:
             f2 = Fraction(FPS) / Fraction(vel).limit_denominator(100)
-            codificar(base, [f"minterpolate=fps={f2.numerator}/{f2.denominator}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1",
+            codificar(base, [f"minterpolate=fps={f2.numerator}/{f2.denominator}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1:search_param=128",
                              f"setpts=PTS*{float(1 / vel):.6f}", f"fps={FPS}", f"lut3d={lut}"], n, out)
         else:
             codificar(base, [f"fps={FPS}", f"lut3d={lut}"], n, out)

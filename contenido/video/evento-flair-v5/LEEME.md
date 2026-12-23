@@ -62,6 +62,8 @@ Cada lanzamiento se cronometró fotograma a fotograma: lanzamiento, vuelo, atrap
 
 Las claves de cada rampa están en `cortes.py`; `planos.py` las aplica.
 
+La interpolación busca el movimiento en un radio de 128 píxeles (`search_param=128` en `minterpolate`). Con el radio por defecto (32), en los lanzamientos desde las gafas los invitados y las mesas del fondo salían deformados, porque la cabeza sigue a la coctelera y la imagen se desplaza mucho entre fotogramas.
+
 ## Comprobaciones automáticas (`cortes.py`)
 
 `cortes.py` no escribe nada si alguna falla:
