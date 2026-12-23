@@ -106,8 +106,8 @@ L = [
     [71.35, "c12", 52.0, 1.0, 1.25, 1.30, 0.33, 0.42, "corte", "Ramil trabaja en su barra bajo el árbol, con invitados esperando (trípode): «horas de trabajo»"],
     # ---- «Un lanzamiento por aquí, una botella en el aire por allá…» ----
     [72.53, "c07", 121.56, 0.3, *POV, "golpe", "POV: la lanza, vuela frente al edificio y la atrapa: «por aquí»",
-     {"estab": 12, "rampa": [[121.56, 1.0], [121.80, 1.0], [121.84, 0.28], [122.00, 0.28], [122.05, 1.0], [122.14, 1.0],
-                             [122.18, 0.6]]}],
+     {"estab": 12, "rampa": [[121.56, 1.0], [121.80, 1.0], [121.84, 0.28], [122.00, 0.28], [122.05, 1.0], [122.20, 1.0],
+                             [122.24, 0.6]]}],
     [74.30, "c11", 158.0, 0.5, 1.40, 1.44, 0.30, 0.35, "golpe", "la botella en el aire: «por allá»"],
     [76.08, "c13", 201.8, 1.0, 1.12, 1.18, 0.58, 0.5, "corte", "POV: sirve y entrega el cóctel a la invitada: «con estilo»", E10],
     [77.66, "c10", 175.4, 0.8, 1.05, 1.10, 0.5, 0.45, "corte", "POV: la invitada de flores sonríe con su cóctel"],
