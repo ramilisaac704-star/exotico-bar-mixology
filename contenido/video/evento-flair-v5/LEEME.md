@@ -56,13 +56,20 @@ La v5 se cuenta, sobre todo, desde sus gafas con cámara (Ray-Ban Meta). Las tom
 
 Cada lanzamiento se cronometró fotograma a fotograma: lanzamiento, vuelo, atrapada y reacción.
 
-- Mientras la coctelera está en el aire, la velocidad baja a 0,28–0,33× (0,18× en el gancho).
-- En la atrapada vuelve a 1× y se usan los fotogramas originales, sin interpolar. Así el golpe se siente y no hay imágenes fantasma en la mano.
+- Mientras la coctelera está en el aire, la velocidad baja a 0,28–0,4× (0,18× en el gancho).
+- Cuando la mano entra o sale del cuadro, al soltar y al atrapar, va a 1× con los fotogramas originales, sin interpolar. Así el golpe se siente y no hay imágenes fantasma en la mano.
 - Después baja a 0,4–0,6× para ver la reacción de los invitados.
 
 Las claves de cada rampa están en `cortes.py`; `planos.py` las aplica.
 
 La interpolación busca el movimiento en un radio de 128 píxeles (`search_param=128` en `minterpolate`). Con el radio por defecto (32), en los lanzamientos desde las gafas los invitados y las mesas del fondo salían deformados, porque la cabeza sigue a la coctelera y la imagen se desplaza mucho entre fotogramas.
+
+Después se revisó fotograma a fotograma cada plano lento. Dos lanzamientos todavía fallaban:
+
+- en «por aquí», la mano que suelta la coctelera se deformaba durante cinco fotogramas;
+- ante dos invitados, la cara de uno se duplicaba mientras la coctelera bajaba a la mano.
+
+Ahora esos dos instantes van a velocidad real.
 
 ## Comprobaciones automáticas (`cortes.py`)
 
