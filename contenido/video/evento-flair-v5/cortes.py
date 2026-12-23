@@ -65,7 +65,7 @@ L = [
     # ---- Llegada ----
     [17.67, "c05", 7.8, 0.7, 1.45, 1.52, 0.58, 0.37, "corte", "se incorpora en su estación con sus Ray-Ban y abre las limas (4K): «organizamos nuestra estación»"],
     [20.00, "c03", 0.3, 0.6, 1.30, 1.36, 0.42, 0.45, "corte", "POV: las cervezas al hielo"],
-    [21.73, "c10", 20.0, 0.45, *POV, "corte", "POV: la barra en orden, con las limas listas: «todo en orden»", E10],
+    [21.73, "c10", 19.40, 0.40, 1.48, 1.54, 0.52, 0.80, "corte", "POV: la barra en orden, con las limas listas: «todo en orden»", E10],
     [23.48, "c06", 2.4, 0.8, 1.10, 1.15, 0.62, 0.45, "corte", "POV: un invitado sentado, aún sin saberlo", E10],
     [25.22, "c07", 109.6, 0.8, 1.05, 1.10, 0.5, 0.45, "corte", "POV: los invitados charlan en las mesas: «todavía no lo sepan»", E10],
     [26.38, "c10", 94.2, 0.6, 1.38, 1.43, 0.60, 0.72, "corte", "POV: vierte en el jigger (lento): «la experiencia ya comenzó»"],

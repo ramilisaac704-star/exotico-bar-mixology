@@ -20,7 +20,7 @@ La v5 se cuenta, sobre todo, desde sus gafas con cámara (Ray-Ban Meta). Las tom
 | | v4 | v5 |
 |---|---|---|
 | Desde las gafas de Ramil | 26 planos y 47 s (32 %), casi todos de atención y ambiente | **36 planos y 56 s (39 %).** Con las tomas del iPhone en las que lleva las gafas y el congelado: **68 s (47 %)** |
-| Flair desde dentro de la barra | Un lanzamiento | **Ocho lanzamientos vistos desde sus ojos, en siete planos.** En el aire, cámara lenta (0,28–0,4×); en la atrapada, velocidad real con los fotogramas originales; después, la reacción de los invitados |
+| Flair desde dentro de la barra | Un lanzamiento | **Ocho lanzamientos vistos desde sus ojos, en siete planos.** En el aire, cámara lenta (0,28–0,4×); en las atrapadas con rampa, velocidad real con los fotogramas originales; después, la reacción de los invitados |
 | Estabilización | Ninguna | Las tomas de las gafas se estabilizan con `estabilizar.py`. Es flujo óptico, con la trayectoria suavizada y un encuadre que nunca deja bordes negros |
 | «Un lanzamiento por aquí… por allá» | Dos tomas desde fuera | **«Por aquí», desde las gafas; «por allá», desde fuera de la barra** |
 | Gancho | Un lanzamiento desde fuera | Dos lanzamientos seguidos desde las gafas: el primero gira entre los árboles y el segundo se eleva contra el cielo |
@@ -79,9 +79,9 @@ Las claves de cada rampa están en `cortes.py`; `planos.py` las aplica.
 | c02 | FWA_C0D2355D…mov | Desde fuera de la barra: el flair de día, el bufé, la estación |
 | c03 | FWA_5851180F…mov | Gafas: las cervezas al hielo |
 | c05 | IMG_4348.MOV | iPhone 4K, Ramil con sus gafas: su estación, la guarnición y el congelado de la presentación |
-| c06 | FWA_4DCDEACD…mov | Gafas: la barra en orden y los invitados alrededor |
+| c06 | FWA_4DCDEACD…mov | Gafas: un invitado sentado antes de empezar y los invitados alrededor de la barra |
 | c07 | FWA_A50A070C…mov | Gafas: cinco lanzamientos, invitados riendo, un invitado bailando, las mesas |
-| c10 | FWA_10363250…mov | Gafas: dos lanzamientos del gancho y una atrapada contra el cielo, entregas, brindis, invitados llegando |
+| c10 | FWA_10363250…mov | Gafas: dos lanzamientos del gancho y una atrapada contra el cielo, la barra en orden, entregas, brindis, invitados llegando |
 | c11 | FWA_529E1EC6…mov | Desde fuera de la barra: el lugar, invitados, Ramil atendiendo y brindando, la botella en el aire |
 | c12 | FWA_823E3723…mov | Trípode: lanzamientos frente al invitado, el cóctel en alto, Ramil trabajando |
 | c13 | FWA_A246538E…mov | Gafas: la menta con pinza, el jigger, servir, el bufé, brindis |
