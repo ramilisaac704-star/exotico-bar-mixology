@@ -166,4 +166,17 @@ python portada.py f9portada.mp4 0 fuentes/ sello.png portada.jpg
 
 ## Verificación del video final
 
-PENDIENTE
+| Prueba | Resultado |
+|---|---|
+| Formato | H.264 1080 × 1920, 30 fps, 4380 fotogramas, 146,0 s; AAC 48 kHz estéreo; 82,5 MB (4,5 Mb/s) |
+| Sonoridad | −14,1 LUFS integrados, LRA 2,9 LU, pico real −1,3 dBFS |
+| Tramos en negro | Ninguno |
+| Calidad frente al master | SSIM 0,963 |
+| Voz | Transcrita de nuevo sobre el video final: 398 de 398 palabras, coincidencia del 98,5 %. Las diferencias son de ortografía del reconocedor («flare», «en friar», «termina»). Sin cortes ni cambios de velocidad |
+| Repeticiones | `cortes.py`: 81 momentos distintos, sin solapes en un mismo clip ni el mismo instante desde dos clips. En la hoja de contacto del video montado no se ve ninguna toma repetida |
+| Compañero de equipo | No aparece en ningún plano. El invitado de camiseta azul con mangas blancas junto al bufé (105,3 s) es otra persona: el compañero es calvo y lleva polo blanco con una franja |
+| Material antiguo | Solo entre 90,5 y 100,7 s (9,7 s) |
+| Cámara lenta | Los 23 planos lentos grabados a mano se revisaron fotograma a fotograma. Después de ampliar la búsqueda de movimiento, dos lanzamientos todavía deformaban la mano o una cara: esos instantes pasaron a velocidad real. Queda una mancha leve en la base de la coctelera durante dos fotogramas, al soltarla ante dos invitados (56,4 s), que no se aprecia a velocidad normal |
+| Revisión visual | Hoja de contacto del video montado completo y de cada plano cambiado. Sin botellas vacías tiradas, neveras, etiquetas legibles ni desorden: en la barra solo se ven botellas en uso. La botella transparente que vuela en «por allá» (74,1 s) es la de flair y no lleva líquido. Subtítulos, rótulo y cierre legibles y dentro de las zonas seguras |
+
+Fuentes: Cinzel, Cormorant Garamond y Outfit (Google Fonts, OFL). Música: «Rollin at 5», «Volatile Reaction» y «Heroic Age», de Kevin MacLeod (incompetech.com), CC BY 4.0.
