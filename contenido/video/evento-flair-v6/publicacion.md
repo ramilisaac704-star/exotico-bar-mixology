@@ -11,9 +11,9 @@
 - **Diferencia con la v5:**
   - Todo va a velocidad real, con los fotogramas originales: sin estabilización ni cámara lenta, que eran las que hacían que la imagen se viera «gelatinosa».
   - Desde las gafas solo salen tramos con la cabeza quieta. Los lanzamientos desde las gafas ya no se usan.
-  - El flair se ve desde fuera de la barra, con trucos completos de principio a fin: diez planos, 24,8 s.
-  - 55 planos, cada uno con un momento distinto. Ningún clip se usa más de nueve veces (en la v5, uno se usaba 17).
-  - La botella de Jack Daniel's de la barra y los teléfonos de los invitados quedan fuera de cuadro.
+  - El flair se ve desde fuera de la barra, con trucos completos de principio a fin: diez planos, 26,8 s.
+  - 49 planos, cada uno con un momento distinto. Ningún clip se usa más de ocho veces (en la v5, uno se usaba 17). Cuando una escena necesita tiempo, va en una sola toma larga.
+  - La botella de Jack Daniel's de la barra queda fuera de cuadro en las tomas desde las gafas. Se quitaron las tomas con teléfonos, salvo una: en el truco de la botella (1:14), un invitado mira su teléfono al fondo durante 2 s.
   - Se mantiene la cerveza servida en servilleta, ahora también de cerca, en la mano de un invitado.
 
 ## Al publicar
@@ -27,8 +27,9 @@
   - la invitada de la camiseta blanca con la luna y falda de flores;
   - la invitada del kimono azul;
   - la invitada de blusa granate;
-  - el invitado sentado de negro.
-- **Niños:** el encuadre deja fuera al niño invitado. Conviene revisarlo igualmente al ver el video.
+  - el invitado sentado de negro;
+  - una mesa de invitados jóvenes que sale al pasar (1:59).
+- **Niños:** en cuatro planos del flair de día (0:44–1:06), un niño invitado mira el espectáculo desde el borde derecho del cuadro. Conviene tener el permiso de sus padres o, si lo prefieres, cerrar el encuadre en esas tomas (la imagen quedaría algo menos nítida).
 - **Compañero de equipo:** no sale en ningún plano.
 
 ## Caption

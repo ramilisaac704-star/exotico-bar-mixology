@@ -51,8 +51,8 @@ C02F = (1.30, 1.33, 0.27, 0.44)      # flair de día: Ramil entero (fuera el ni�
 
 L = [
     # ---- Gancho: «Hay eventos a los que simplemente te invitan… Hoy nos toca uno de esos.» ----
-    [0.00, "c12", 85.60, 1, *C12B, "negro", "el cóctel en alto ante los invitados: «Hay eventos…»"],
-    [2.58, "c04", 0.50, 1, 1.35, 1.39, 0.71, 0.37, "corte", "POV: invitados frente a su barra mientras sirve: «confían en ti»"],
+    [0.00, "c12", 89.00, 1, *C12B, "negro", "el cóctel en alto ante los invitados: «Hay eventos…»"],
+    [4.32, "c10", 30.00, 1, 1.30, 1.34, 0.64, 0.385, "corte", "POV: alcanza una botella con las mesas de invitados delante: «confían en ti»"],
     [5.48, "c06", 24.00, 1, 1.08, 1.12, 0.50, 0.42, "corte", "POV: invitados sentados y otros llegando: «experiencia exclusiva»"],
     [8.38, "c11", 16.55, 1, 1.05, 1.09, 0.50, 0.45, "corte", "las mesas de invitados bajo el árbol: «uno de esos»"],
     # ---- Traslado ----
@@ -61,14 +61,13 @@ L = [
     # ---- Llegada ----
     [17.67, "c05", 8.20, 1, 1.45, 1.50, 0.58, 0.37, "corte", "4K: abre las limas en su estación, con sus Ray-Ban: «organizamos nuestra estación»"],
     [20.57, "c03", 0.50, 1, 1.30, 1.34, 0.42, 0.45, "corte", "POV: las cervezas al hielo"],
-    [22.31, "c10", 17.90, 1, 1.40, 1.45, 0.52, 0.72, "corte", "POV: la barra en orden: «todo en orden»"],
-    [24.06, "c06", 0.50, 1, 1.10, 1.14, 0.55, 0.45, "corte", "POV: un invitado sentado mientras sirve: «todavía no lo sepan»"],
-    [26.38, "c13", 20.50, 1, 1.40, 1.44, 0.74, 0.72, "corte", "POV: mide en el jigger: «ya comenzó»"],
+    [22.90, "c10", 17.90, 1, 1.40, 1.45, 0.52, 0.72, "corte", "POV: la barra en orden: «todo en orden»"],
+    [24.64, "c13", 20.14, 1, 1.40, 1.44, 0.675, 0.72, "corte", "POV: llena el jigger y lo vierte en la coctelera: «aunque los invitados todavía no lo sepan, la experiencia ya comenzó»"],
     # ---- Ambiente y servicio ----
-    [28.70, "c02", 8.50, 1, 1.05, 1.09, 0.50, 0.50, "corte", "el bufé con los invitados: «toma vida el ambiente»"],
+    [28.70, "c02", 8.50, 1, 1.40, 1.44, 0.50, 0.37, "corte", "el bufé con los invitados: «toma vida el ambiente»"],
     [31.02, "c10", 26.00, 1, 1.05, 1.09, 0.50, 0.45, "corte", "POV: llegan los invitados bajo el árbol y los saluda: «Llegan los invitados»"],
     [33.34, "c12", 35.30, 1, 1.45, 1.49, 0.38, 0.47, "corte", "prepara y entrega la bebida a la invitada de granate: «que no falte nada… entregamos bebidas»"],
-    [37.99, "c10", 110.30, 1, 1.05, 1.09, 0.50, 0.45, "corte", "POV: llega la invitada de azul, sonriendo: «bien recibida»"],
+    [37.99, "c10", 110.30, 1, 1.28, 1.32, 0.50, 0.38, "corte", "POV: llega la invitada de azul, sonriendo: «bien recibida»"],
     [39.73, "c07", 149.00, 1, 1.15, 1.20, 0.60, 0.62, "corte", "POV: vaso con rodajas de limón: «los pequeños detalles»"],
     [42.05, "c10", 34.90, 1, 1.45, 1.49, 0.75, 0.70, "corte", "POV: la menta en el cóctel: «gran experiencia»"],
     [44.37, "c02", 39.20, 1, 1.25, 1.29, 0.27, 0.44, "corte", "agita junto a la cara mirando a cámara: «vamos a hablar claro»"],
@@ -78,8 +77,7 @@ L = [
     [52.40, "c02", 44.70, 1, *C02F, "golpe", "lanzamiento alto y atrapada: «espectáculo»"],
     [54.37, "c11", 145.80, 1, 1.15, 1.19, 0.36, 0.40, "corte", "saluda y los invitados se ríen: «buena energía»"],
     [56.35, "c02", 47.25, 1, *C02F, "corte", "la pasa por la espalda, gira y la voltea: «flair bartending»"],
-    [59.51, "c12", 19.30, 1, *C12F, "golpe", "lanzamiento alto con giro y atrapada: «una disciplina»"],
-    [62.66, "c13", 36.00, 1, 1.35, 1.39, 0.66, 0.70, "corte", "POV: trabaja la coctelera: «coordinación, técnica»"],
+    [59.51, "c12", 19.30, 1, *C12F, "golpe", "lanzamiento alto con giro y atrapada, y sigue en su estación: «una disciplina… coordinación, técnica»"],
     [64.64, "c02", 50.96, 1, *C02F, "golpe", "volteos y lanzamiento: «entretenimiento»"],
     [66.61, "c11", 150.00, 1, 1.12, 1.16, 0.33, 0.42, "corte", "muestra la botella a los invitados: «parezcan sencillos»"],
     [69.37, "c07", 79.00, 1, 1.30, 1.34, 0.68, 0.70, "corte", "POV: sirve con el jigger: «práctica, dedicación… horas de trabajo»"],
@@ -99,22 +97,18 @@ L = [
     [96.49, "f2", 0, 1, 1, 1, 0, 0, "corte", "foto 2026"],
     [98.35, "c08", 6.2, 1, 1.25, 1.30, 0.5, 0.42, "corte", "vertido largo en otra barra (2026)"],
     # ---- De vuelta al evento: «Me gusta experimentar…» ----
-    [100.67, "c13", 30.40, 1, 1.30, 1.36, 0.70, 0.75, "fundido", "POV: vierte el jugo: «Me gusta experimentar… cuidar cada presentación»"],
-    [104.85, "c07", 68.30, 1, 1.38, 1.42, 0.77, 0.74, "corte", "POV: vierte en la estación ordenada: «sorprender a las personas»"],
+    [100.67, "c12", 63.00, 1, 1.22, 1.26, 0.30, 0.41, "fundido", "prepara un cóctel en su estación y el invitado de lila se ríe: «Me gusta experimentar… sorprender a las personas»"],
     # ---- «Porque cada evento…»: el tema completo ----
     [108.10, "c04", 40.70, 1, 1.05, 1.09, 0.50, 0.45, "destello", "POV: las mesas llenas de invitados: «Porque cada evento»"],
     [110.89, "c02", 0.00, 1, 1.10, 1.14, 0.36, 0.45, "corte", "Ramil prepara mientras llegan invitados: «dar lo mejor de mí»"],
     [112.74, "c07", 155.00, 1, 1.52, 1.55, 0.57, 0.33, "corte", "POV: un invitado con la cerveza en servilleta mientras adorna el cóctel: «seguir creciendo»"],
     [114.14, "c10", 15.00, 1, 1.45, 1.48, 0.655, 0.45, "corte", "POV: sirve el cóctel ante las mesas llenas: «lo que tanto me apasiona»"],
     [116.46, "c02", 6.08, 1, 1.05, 1.09, 0.50, 0.45, "corte", "de su barra al bufé lleno de invitados: «no importa el tamaño del evento»"],
-    [118.32, "c11", 112.00, 1, 1.10, 1.14, 0.34, 0.42, "corte", "atiende a los invitados de negro: «Cada cliente merece dedicación»"],
-    [121.57, "c13", 38.60, 1, 1.35, 1.39, 0.66, 0.70, "corte", "POV: trabaja en la estación: «profesionalidad»"],
-    [123.89, "c10", 137.00, 1, 1.30, 1.34, 0.45, 0.40, "corte", "POV: la invitada de azul sonríe en la barra: «una experiencia que valga la pena recordar»"],
-    [125.28, "c12", 73.40, 1, *C12B, "corte", "levanta el cóctel y se lo entrega a los invitados: «no se trata solamente de servir una bebida»"],
-    [129.93, "c11", 125.50, 1, 1.10, 1.14, 0.36, 0.42, "corte", "Ramil brinda con los invitados: «crear momentos»"],
+    [118.32, "c10", 137.00, 1, 1.30, 1.34, 0.45, 0.40, "corte", "POV: la invitada de azul sonríe en la barra: «ni quiénes sean los invitados»"],
+    [120.17, "c11", 116.25, 1, 1.10, 1.18, 0.36, 0.42, "corte", "una sola toma: atiende a los invitados de negro, prueban y brinda con ellos: «Cada cliente merece dedicación… crear momentos»"],
     [132.25, "c10", 54.70, 1, 1.05, 1.09, 0.50, 0.45, "corte", "POV: la invitada de blanco se ríe con su cóctel: «transmitir emociones»"],
     # ---- Cierre de marca: la última toma se ve y luego se desenfoca y oscurece bajo el sello ----
-    [134.11, "c11", 85.50, 1, 1.05, 1.09, 0.50, 0.45, "fundido", "las mesas bajo el árbol: «una buena impresión» (fondo del cierre)"],
+    [134.11, "c11", 70.53, 1, 1.28, 1.32, 0.30, 0.45, "fundido", "Ramil en su barra sonríe a cámara: «una buena impresión» (fondo del cierre)"],
 ]
 FIN_MARCA = 136.892                         # s del video en que empieza el cierre (como en la v4 y la v5)
 

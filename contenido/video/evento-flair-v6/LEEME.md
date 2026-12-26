@@ -23,26 +23,27 @@ La v6 se rehízo desde la lista de planos. Siguen en vigor todas las reglas de a
 |---|---|---|
 | Efecto «gelatina» | Las tomas de las gafas se estabilizaban por flujo óptico y los lanzamientos iban en cámara lenta interpolada. Las dos cosas deformaban la imagen | **Todo a velocidad real, con los fotogramas originales.** Sin estabilización y sin interpolación. `planos.py` se niega a cualquier otra velocidad |
 | Tomas desde las gafas | Incluían giros bruscos de cabeza | Solo tramos con la cabeza quieta. El movimiento se midió fotograma a fotograma en cada clip y se revisó cada plano elegido. Ninguno pasa de un paneo suave |
-| Lanzamientos desde las gafas | Siete, en cámara lenta | **Ninguno.** Al lanzar, la cabeza gira de golpe (50–68 píxeles por fotograma) y no hay forma de mostrarlo limpio sin estabilizar |
-| Flair | Troceado en fragmentos lentos | **Diez planos del flair visto desde fuera de la barra (24,8 s), con siete trucos completos**, de la preparación a la atrapada. Salen de tres cámaras: la cámara fija (c12), el flair de día (c02) y la botella ante los invitados (c11). Cada truco dura lo que duró de verdad |
-| Uso de cada clip | c11 salía 17 veces, c10 12, c07 11 y c13 10 | Ningún clip pasa de 9 usos: c11 9; c02, c10 y c12 7; c07 6; c13 5. Cada uso es una acción distinta |
-| Invitados repetidos | Cuatro invitados salían una y otra vez | Los invitados que salen de cerca lo hacen en dos planos como mucho. La excepción es el grupo de negro, el que más cerca estuvo de la barra: es el público del flair con la botella, brinda dos veces y Ramil lo atiende. Se cambió una segunda escena de la cámara fija que repetía a los mismos dos invitados de otra toma |
-| Etiquetas y teléfonos | — | La botella de Jack Daniel's de la barra queda fuera de cuadro en todas las tomas desde las gafas. Lo mismo los teléfonos de los invitados |
-| Planos | 81 | **55** (2,65 s de media): menos tomas y más largas |
+| Lanzamientos desde las gafas | Siete, en cámara lenta | **Ninguno.** Al lanzar, la cabeza gira de golpe: más de 50 píxeles por fotograma, frente a 4–12 en los planos elegidos. No hay forma de mostrarlo limpio sin estabilizar |
+| Flair | Troceado en fragmentos lentos | **Diez planos del flair visto desde fuera de la barra (26,8 s), con siete trucos completos**, de la preparación a la atrapada. Salen de tres cámaras: la cámara fija (c12), el flair de día (c02) y la botella ante los invitados (c11). Cada truco dura lo que duró de verdad |
+| Uso de cada clip | c11 salía 17 veces, c10 12, c07 11 y c13 10 | Ningún clip pasa de 8 usos: c10 y c11 8; c02 y c12 7; c07 5; c13 2. Cada uso es una acción distinta |
+| Invitados repetidos | Cuatro invitados salían una y otra vez | Los invitados que salen de cerca lo hacen en dos planos como mucho. La excepción es el grupo de la barra (los dos de negro y el de la camisa lila), el que más cerca estuvo: es el público del flair con la botella, brinda con la cerveza en servilleta y Ramil lo atiende en una toma larga. El de la camisa lila sale además con Ramil en dos tomas de la cámara fija |
+| Tomas parecidas | Se repetían momentos y encuadres | Cada escena sale una vez. Si una escena necesita tiempo, va en una sola toma larga en lugar de dos trozos parecidos |
+| Etiquetas y teléfonos | — | La botella de Jack Daniel's de la barra queda fuera de cuadro en todas las tomas desde las gafas. Se quitaron o reencuadraron las tomas con teléfonos. Queda uno: en el truco de la botella (1:14), un invitado mira su teléfono al fondo durante 2 s |
+| Planos | 81 | **49** (2,98 s de media): menos tomas y más largas. Cuatro pasan de 5 s y la más larga, de 12 s, es la de Ramil con los invitados |
 
 ## Estructura (segundos del video)
 
 | Etapa | Tiempo | Qué se ve |
 |---|---|---|
-| Gancho | 0–10,7 | Desde negro, Ramil con el cóctel en alto ante los invitados. Siguen los invitados frente a su barra, los que llegan y las mesas bajo el árbol |
+| Gancho | 0–10,7 | Desde negro, Ramil con el cóctel en alto ante los invitados. Siguen, desde sus gafas, la barra con las mesas delante y los invitados que llegan, y las mesas bajo el árbol |
 | Traslado | 10,7–17,7 | Ramil al volante y montando su estación |
-| Llegada | 17,7–28,7 | Ramil con sus gafas abre las limas (iPhone 4K), las cervezas al hielo, la barra en orden, un invitado sentado y el jigger |
-| Ambiente y servicio | 28,7–48,4 | El bufé y los invitados que llegan. Ramil prepara y entrega una bebida; después, la invitada de azul, las rodajas de limón, la menta y la coctelera junto a su cara |
-| Flair | 48,4–82,6 | Entra «Volatile Reaction»: tres trucos completos de la cámara fija, tres del flair de día y la botella ante los invitados. «Un lanzamiento por aquí»: la coctelera pasa por la espalda y la atrapa tras la cabeza. «Por allá»: la botella vuela sobre su mano. Terminan una entrega, el brindis con la cerveza en servilleta y un invitado sonriente |
+| Llegada | 17,7–28,7 | Ramil con sus gafas abre las limas (iPhone 4K), las cervezas al hielo, la barra en orden y, en una sola toma, llena el jigger y lo vierte en la coctelera |
+| Ambiente y servicio | 28,7–48,4 | El bufé y los invitados que llegan. Ramil prepara y entrega una bebida; después, la invitada de azul, las rodajas de limón y la menta. Ramil agita junto a su cara mirando a cámara y, desde sus gafas, la coctelera con las mesas detrás |
+| Flair | 48,4–82,6 | Entra «Volatile Reaction»: dos trucos completos de la cámara fija, tres del flair de día y la botella ante los invitados, con un vertido desde sus gafas entre medias. «Un lanzamiento por aquí»: la coctelera pasa por la espalda y la atrapa tras la cabeza. «Por allá»: la botella vuela sobre su mano. Terminan una entrega a la invitada de blanco, el brindis con la cerveza en servilleta y un invitado sonriente |
 | Presentación | 82,6–90,5 | Entra «Heroic Age». Ramil se gira y sonríe, termina un vaso (iPhone 4K) y se congela mirando a cámara bajo el rótulo |
 | Retrospectiva | 90,5–100,7 | Lo único que no es de este evento: fotos de 2023 y 2024, flair de noche, una foto de 2026 y un vertido largo en otra barra |
-| De vuelta al evento | 100,7–108,1 | Dos vertidos en su estación |
-| «Porque cada evento…» | 108,1–136,9 | Las mesas llenas, Ramil preparando mientras llegan invitados, la cerveza en servilleta y un cóctel servido ante las mesas llenas. En «no importa el tamaño del evento», la panorámica de su barra al bufé lleno. Después Ramil atiende, la invitada de azul sonríe, entrega el cóctel, brinda y la invitada de blanco ríe |
+| De vuelta al evento | 100,7–108,1 | Una sola toma desde fuera: Ramil prepara un cóctel en su estación y un invitado se ríe |
+| «Porque cada evento…» | 108,1–136,9 | Las mesas llenas, Ramil preparando mientras llegan invitados, la cerveza en servilleta y un cóctel servido ante las mesas llenas. En «no importa el tamaño del evento», la panorámica de su barra al bufé lleno; en «ni quiénes sean los invitados», la invitada de azul y una mesa de invitados. Después, en una sola toma de 12 s, Ramil atiende a los invitados de negro, prueban y brinda con ellos. Cierran la invitada de blanco riéndose y Ramil sonriendo a cámara en su barra |
 | Cierre | 136,9–146 | Sobre una toma real desenfocada y oscurecida: sello, EXÓTICO BAR & MIXOLOGY, «No solo preparo cócteles. Creo experiencias», reserva por WhatsApp y @exotico_mixology |
 
 ## Comprobaciones automáticas (`cortes.py`)
@@ -56,26 +57,35 @@ La v6 se rehízo desde la lista de planos. Siguen en vigor todas las reglas de a
 - **Mismo momento desde dos ángulos:** con la hora de grabación de cada clip se comprueba que dos clips distintos no muestren el mismo instante.
 - **Usos por clip:** más de 9 es un error; más de 7, un aviso.
 - **Material antiguo:** c08, c09 y las fotos solo pueden estar en la retrospectiva.
-- **Tramos prohibidos:** ningún plano toca los tramos en que salen el compañero de equipo, el niño invitado, etiquetas o refrescos, neveras o teléfonos. Desde la v6 tampoco los tramos con la cabeza en movimiento.
+- **Tramos prohibidos:** ningún plano toca los tramos marcados en que salen el compañero de equipo, el niño invitado de cerca, etiquetas o refrescos, neveras grises o teléfonos. Desde la v6 tampoco los tramos con la cabeza en movimiento.
 - **Congelado:** el fotograma congelado continúa exactamente el último fotograma del plano anterior.
 
-Además, cada plano se revisó a tamaño completo, con fotogramas al principio, en medio y al final, y las tomas desde las gafas también en hojas densas: un fotograma de cada ocho. Así se encontraron y se dejaron fuera la botella de Jack Daniel's, que asomaba al girar la cabeza, y el teléfono de un invitado.
+Además, cada plano se revisó a tamaño completo, con fotogramas al principio, en medio y al final, y las tomas desde las gafas también en hojas densas: un fotograma de cada ocho. Después se revisó el video montado entero, cada medio segundo. Así se encontraron y se corrigieron:
+
+- la botella de Jack Daniel's, que asomaba al girar la cabeza;
+- invitados mirando el teléfono y un teléfono sobre la mesa de regalos;
+- seis vertidos desde arriba casi iguales: quedan dos, en partes distintas del video;
+- el mismo invitado sentado en dos tomas;
+- el mismo grupo en dos tomas casi iguales separadas por un plano corto: ahora es una sola toma continua;
+- unas tapas de plástico en el suelo del bufé y una nevera en una esquina, que quedan fuera con un encuadre más cerrado.
+
+Lo que queda, a la vista: en cuatro planos de la cámara del flair de día (0:44–1:06), un niño mira el espectáculo desde el borde derecho, y en el truco de la botella (1:14) un invitado mira su teléfono al fondo durante 2 s.
 
 ## Material
 
 | Clave | Archivo | Uso en la v6 |
 |---|---|---|
 | c01 | FWA_481FDE10…mov | Traslado: Ramil al volante |
-| c02 | FWA_C0D2355D…mov | Desde fuera de la barra: el flair de día, el bufé, Ramil preparando mientras llegan invitados y la panorámica de su barra al bufé |
+| c02 | FWA_C0D2355D…mov | Desde fuera de la barra: el flair de día, el bufé, Ramil agitando junto a su cara, Ramil preparando mientras llegan invitados y la panorámica de su barra al bufé |
 | c03 | FWA_5851180F…mov | Gafas: las cervezas al hielo |
-| c04 | FWA_B76A3383…mov | Gafas: los invitados frente a la barra y las mesas llenas |
+| c04 | FWA_B76A3383…mov | Gafas: las mesas llenas de invitados |
 | c05 | IMG_4348.MOV | iPhone 4K, Ramil con sus gafas: abre las limas, termina un vaso y el congelado |
-| c06 | FWA_4DCDEACD…mov | Gafas: un invitado sentado y los invitados que llegan |
-| c07 | FWA_A50A070C…mov | Gafas: rodajas de limón, la coctelera, el jigger, el invitado de gafas de sol, un vertido y la cerveza en servilleta |
-| c10 | FWA_10363250…mov | Gafas: la barra en orden, los invitados que llegan, la invitada de azul, la menta, un cóctel servido ante las mesas llenas y la invitada de blanco |
-| c11 | FWA_529E1EC6…mov | Desde fuera de la barra: las mesas, el flair con la botella, el brindis con la cerveza en servilleta, Ramil atendiendo y brindando, y el fondo del cierre |
-| c12 | FWA_823E3723…mov | Cámara fija: Ramil monta la estación, tres trucos de flair completos, una entrega y el cóctel en alto |
-| c13 | FWA_A246538E…mov | Gafas: el jigger, la coctelera, servir a la invitada de blanco, el vertido de jugo y la estación |
+| c06 | FWA_4DCDEACD…mov | Gafas: un invitado sentado y los invitados que llegan, en una sola toma |
+| c07 | FWA_A50A070C…mov | Gafas: rodajas de limón, la coctelera, el jigger, el invitado de gafas de sol y la cerveza en servilleta |
+| c10 | FWA_10363250…mov | Gafas: la barra con las mesas delante, la barra en orden, los invitados que llegan, la invitada de azul (dos veces), la menta, un cóctel servido ante las mesas llenas y la invitada de blanco |
+| c11 | FWA_529E1EC6…mov | Desde fuera de la barra: las mesas, el flair con la botella, el brindis con la cerveza en servilleta, Ramil girándose hacia la cámara, la toma larga en que atiende y brinda con los invitados, y el fondo del cierre |
+| c12 | FWA_823E3723…mov | Cámara fija: el cóctel en alto, Ramil monta la estación, una entrega, tres trucos de flair completos y un cóctel preparado mientras un invitado se ríe |
+| c13 | FWA_A246538E…mov | Gafas: el jigger y servir a la invitada de blanco |
 | c08, c09, f2, f4, f5 | 20260915_192643_1.mp4, Snapchat-1919426867.mp4, 20260621_230416.jpg, IMG-20230718-WA0025.jpg, Picsart_24-11-05_11-28-23-210.jpg | **Solo la retrospectiva** |
 | f9 | IMG_4348.MOV, fotograma del segundo 15,0 | El congelado de la presentación |
 
@@ -106,7 +116,7 @@ Es la misma mezcla de la v2 a la v5: misma voz, mismos temas y mismos puntos de 
 | Archivo | Qué hace |
 |---|---|
 | `cortes.py` | Lista de planos con su momento. Ajusta cada corte al pulso de la música, hace las comprobaciones y escribe `montaje.json` |
-| `montaje.json` | Guion de montaje: 55 planos, temas, pulsos, fuentes, congelado, rótulo y cierre |
+| `montaje.json` | Guion de montaje: 49 planos, temas, pulsos, fuentes, congelado, rótulo y cierre |
 | `planos.py` | Recorte 9:16, HDR a SDR y color en una sola pasada, siempre a velocidad real |
 | `color.py`, `fotos.py`, `audio.py`, `montar.py`, `portada.py` | Los mismos de la v5 |
 | `transcripcion.json` | Palabras con tiempos para los subtítulos |
