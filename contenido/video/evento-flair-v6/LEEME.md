@@ -143,6 +143,17 @@ python portada.py f9portada.mp4 0 fuentes/ sello.png portada.jpg
 
 ## Verificación del video final
 
-PENDIENTE
+| Prueba | Resultado |
+|---|---|
+| Formato | H.264 1080 × 1920, 30 fps, 4380 fotogramas, 146,0 s; AAC 48 kHz estéreo; 82,3 MB (4,5 Mb/s) |
+| Sonoridad | −14,1 LUFS integrados, LRA 2,9 LU, pico real −1,3 dBFS |
+| Tramos en negro | Ninguno |
+| Calidad frente al master | SSIM 0,960 |
+| Voz | Transcrita de nuevo sobre el video final: 398 de 398 palabras, coincidencia del 98,5 %. Las diferencias son de ortografía del reconocedor («en friar», «flare», «termina»). Sin cortes ni cambios de velocidad |
+| Velocidad | Los 49 planos van a velocidad real, con los fotogramas originales: sin estabilización ni interpolación |
+| Repeticiones | `cortes.py`: 49 momentos distintos, sin solapes en un mismo clip ni el mismo instante desde dos clips. En la revisión del video montado, cada medio segundo, no se repite ninguna toma |
+| Compañero de equipo | No aparece en ningún plano |
+| Material antiguo | Solo entre 90,5 y 100,7 s (9,7 s) |
+| Revisión visual | Hojas del video completo cada 0,5 s y de cada plano cambiado. Sin botellas vacías, neveras grises ni desorden. Quedan a la vista: un niño que mira el flair desde el borde derecho (0:44–1:06) y un invitado con el teléfono al fondo del truco de la botella (1:14, 2 s). En la cámara fija, las botellas de la barra se ven pequeñas, sin etiquetas legibles. Subtítulos, rótulo y cierre legibles y dentro de las zonas seguras |
 
 Fuentes: Cinzel, Cormorant Garamond y Outfit (Google Fonts, OFL). Música: «Rollin at 5», «Volatile Reaction» y «Heroic Age», de Kevin MacLeod (incompetech.com), CC BY 4.0.
