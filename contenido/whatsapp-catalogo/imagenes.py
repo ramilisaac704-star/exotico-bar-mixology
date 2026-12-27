@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """Imágenes del catálogo de WhatsApp Business (1080 × 1080, el formato que el catálogo muestra en su cuadrícula).
 Cada una usa un fotograma real de los trabajos de Ramil, con identidad negra y dorada.
-Uso: python imagenes.py <dir_fotos con srcNN.jpg> <fuentes> <sello.png> <salida>"""
+Uso: python imagenes.py <dir_fotos con srcNN.jpg> <fuentes> <sello.png> <salida> [--ia]
+Con --ia las fotos son imágenes cuadradas generadas con IA (SDXL) y se usan enteras, sin recorte."""
 import sys
 from pathlib import Path
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 SRC, FONTS, SELLO, OUT = [Path(a) for a in sys.argv[1:5]]
+IA = "--ia" in sys.argv
 S = 1080
 ORO_C, ORO, ORO_O, CREMA = (243, 215, 140), (217, 173, 82), (156, 111, 31), (244, 234, 214)
 # número, nombre (líneas), frase, recorte (cx, cy, fracción del ancho)
@@ -47,6 +49,7 @@ VIG = (1 - 0.35 * np.clip(((xx - S / 2) / (S * .7)) ** 2 + ((yy - S * .45) / (S 
 OUT.mkdir(parents=True, exist_ok=True)
 for num, nombre, frase, (cx, cy, fr) in A:
     im = cv2.imread(str(SRC / f"src{num}.jpg"))[..., ::-1].astype(np.float32)
+    if IA: cx, cy, fr = .5, .5, 1.0
     h, w = im.shape[:2]; lado = int(w * fr); x0 = int((w - lado) * cx); y0 = int(np.clip(h * cy - lado / 2, 0, h - lado))
     im = cv2.resize(im[y0:y0 + lado, x0:x0 + lado], (S, S), interpolation=cv2.INTER_LANCZOS4)
     im = cv2.addWeighted(im, 1.45, cv2.GaussianBlur(im, (0, 0), 2.2), -0.45, 0)             # nitidez suave

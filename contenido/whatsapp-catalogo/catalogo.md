@@ -2,7 +2,7 @@
 
 Diez artículos listos para copiar en **WhatsApp Business → Herramientas → Catálogo → Añadir artículo**.
 
-- **Imágenes:** las de la carpeta `imagenes/`, una por artículo, en el mismo orden. Son cuadradas (1080 × 1080) porque el catálogo recorta a cuadrado en la cuadrícula. Todas son fotos reales de tus servicios.
+- **Imágenes:** las de la carpeta `imagenes/`, una por artículo, en el mismo orden. Son cuadradas (1080 × 1080) porque el catálogo recorta a cuadrado en la cuadrícula. Las fotos son imágenes creadas con IA (bodegones de barra y cócteles, sin personas), a petición de Ramil. Las versiones con fotos reales de sus servicios están en `fotos-reales/`.
 - **Precio:** déjalo vacío. Todo se cotiza según invitados, ubicación y duración.
 - **Enlace:** en todos, `https://wa.me/18293209581`, o tu Instagram `https://instagram.com/exotico_mixology`.
 - **Código del artículo:** EXO-01 a EXO-10.
